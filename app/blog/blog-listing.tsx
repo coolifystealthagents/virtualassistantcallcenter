@@ -1,4 +1,3 @@
-import { FeaturedComparison } from "./FeaturedComparison";
 import { notFound } from "next/navigation";
 import { Header, Footer, PageHero } from "../components";
 import { blogPosts } from "../data";
@@ -172,7 +171,7 @@ export function BlogListing({ page = 1 }: { page?: number }) {
             </nav>
           </div>
         </section>
-        {page === 2 ? <div className="vx-container" style={{ paddingBottom: 50 }}><FeaturedComparison /></div> : null}
+        
       </main>
       <Footer />
     </>
