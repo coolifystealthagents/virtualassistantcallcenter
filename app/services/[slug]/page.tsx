@@ -5,11 +5,11 @@ import { serviceGuidance } from '../../service-guidance';
 import { site } from '../../data';
 import '../services.css';
 
-export function generateStaticParams() {
+function originalParams() {
   return fleetServices.map((service) => ({ slug: service.slug }));
 }
 
-export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
+async function originalMetadata({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const service = fleetServices.find((item) => item.slug === slug);
   if (!service) return {};
@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   };
 }
 
-export default async function ServicePage({ params }: { params: Promise<{ slug: string }> }) {
+async function OriginalService({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const service = fleetServices.find((item) => item.slug === slug);
   if (!service) notFound();
@@ -181,3 +181,8 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
     </>
   );
 }
+import {serviceRecords,serviceMeta,ServiceGuide} from "../_guide/Guide";
+type ServiceProps=Parameters<typeof OriginalService>[0];
+export async function generateStaticParams(){const previous=await originalParams();return [...new Set([...previous.map(item=>item.slug),...Object.keys(serviceRecords)])].map(slug=>({slug}));}
+export async function generateMetadata(props:ServiceProps){const {slug}=await props.params;return Object.prototype.hasOwnProperty.call(serviceRecords,slug)?serviceMeta(serviceRecords[slug]):originalMetadata(props);}
+export default async function PublishedService(props:ServiceProps){const {slug}=await props.params;return Object.prototype.hasOwnProperty.call(serviceRecords,slug)?<ServiceGuide page={serviceRecords[slug]}/>:OriginalService(props);}

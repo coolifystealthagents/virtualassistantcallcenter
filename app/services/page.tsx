@@ -1,3 +1,4 @@
+import PhotoCatalog from "./_guide/Catalog";
 import { CTA, Footer, Header, JsonLd, PageHero, SectionHead } from '../components';
 import { site } from '../data';
 import { fleetServices } from '../fleet-content';
@@ -72,26 +73,7 @@ export default function Services() {
           }
         />
 
-        <section className="vx-section">
-          <div className="vx-container">
-            <SectionHead
-              label="The service menu"
-              title={<>Ten lanes.<br />One clear owner.</>}
-              copy="Each service explains who it fits, the information required, the work performed, the records left behind, and the decisions that stay with your team."
-            />
-            <div className="vx-service-grid">
-              {fleetServices.map((service, index) => (
-                <a className="vx-service-card" href={`/services/${service.slug}`} key={service.slug} data-reveal style={{ '--vx-delay': `${(index % 2) * 60}ms` } as import('react').CSSProperties}>
-                  <span className="vx-service-tag">{tags[service.slug] || 'Call lane'}</span>
-                  <h3>{service.title}</h3>
-                  <p>{service.problem}</p>
-                  <span className="vx-service-output">Output · {service.outputs[0]}</span>
-                  <b>View scope and boundaries</b>
-                </a>
-              ))}
-            </div>
-          </div>
-        </section>
+        <PhotoCatalog/>
 
         <section className="vx-section vx-section--sand" id="service-guide">
           <div className="vx-container">
