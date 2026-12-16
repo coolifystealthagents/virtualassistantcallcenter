@@ -65,3 +65,33 @@ html{scroll-padding-top:90px}
   .article-sidebar { display: none; }
   .article-copy h2, .article-copy h3 { scroll-margin-top: 152px; }
 }
+
+/* 2026-12-15 call-handling: compact split hero, CTA banners, full-height sidebar */
+.rich-article .owner-split-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,40%);gap:clamp(24px,4vw,48px);align-items:center;max-width:none}
+.article-hero-copy,.article-hero-media{min-width:0}
+.rich-article .article-hero-media .content-hero-image{display:block!important;margin:0!important;border-radius:18px;width:100%!important;height:auto!important;max-height:none!important;aspect-ratio:1200/630;object-fit:cover}
+.owner-split-hero .lead{margin-bottom:20px}
+.rich-article .article-banner-shell{display:flex;align-items:center;justify-content:space-between;gap:24px;margin:34px 0;padding:24px 26px;border-radius:18px;background:#0b1f38;color:#fff}
+.rich-article .article-banner-panel{min-width:0}
+.rich-article .article-banner-shell .article-banner-eyebrow{margin:0 0 8px;color:#ffd166;font-size:12px;font-weight:850;line-height:1.3;letter-spacing:.1em;text-transform:uppercase}
+.rich-article .article-banner-shell .article-banner-title{margin:0 0 8px;color:#fff;font-size:22px;font-weight:850;line-height:1.25}
+.rich-article .article-banner-shell .article-banner-copy{margin:0;color:#d6e2ee;font-size:15px;line-height:1.55}
+.rich-article .article-banner-shell .article-banner-cta,.article-sidebar .article-sidebar-cta{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;min-height:44px;padding:12px 18px;border:0;border-radius:10px;background:#ffd166;color:#071b2f!important;font-size:14px;font-weight:850;line-height:1.25;text-align:center;text-decoration:none!important}
+.rich-article .article-sidebar .article-sidebar-consult{display:block;margin:14px 0 0;padding:16px;border:1px solid #e3d8c8;border-radius:14px;background:#fff8ee}
+.article-sidebar .article-sidebar-consult h2{display:block;margin:0 0 6px;color:#071b2f;font:800 16px/1.3 Manrope,Arial,sans-serif;letter-spacing:0;text-transform:none}
+.rich-article .article-sidebar .article-sidebar-consult p{margin:0 0 12px;color:#485a6a;font-size:13px;line-height:1.45}
+.rich-article .article-sidebar .article-sidebar-cta{display:flex;width:100%;padding:10px 14px;border-left:0!important;background:#f05a36;color:#fff!important;font-size:13px}
+@media(min-width:901px){
+  .rich-article .article-sidebar{display:flex!important;flex-direction:column;top:98px!important;min-height:calc(100vh - 98px)!important;max-height:calc(100vh - 98px)!important;overflow-y:auto!important;overflow-x:hidden;align-self:start}
+  .rich-article .article-sidebar>*{flex:0 0 auto}
+  .rich-article .article-sidebar .article-sidebar-toc{position:static!important;max-height:none!important;overflow:visible!important}
+  .rich-article .article-sidebar .article-sidebar-toc a{padding:6px 0}
+}
+@media(max-width:900px){
+  .rich-article .owner-split-hero{grid-template-columns:1fr}
+  .rich-article .article-hero-media .content-hero-image{margin:0!important;height:auto!important;max-height:none!important}
+}
+@media(max-width:700px){
+  .rich-article .article-banner-shell{flex-direction:column;align-items:stretch;padding:20px}
+  .rich-article .article-banner-shell .article-banner-cta{width:100%}
+}

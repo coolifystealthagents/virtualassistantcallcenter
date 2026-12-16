@@ -1,3 +1,4 @@
+import { Fragment, type ReactNode } from 'react';
 import { ContentEntry, markdownBlocks, normalizeVisibleText } from './content';
 import { ArticleSidebar } from './article-sidebar';
 import { CTA, JsonLd } from './components';
@@ -7,6 +8,41 @@ const publicationDateFormatter = new Intl.DateTimeFormat('en-US', {
   year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC',
 });
 const formatPublicationDate = (value: string) => publicationDateFormatter.format(new Date(`${value}T00:00:00Z`));
+
+const articleBanners = [
+  {
+    eyebrow: 'Call handling support',
+    title: 'Give every caller a clear next step',
+    body: 'Share your call types, hours, and rules. We will shape a simple phone cover plan for your team.',
+    cta: 'Book a free consultation',
+    href: '/contact-us',
+  },
+  {
+    eyebrow: 'Service handoff check',
+    title: 'Keep your team free for the work only they can do',
+    body: 'A trained call team can answer, route, and log routine calls with your approved notes and limits.',
+    cta: 'Book a free consultation',
+    href: '/contact-us',
+  },
+  {
+    eyebrow: 'Map the first queue',
+    title: 'Turn missed calls into a simple follow-up plan',
+    body: 'Tell us when calls arrive and where they should go. We will help you plan the first week of cover.',
+    cta: 'Book a free consultation',
+    href: '/contact-us',
+  },
+];
+
+function ArticleBanner({ variant, position }: { variant: typeof articleBanners[number]; position: 'top' | 'middle' | 'bottom' }) {
+  return <aside className="article-banner-shell owner-sheet-banner" data-article-banner data-banner-position={position} aria-label={`${variant.eyebrow} call to action`}>
+    <div className="article-banner-panel">
+      <p className="article-banner-eyebrow">{variant.eyebrow}</p>
+      <p className="article-banner-title">{variant.title}</p>
+      <p className="article-banner-copy">{variant.body}</p>
+    </div>
+    <a className="article-banner-cta owner-sheet-banner-button" data-banner-cta href={variant.href}>{variant.cta}</a>
+  </aside>;
+}
 
 function inline(text: string) {
   text = normalizeVisibleText(text);
@@ -58,6 +94,8 @@ export function ContentArticle({ entry }: { entry: ContentEntry }) {
     else if (items.length && !items[items.length - 1].answer) items[items.length - 1].answer = normalizeVisibleText(block.replace(/\n/g, ' '));
     return items;
   }, []).filter((item) => item.answer);
+  const referencesIndex = blocks.findIndex((block) => /^\*\*References\*\*$/i.test(block.trim()));
+  const middleIndex = Math.max(1, Math.floor((referencesIndex > 0 ? referencesIndex : blocks.length) / 2));
   const schema = {
     '@context': 'https://schema.org',
     '@type': 'Article',
@@ -81,12 +119,16 @@ export function ContentArticle({ entry }: { entry: ContentEntry }) {
   return <main id="main-content" className="section rich-article-main">
     <JsonLd data={schema}/>{faqs.length ? <JsonLd data={faqSchema}/> : null}
     <article className="container rich-article">
-      <header className="article-header">
-        <p className="eyebrow">{entry.category}</p>
-        <h1>{entry.title}</h1>
-        <p className="lead">{entry.description}</p>
-        <p className="article-date"><time dateTime={entry.published}>Published {formatPublicationDate(entry.published)}</time></p>
-        <img className="content-hero-image" src={entry.image} alt={entry.imageAlt} width="1200" height="630" sizes="(max-width: 700px) calc(100vw - 40px), 900px"/>
+      <header className="article-header owner-split-hero">
+        <div className="article-hero-copy">
+          <p className="eyebrow">{entry.category}</p>
+          <h1>{entry.title}</h1>
+          <p className="lead">{entry.description}</p>
+          <p className="article-date"><time dateTime={entry.published}>Published {formatPublicationDate(entry.published)}</time></p>
+        </div>
+        <div className="article-hero-media">
+          <img className="content-hero-image" src={entry.image} alt={entry.imageAlt} width="1200" height="630" sizes="(max-width: 900px) calc(100vw - 40px), 480px"/>
+        </div>
       </header>
       <div className="article-layout">
         <details className="mobile-article-toc">
@@ -94,16 +136,25 @@ export function ContentArticle({ entry }: { entry: ContentEntry }) {
           <nav aria-label="Mobile table of contents"><ol>{headings.map((h) => <li className={h.level === 3 ? 'toc-level-3' : undefined} key={h.id}><a href={`#${h.id}`}>{h.label}</a></li>)}</ol></nav>
         </details>
         <div className="article-copy">
+          <ArticleBanner variant={articleBanners[0]} position="top"/>
           {blocks.map((block, index) => {
             if (block.startsWith('# ')) return null;
             const heading = headingByIndex.get(index);
-            if (heading?.level === 2) return <h2 id={heading.id} key={index}>{heading.label}</h2>;
-            if (heading?.level === 3) return <h3 id={heading.id} key={index}>{heading.label}</h3>;
-            if (block.split('\n').every((line) => line.startsWith('- '))) return <ul key={index}>{block.split('\n').map((line) => <li key={line}>{inline(line.slice(2))}</li>)}</ul>;
-            const table = tableRows(block);
-            if (table) return <div className="article-table-wrap" key={index}><table className="article-table"><thead><tr>{table.headings.map((cell) => <th scope="col" key={cell}>{inline(cell)}</th>)}</tr></thead><tbody>{table.rows.map((row, rowIndex) => <tr key={rowIndex}>{row.map((cell, cellIndex) => <td key={cellIndex}>{inline(cell)}</td>)}</tr>)}</tbody></table></div>;
-            return <p key={index}>{inline(block.replace(/\n/g, ' '))}</p>;
+            const isReferences = /^\*\*References\*\*$/i.test(block.trim());
+            const middleBanner = index === middleIndex ? <ArticleBanner variant={articleBanners[1]} position="middle"/> : null;
+            const bottomBanner = isReferences ? <ArticleBanner variant={articleBanners[2]} position="bottom"/> : null;
+            let content: ReactNode;
+            if (heading?.level === 2) content = <h2 id={heading.id}>{heading.label}</h2>;
+            else if (heading?.level === 3) content = <h3 id={heading.id}>{heading.label}</h3>;
+            else if (block.split('\n').every((line) => line.startsWith('- '))) content = <ul>{block.split('\n').map((line) => <li key={line}>{inline(line.slice(2))}</li>)}</ul>;
+            else {
+              const table = tableRows(block);
+              if (table) content = <div className="article-table-wrap"><table className="article-table"><thead><tr>{table.headings.map((cell) => <th scope="col" key={cell}>{inline(cell)}</th>)}</tr></thead><tbody>{table.rows.map((row, rowIndex) => <tr key={rowIndex}>{row.map((cell, cellIndex) => <td key={cellIndex}>{inline(cell)}</td>)}</tr>)}</tbody></table></div>;
+              else content = <p>{inline(block.replace(/\n/g, ' '))}</p>;
+            }
+            return <Fragment key={index}>{middleBanner}{bottomBanner}{content}</Fragment>;
           })}
+          {referencesIndex < 0 ? <ArticleBanner variant={articleBanners[2]} position="bottom"/> : null}
         </div>
         <ArticleSidebar headings={headings} published={entry.published} updated={entry.updated} category={entry.category} related={related}/>
       </div>

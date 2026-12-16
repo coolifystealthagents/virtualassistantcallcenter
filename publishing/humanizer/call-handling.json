@@ -1,0 +1,26 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/call-handling-before.md",
+  "before_sha256": "16e13eed0dd898541d981fdbf14175172557529c376ac5e588b96c4dd3d20d01",
+  "audit_path": "publishing/humanizer/call-handling-audit.md",
+  "final_sha256": "b01f8886685ec0831d1e8e79a00587ebd63276ed313a7f85dfb38681b0cc3937",
+  "passes": ["humanize", "audit", "final_fix"],
+  "reviewed_sections": [
+    "What is call handling and why it matters",
+    "Techniques to keep calls efficient and productive",
+    "Common challenges in call handling",
+    "Best practices for call handlers",
+    "Tools and technologies supporting call handling",
+    "Frequently asked questions",
+    "How do I keep a call moving without rushing the caller?",
+    "What should I say during a long hold?",
+    "How do I handle an upset caller?",
+    "What facts should I note on each call?",
+    "Can a script make my calls sound stiff?",
+    "What is the best tool for call handling?"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}

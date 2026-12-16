@@ -41,6 +41,11 @@ export function ArticleSidebar({ headings, published, updated, category, related
         <a href={`#${heading.id}`} aria-current={activeId === heading.id ? 'location' : undefined}>{heading.label}</a>
       </li>)}</ol>
     </nav>
+    <section className="article-sidebar-consult" aria-labelledby="sidebar-consult-heading">
+      <h2 id="sidebar-consult-heading">Need phone cover?</h2>
+      <p>A trained call team can answer, route, and log each call with your rules.</p>
+      <a className="article-sidebar-cta" href="/contact-us">Book a free consultation</a>
+    </section>
     <section className="article-sidebar-meta" aria-labelledby="article-details-heading">
       <h2 id="article-details-heading">Article details</h2>
       <dl>
