@@ -14,19 +14,19 @@ related: /services/inbound-customer-calls
 
 Call handling is the work of answering, guiding, and ending a phone call with a caller. It starts with the greeting. It covers the questions you ask, the notes you take, and the way you pass the call on.
 
-The call ends with the follow-up you said you would make. Good call handling helps a caller reach the right person. It also helps your team keep a clear note of what was agreed.
+The call ends with the follow-up you promised. Good call handling helps a caller reach the right person. It also helps your team keep a clear record of what was agreed.
 
-Each call is a small test of how your business treats people. A quick, clear answer builds trust. A long hold, a cold handoff, or a lost note can cost you a caller.
+Each call is a small test of how your business treats people. A quick, clear answer builds trust. A long hold, a cold handoff, or a lost note can lose you a caller.
 
-The term handled call often means a call an agent answers and works to solve. [Speed Commerce](https://www.speedcommerce.com/what-is/handled-calls/) notes that a handled call means more than a call that merely rang. That is why the small steps on each call matter.
+The term handled call often means a call an agent answers and works to solve. [Speed Commerce](https://www.speedcommerce.com/what-is/handled-calls/) notes that a handled call is more than a call that merely rang. That is why the small steps on each call matter.
 
-Call management covers the whole flow of calls through your team. It is part of customer service and everyday communication. When people feel heard, they stay calm and work with you, so the call gets easier.
+Call management covers the whole flow of calls through your team. It is part of customer service and everyday communication. When people feel heard, they stay calm and work with you.
 
 ## Techniques to keep calls efficient and productive
 
-Start with a simple greeting. Say your name and the name of your team. Then offer to help.
+Start with a simple greeting. Say your name and the name of your team. Then ask how you can help.
 
-A warm start sets the tone for the call. Ask for the caller's name near the start. Use it once or twice, not in each line.
+A warm start sets the tone for the call. Ask for the caller's name near the start. Use it once or twice, not in every line.
 
 Ask one clear question at a time, such as what you can help with today. Wait for the full answer before you type.
 
@@ -34,19 +34,19 @@ Listen without cutting in. When the caller stops, repeat the key facts back. Tha
 
 Take notes in the same order on each call. Write the name, phone number, reason for the call, and next step. A fixed order makes notes fast to read later.
 
-It also keeps you from missing a field when the call gets busy. Use short holds only when you need them. Tell the caller why you are putting them on hold.
+It also keeps you from missing a field when the call gets busy. Use short holds only when you need them. Tell the caller why you are placing them on hold.
 
 Then tell them how long it may take. Check back if the wait runs past what you said.
 
 When a caller starts to ramble, guide the call back with care. Ask a kind question that points to the reason for the call.
 
-[Agency Performance Partners](https://knowledge.agencyperformancepartners.com/knowledge/how-to-keep-a-call-moving) suggests asking, "Is that why you are calling today?" It can bring the call back on track without a rush.
+[Agency Performance Partners](https://knowledge.agencyperformancepartners.com/knowledge/how-to-keep-a-call-moving) suggests asking, "Is that why you are calling today?" That question can bring the call back on track without a rush.
 
 Before you hang up, confirm the next step. Say who will do what and when. If the call moves to a second team, use a warm handoff.
 
-A warm handoff means you stay on the line for a moment and share a short note. Learn more about how a trained team handles the [inbound customer call handoff](https://virtualassistantcallcenter.com/services/inbound-customer-calls).
+A warm handoff means you stay on the line for a moment and share a short note. Learn how a trained team handles the [inbound customer call handoff](https://virtualassistantcallcenter.com/services/inbound-customer-calls).
 
-For a simple case, a caller wants to move a drop-off date. The agent checks the order, confirms the new date, and notes the change. This is just a made-up case, not a real result, and the aim is to close the loop before the call ends.
+For a simple example, a caller wants to move a drop-off date. The agent checks the order, confirms the new date, and notes the change. This is a made-up case, not a real result, and the aim is to close the loop before the call ends.
 
 ## Common challenges in call handling
 
@@ -72,25 +72,23 @@ A simple checklist helps here too. Read your notes before you end the call.
 
 Use plain words. Short lines are easier to grasp on the phone. Say, "I can fix that today."
 
-It is much better than a long, stiff phrase. Clear talk saves time and cuts mix-ups.
+That is easier to follow than a long, stiff phrase. Clear talk saves time and cuts mix-ups.
 
 Ask one question at a time. When you stack three questions, the caller may answer only the first one. Pause after each question.
 
 Then check that you heard the answer right. Spell names and repeat numbers back.
 
-Read the phone number and email address slowly. Ask the caller to fix you if a thing is wrong. Small checks like this stop big follow-up errors.
+Read the phone number and email address slowly. Ask the caller to correct you if something is wrong. Small checks like this stop big follow-up errors.
 
-Write notes that state facts. Keep views out of the record. Write what the caller said and what you told them to expect.
+Write notes that state facts. Keep opinions out of the record. Write what the caller said and what you told them to expect.
 
-A clear note helps the next person serve the caller well. Set clear hopes for the next step.
+A clear note helps the next person serve the caller well. State the next step in plain words.
 
 Tell the caller what happens next and when. If you do not know the answer, say you will find out. Then give a real time for the follow-up.
 
 Guard private details. Do not read card or ID numbers aloud unless you must. Follow your firm's rules for sharing and storing caller details.
 
-Keep the caller's trust in mind on each call. Log the call right away.
-
-Notes written later lose small details. Make a short note part of your routine. This habit helps the whole team.
+Log the call right away. Notes written later lose small details. Make a short note part of your routine after every call.
 
 ## Tools and technologies supporting call handling
 
@@ -102,7 +100,7 @@ Those reports show where the team needs help. Use them to plan shifts and improv
 
 A customer record system, often called a CRM, stores notes and call history. The next agent can see what was agreed without asking again. That makes the service handoff smoother.
 
-It also helps leads spot common problems. Call recording can help with training and checks. Tell callers when a call is recorded.
+It also helps leaders spot common problems. Call recording can help with training and checks. Tell callers when a call is recorded.
 
 [Calilio](https://www.calilio.com/blogs/inbound-call-handling) notes that consent rules vary by state and by country. Follow the rules in your area and your firm's policy. Never hide a recording.
 

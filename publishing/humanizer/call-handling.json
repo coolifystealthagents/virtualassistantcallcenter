@@ -2,9 +2,9 @@
   "policy": "plain-language-humanizer-2026-12-08",
   "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
   "before_path": "publishing/humanizer/call-handling-before.md",
-  "before_sha256": "16e13eed0dd898541d981fdbf14175172557529c376ac5e588b96c4dd3d20d01",
+  "before_sha256": "b01f8886685ec0831d1e8e79a00587ebd63276ed313a7f85dfb38681b0cc3937",
   "audit_path": "publishing/humanizer/call-handling-audit.md",
-  "final_sha256": "b01f8886685ec0831d1e8e79a00587ebd63276ed313a7f85dfb38681b0cc3937",
+  "final_sha256": "291a16d5cb6815e49ae469092f1c4a87c0f96029c85bc5ae14708a947f40618e",
   "passes": ["humanize", "audit", "final_fix"],
   "reviewed_sections": [
     "What is call handling and why it matters",
