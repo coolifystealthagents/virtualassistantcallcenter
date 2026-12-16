@@ -1,0 +1,31 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/answering-telephone-service-before.md",
+  "before_sha256": "06f0526ce3e6154b7f74c6ed07f290182aa5af5fc1e207780b8c3f9cb230a4cb",
+  "audit_path": "publishing/humanizer/answering-telephone-service-audit.md",
+  "final_sha256": "45d83806170d7efdd081a95533c73230d534600684307f038cb6b93cbf808685",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Introduction to answering telephone services",
+    "How Answering Services Operate",
+    "Benefits for Businesses of All Sizes",
+    "Types of Answering Services Available",
+    "Key Considerations When Choosing a Service",
+    "Frequently asked questions",
+    "What is an answering telephone service?",
+    "How does an answering service work?",
+    "Do I need to change my phone number?",
+    "Can an answering service schedule appointments?",
+    "Does it cover nights and weekends?",
+    "How much does an answering telephone service cost?",
+    "How do I choose a good answering service?"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
