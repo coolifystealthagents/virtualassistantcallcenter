@@ -135,7 +135,7 @@ export function ContentArticle({ entry }: { entry: ContentEntry }) {
           <summary>Table of contents</summary>
           <nav aria-label="Mobile table of contents"><ol>{headings.map((h) => <li className={h.level === 3 ? 'toc-level-3' : undefined} key={h.id}><a href={`#${h.id}`}>{h.label}</a></li>)}</ol></nav>
         </details>
-        <div className="article-copy">
+        <div className="article-copy" data-article-body>
           <ArticleBanner variant={articleBanners[0]} position="top"/>
           {blocks.map((block, index) => {
             if (block.startsWith('# ')) return null;
