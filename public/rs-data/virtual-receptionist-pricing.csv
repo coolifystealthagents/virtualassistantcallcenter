@@ -1,0 +1,7 @@
+provider,minutes,monthly_usd,unit_usd,source
+PATLive,50,99,1.98,https://www.patlive.com/pricing/
+PATLive,100,189,1.89,https://www.patlive.com/pricing/
+PATLive,200,349,1.75,https://www.patlive.com/pricing/
+Ruby,50,255,5.1,https://www.ruby.com/pricing/
+Ruby,100,405,4.05,https://www.ruby.com/pricing/
+Ruby,200,740,3.7,https://www.ruby.com/pricing/
