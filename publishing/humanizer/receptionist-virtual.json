@@ -1,0 +1,26 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/receptionist-virtual-before.md",
+  "before_sha256": "0a00f8a0dd9e0b6d44b58826c256cfef552080812ca6f1dae45ea8e7f6d17571",
+  "audit_path": "publishing/humanizer/receptionist-virtual-audit.md",
+  "final_sha256": "98d1b9df665213c755f10cf283d39415eddac2788689a6a6ff940bcf4dae75af",
+  "passes": ["humanize", "audit", "final_fix"],
+  "reviewed_sections": [
+    "What is a virtual receptionist?",
+    "Career paths and opportunities in virtual receptionist roles",
+    "Example virtual receptionist job listings and pay ranges",
+    "Skills and qualifications needed",
+    "Work-from-home benefits and challenges",
+    "How to start a career as a virtual receptionist",
+    "Frequently asked questions",
+    "What does a virtual receptionist do?",
+    "Do virtual receptionists work from home?",
+    "How much do virtual receptionists make?",
+    "What skills do you need to be a virtual receptionist?",
+    "How do I find a virtual receptionist job?"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
