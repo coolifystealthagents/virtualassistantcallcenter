@@ -182,3 +182,4 @@
 .vc-ledger .vc-btn,.vc-ledger .vc-sub{white-space:normal}
 @media(max-width:880px){.vc-ledger .vc-engagement,.vc-ledger .vc-openbrief article{display:block}.vc-ledger .vc-engagement>div+div{margin-top:24px}.vc-ledger .vc-openbrief article h3{margin-bottom:16px}.vc-ledger .vc-hero-copy h1{font-size:clamp(26px,7.3vw,42px);overflow-wrap:anywhere}.vc-ledger h2{font-size:clamp(27px,7vw,38px)}}
 .vc-ledger .vc-filebrief>details{grid-column:1/-1}.vc-ledger .vc-workphoto{background:var(--sage)}.vc-ledger .vc-workphoto p{background:none}.vc-ledger .vc-workphoto h2{color:white}
+.vc-ledger{--lg-body:"DM Sans", "Helvetica Neue", Arial, sans-serif}.vc-ledger :is(td,.vc-intro,.vc-notes p,.vc-lead,.vc-reading p){font-family:var(--lg-body)!important;line-height:1.65}
