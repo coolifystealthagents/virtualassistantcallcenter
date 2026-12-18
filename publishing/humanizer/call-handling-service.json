@@ -1,0 +1,28 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/call-handling-service-before.md",
+  "before_sha256": "6105a0d511e1495beb279ebf7d4d8287fd27fcb65acfacc917a550a4567d34dc",
+  "audit_path": "publishing/humanizer/call-handling-service-audit.md",
+  "final_sha256": "ea1f4d810b192db1a0423a602009f11fb3d03045859dafd90c0791b14597fd19",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Overview of call handling services",
+    "Benefits for businesses using call handling providers",
+    "Top call answering service providers in 2025",
+    "Features to look for in a call handling service",
+    "How to integrate call handling services into your business",
+    "Frequently asked questions",
+    "What is a call handling service?",
+    "How much does a call handling service cost?",
+    "Can a call handling service schedule appointments?",
+    "Is a call handling service the same as an answering machine?"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
