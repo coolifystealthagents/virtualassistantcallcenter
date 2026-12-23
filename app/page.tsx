@@ -1,3 +1,4 @@
+import { ServiceCapabilityIcon } from "./ServiceCapabilityIcon";
 import type { CSSProperties } from 'react';
 import { Header, Footer, JsonLd, Marquee, SectionHead, CTA } from './components';
 import { blogPosts, faqs, qaScorecard, roles, site, workflowSteps } from './data';
@@ -165,7 +166,7 @@ export default function Home() {
                   style={{ '--vx-delay': `${(index % 2) * 70}ms` } as CSSProperties}
                 >
                   <span className="vx-lane-tag">{laneTags[service.slug] || 'Call lane'}</span>
-                  <h3>{service.title}</h3>
+                  <h3 style={{display:"flex",alignItems:"flex-start",gap:10}}><ServiceCapabilityIcon item={service.slug}/>{service.title}</h3>
                   <p>{service.summary}</p>
                   <span className="vx-lane-arrow" aria-hidden="true">↗</span>
                 </a>
