@@ -16,6 +16,11 @@ export default function ServiceOverview({ extra, breadcrumb, scopeNote }: { extr
   const count = directory.reduce((total, group) => total + group.items.length, 0);
   return (
     <div className={styles.page}>
+      <link rel="preload" href="/fonts/dm-sans-var.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
+      <link rel="preload" href="/fonts/plex-mono-400.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
+      <link rel="preload" href="/fonts/plex-mono-500.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
+      <link rel="preload" href="/fonts/anton-400.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
+      <link rel="preload" href="/fonts/plex-mono-600.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
       <section className={styles.heroBand} aria-labelledby="services-heading">
         <div className={`${styles.wrap} ${styles.hero}`}>
           <div className={styles.heroCopy}>
