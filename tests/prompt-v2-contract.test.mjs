@@ -52,12 +52,20 @@ test('commercial layouts contain no decorative zero-padded labels or repeated la
   }
 });
 
-test('service index includes decision guidance, operating model, proof path, FAQs, and final CTA', () => {
-  assert.match(services, /service-decision-guide/);
-  assert.match(services, /service-operating-model/);
-  assert.match(services, /service-proof/);
-  assert.match(services, /service-faqs/);
-  assert.match(services, /<CTA/);
+test('service index preserves all 31 destinations, decision guidance, workflow, proof, FAQs and final CTA', () => {
+  const overview = read('app/services/ServiceOverview.tsx');
+  const directory = JSON.parse(read('app/services/optimized-directory.json'));
+  const entries = directory.flatMap(group => group.items);
+  assert.equal(entries.length, 31);
+  assert.equal(new Set(entries.map(entry => entry.path)).size, 31);
+  assert.ok(entries.every(entry => entry.image && entry.description));
+  assert.match(services, /<Header \/>/);
+  assert.match(services, /<Footer \/>/);
+  assert.match(services, /<JsonLd data=\{itemList\}/);
+  assert.match(services, /stealth-agents-team\.jpg/);
+  for (const marker of ['service-directory', 'scope-heading', 'workflow-heading', 'faq-heading', 'closingButton', 'href={service.path}']) {
+    assert.ok(overview.includes(marker), marker);
+  }
 });
 
 test('every service record supplies audience, problem, inputs, work, outputs, boundaries, scenarios, FAQs, related services, and image', () => {

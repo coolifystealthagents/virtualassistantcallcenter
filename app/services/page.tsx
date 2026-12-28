@@ -1,5 +1,5 @@
-import PhotoCatalog from "./_guide/Catalog";
-import { CTA, Footer, Header, JsonLd, PageHero, SectionHead } from '../components';
+import ServiceOverview from "./ServiceOverview";
+import { Footer, Header, JsonLd } from '../components';
 import { site } from '../data';
 import { fleetServices } from '../fleet-content';
 import type { Metadata } from 'next';
@@ -32,74 +32,12 @@ const itemList = {
   },
 };
 
-const faqs = [
-  ['Can we start with one call type?', 'Yes. A narrow first lane is easier to script, review, and improve before additional call types are added.'],
-  ['Do specialists make policy decisions?', 'No. Your team defines the approved script, access, and escalation rules. Exceptions remain with your named manager.'],
-  ['Which systems can the team use?', 'Use only the phone, calendar, CRM, help desk, or shared inbox access required for the assigned lane.'],
-  ['How is quality reviewed?', 'Review a small call sample for accuracy, tone, routing, notes, and safe escalation using an agreed scorecard.'],
-];
-
-const tags: Record<string, string> = {
-  'inbound-customer-calls': 'Inbound',
-  'outbound-lead-qualification': 'Outbound',
-  'appointment-setting': 'Scheduling',
-  'after-hours-answering': 'After hours',
-  'order-status-calls': 'Order support',
-  'patient-scheduling': 'Healthcare',
-  'real-estate-lead-intake': 'Real estate',
-  'customer-win-back-calls': 'Win-back',
-  'call-quality-assurance': 'Quality',
-  'call-disposition-reporting': 'Reporting',
-};
-
 export default function Services() {
-  return (
-    <>
-      <Header />
-      <main id="main-content" className="vx-page">
-        <JsonLd data={itemList} />
-
-        <PageHero
-          label="Philippines call support"
-          title={<>Choose the work lane before the coverage.</>}
-          lead="Start with the caller, the decision boundary, the system of record, and the required output. Then match the hours and capacity to work that is already clear."
-          artTitle="Ten lanes. One owner."
-          artNote="Inputs · records · boundaries"
-          actions={
-            <>
-              <a className="vx-btn vx-btn--orange" href="/contact-us">Map my first lane ↗</a>
-              <a className="vx-btn vx-btn--outline-light" href="#service-guide">Compare the options</a>
-            </>
-          }
-        />
-
-        <PhotoCatalog/>
-
-        <section className="vx-section vx-section--sand" id="service-guide">
-          <div className="vx-container">
-            <SectionHead
-              label="Decision guide"
-              title={<>Pick by outcome, not by job title.</>}
-              copy="The easiest lane to launch is the one with a repeatable caller type, a clear finish, and a manager who can answer exceptions."
-            />
-            <div className="vx-service-decision">
-              <article>
-                <h3>Capture and route</h3>
-                <p>Use inbound calls, after-hours answering, or real estate intake when the primary job is collecting complete context and assigning the next owner.</p>
-              </article>
-              <article>
-                <h3>Book and follow up</h3>
-                <p>Use appointment setting, lead qualification, or win-back calls when the next step follows a defined eligibility and consent rule.</p>
-              </article>
-              <article>
-                <h3>Measure and improve</h3>
-                <p>Use quality assurance or disposition reporting when managers need observable evidence, cleaner records, and coaching priorities.</p>
-              </article>
-            </div>
-          </div>
-        </section>
-
-        <section className="vx-section vx-section--white">
+  return (<>
+    <Header />
+    <main id="main-content" className="vx-page">
+      <JsonLd data={itemList} />
+      <ServiceOverview extra={<section className="vx-section vx-section--white">
           <div className="vx-contact-team-grid vx-container">
             <figure>
               <img src="/stealth-agents-team.jpg" alt="Stealth Agents team at the Bacolod office" width="953" height="540" loading="lazy" />
@@ -118,28 +56,8 @@ export default function Services() {
               </div>
             </div>
           </div>
-        </section>
-
-        <section className="vx-section">
-          <div className="vx-container">
-            <SectionHead
-              label="Frequently asked questions"
-              title={<>Clarify the lane before launch.</>}
-            />
-            <div className="vx-faq">
-              {faqs.map(([question, answer]) => (
-                <details key={question}>
-                  <summary>{question}</summary>
-                  <p>{answer}</p>
-                </details>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        <CTA />
-      </main>
-      <Footer />
-    </>
-  );
+        </section>} />
+    </main>
+    <Footer />
+  </>);
 }

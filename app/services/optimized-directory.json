@@ -1,0 +1,213 @@
+[
+  {
+    "name": "Inbound & reception",
+    "items": [
+      {
+        "path": "/services/after-hours-answering",
+        "title": "After-Hours Answering",
+        "description": "Answer approved after-hours calls and route urgent exceptions.",
+        "image": "/service-overview/c66d1f35fef5.webp"
+      },
+      {
+        "path": "/services/inbound-customer-calls",
+        "title": "Inbound Customer Calls",
+        "description": "Handle inbound inquiries, accurate notes and approved next steps.",
+        "image": "/service-overview/a23653ae0c41.webp"
+      },
+      {
+        "path": "/services/virtual-receptionist-service",
+        "title": "Virtual Receptionist",
+        "description": "Receive callers, take messages and route approved requests.",
+        "image": "/service-overview/e55acdf35871.webp"
+      },
+      {
+        "path": "/services/overflow-call-answering",
+        "title": "Overflow Call Handling for Property Management",
+        "description": "Handle property management overflow calls using approved routing.",
+        "image": "/service-overview/b05a0a9b5a9c.webp"
+      },
+      {
+        "path": "/services/inbound-lead-qualification",
+        "title": "Inbound Lead Qualification Services",
+        "description": "Qualify inbound leads against the criteria your team supplies.",
+        "image": "/service-overview/936e47d5f129.webp"
+      },
+      {
+        "path": "/services/medical-answering-service",
+        "title": "Medical Answering Service for Doctors and Physicians",
+        "description": "Route patient calls using practice-approved protocols.",
+        "image": "/service-overview/4c2eb3906836.webp"
+      },
+      {
+        "path": "/services/ecommerce-answering-service",
+        "title": "Ecommerce Answering Service for Online Stores",
+        "description": "Answer order and product inquiries using approved scripts.",
+        "image": "/service-overview/d266ec3916fc.webp"
+      },
+      {
+        "path": "/services/virtual-receptionist-lead-capture",
+        "title": "Lead Capture & CRM Entry Reception",
+        "description": "Capture caller details and log approved CRM records.",
+        "image": "/service-overview/c4f8e78eabe4.webp"
+      },
+      {
+        "path": "/services/answering-service-appointment-scheduling",
+        "title": "Appointment Scheduling Answering Service",
+        "description": "Schedule appointments within approved availability and booking rules.",
+        "image": "/service-overview/3e19a536394f.webp"
+      },
+      {
+        "path": "/services/inbound-lead-capture-crm",
+        "title": "Real Estate Lead Capture & CRM Submission",
+        "description": "Capture real estate inquiries and enter approved CRM details.",
+        "image": "/service-overview/376d6484bd3e.webp"
+      }
+    ]
+  },
+  {
+    "name": "Scheduling & reservations",
+    "items": [
+      {
+        "path": "/services/real-estate-appointment-scheduling",
+        "title": "Appointment Scheduling for Agents & Brokers",
+        "description": "Schedule agent and broker appointments within approved criteria.",
+        "image": "/service-overview/d864dd1b5eae.webp"
+      },
+      {
+        "path": "/services/appointment-setting",
+        "title": "Appointment Setting",
+        "description": "Book appointments and record prospect follow-up.",
+        "image": "/service-overview/52dae7031751.webp"
+      },
+      {
+        "path": "/services/cold-calling-services-for-b2b-appointment-setting",
+        "title": "B2B Cold Calling and Appointment Setting Service",
+        "description": "Make approved B2B outreach calls and track responses.",
+        "image": "/service-overview/a527a0a153ba.webp"
+      },
+      {
+        "path": "/services/on-call-scheduling-and-notification-service",
+        "title": "On-Call Scheduling and Call Notification",
+        "description": "Record on-call requests and notify the assigned contact.",
+        "image": "/service-overview/d86f578a65ed.webp"
+      },
+      {
+        "path": "/services/patient-scheduling",
+        "title": "Patient Scheduling",
+        "description": "Coordinate patient scheduling within approved practice rules.",
+        "image": "/service-overview/485db057803c.webp"
+      }
+    ]
+  },
+  {
+    "name": "Customer support",
+    "items": [
+      {
+        "path": "/services/order-status-calls",
+        "title": "Order Status Calls",
+        "description": "Track order inquiries and route fulfillment exceptions.",
+        "image": "/service-overview/f93b35829d3d.webp"
+      },
+      {
+        "path": "/services/customer-satisfaction-survey-call-service",
+        "title": "Outbound Customer Satisfaction Survey Calls by Filipino Virtual Agents",
+        "description": "Collect approved customer feedback and record survey responses.",
+        "image": "/service-overview/0bdcfba2ffeb.webp"
+      },
+      {
+        "path": "/services/customer-win-back-calls",
+        "title": "Customer Win-Back Calls",
+        "description": "Contact assigned customers using approved win-back scripts.",
+        "image": "/service-overview/52628e6063a1.webp"
+      },
+      {
+        "path": "/services/subscription-renewal-and-cancellation-support",
+        "title": "Subscription Renewal, Upgrade and Cancellation Handling",
+        "description": "Record subscription requests and route approval exceptions.",
+        "image": "/service-overview/8521fa5f1706.webp"
+      },
+      {
+        "path": "/services/outsourced-customer-service",
+        "title": "Customer Service & Returns Outsourcing",
+        "description": "Handle routine service and returns inquiries under approved rules.",
+        "image": "/service-overview/a9ea295b3d7b.webp"
+      },
+      {
+        "path": "/services/order-entry-service",
+        "title": "Order Entry & Support",
+        "description": "Record customer order details and flag fulfillment exceptions.",
+        "image": "/service-overview/7f66eb0f95d8.webp"
+      },
+      {
+        "path": "/services/outsourced-ecommerce-customer-support-desk",
+        "title": "Voice Support Desk for Ecommerce and Retail Customers",
+        "description": "Answer retail customer calls and track support handoffs.",
+        "image": "/service-overview/bdbaaa1ec15a.webp"
+      }
+    ]
+  },
+  {
+    "name": "Outbound & sales",
+    "items": [
+      {
+        "path": "/services/real-estate-lead-intake",
+        "title": "Real Estate Lead Intake",
+        "description": "Capture property inquiries and route leads to the named owner.",
+        "image": "/service-overview/4e14bf919b55.webp"
+      },
+      {
+        "path": "/services/outbound-calling-service",
+        "title": "Outbound Calling Services for US Businesses",
+        "description": "Make approved outbound calls and maintain contact records.",
+        "image": "/service-overview/8edf6e22ea67.webp"
+      },
+      {
+        "path": "/services/lead-follow-up-calls",
+        "title": "Lead Follow-Up and Qualification Calls by Filipino Virtual Assistants",
+        "description": "Follow up with assigned leads and log qualification responses.",
+        "image": "/service-overview/27e7371c83b5.webp"
+      },
+      {
+        "path": "/services/outbound-lead-qualification",
+        "title": "Outbound Lead Qualification",
+        "description": "Gather approved prospect information and route qualified leads.",
+        "image": "/service-overview/f6e63d558fda.webp"
+      }
+    ]
+  },
+  {
+    "name": "Call operations & reporting",
+    "items": [
+      {
+        "path": "/services/message-taking-and-call-transfer-service",
+        "title": "Message Taking, FAQ Answering & Call Transfers",
+        "description": "Record messages, answer approved FAQs and transfer calls.",
+        "image": "/service-overview/db9dbe489ae1.webp"
+      },
+      {
+        "path": "/services/subscription-renewal-call-services",
+        "title": "Subscription Renewal Reminder & Save Call Services",
+        "description": "Make approved renewal reminder calls and log requests.",
+        "image": "/service-overview/ad8c8afcfe46.webp"
+      },
+      {
+        "path": "/services/call-disposition-reporting",
+        "title": "Call Disposition Reporting",
+        "description": "Track call dispositions, outcomes and unresolved follow-ups.",
+        "image": "/service-overview/c26aa2eac7b6.webp"
+      },
+      {
+        "path": "/services/custom-call-scripting-service",
+        "title": "Custom Call Scripting for Answering Services",
+        "description": "Prepare scripts for manager review and maintain approved versions.",
+        "image": "/service-overview/01709f9ddaf6.webp"
+      },
+      {
+        "path": "/services/call-quality-assurance",
+        "title": "Call Quality Assurance",
+        "description": "Sample call records against approved quality criteria and flag gaps.",
+        "image": "/service-overview/7d5d76767950.webp"
+      }
+    ]
+  }
+]

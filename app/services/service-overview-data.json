@@ -1,0 +1,75 @@
+{
+  "heading": "CLEAR CALLS. BETTER HANDOFFS.",
+  "intro": "Explore Philippines-based call support for answering, scheduling, customer follow-up and reporting around the scripts and decision boundaries your team approves.",
+  "directory": "Call center services",
+  "dirIntro": "Find the recurring work your team needs to assign within a clear scope.",
+  "scopeTitle": "Every call has a clear next owner",
+  "scopeIntro": "Agree on the required inputs, expected output, permissions and decision owner before assigning the work.",
+  "scope": [
+    [
+      "Inbound, reception and appointment coverage",
+      "Define routine tasks, required inputs and approved operating instructions."
+    ],
+    [
+      "Customer follow-up, outreach and call reporting",
+      "Maintain records, track handoffs and bring exceptions to the named reviewer."
+    ],
+    [
+      "Decisions and approvals",
+      "Your manager retains policy, pricing, refunds, consent rules, sensitive exceptions, clinical decisions and final approvals."
+    ]
+  ],
+  "workflow": [
+    [
+      "Define the assignment",
+      "Start with a call answering or appointment queue. Agree on volume, priorities and expected output."
+    ],
+    [
+      "Match relevant experience",
+      "Discuss the systems, skills and hours of coverage required for the assignment."
+    ],
+    [
+      "Set up the handoff",
+      "Confirm approved scripts, phone systems, CRM permissions and escalation contacts. Agree on an initial representative assignment."
+    ],
+    [
+      "Review and refine",
+      "With your named owner, review call samples, accurate notes and unresolved requests before expanding the scope."
+    ]
+  ],
+  "faqIntro": "Clarify the assignment, access and review responsibilities before starting.",
+  "faq": [
+    [
+      "Can we start with a call answering or appointment queue?",
+      "Yes. Agree on the expected output, recurring tasks and named reviewer before adding related responsibilities."
+    ],
+    [
+      "Can the assistant work in our existing systems?",
+      "Discuss approved scripts, phone systems, CRM permissions and escalation contacts during scoping. Your team controls permissions and training."
+    ],
+    [
+      "Who approves the completed work?",
+      "Your manager retains policy, pricing, refunds, consent rules, sensitive exceptions, clinical decisions and final approvals."
+    ],
+    [
+      "What should we prepare for the first consultation?",
+      "Bring a redacted example, expected workload and review criteria. Discuss how to review call samples, accurate notes and unresolved requests."
+    ]
+  ],
+  "close": [
+    "Discuss the work you need to hand over.",
+    "Share the recurring tasks, systems, coverage requirements and review process. We can help define a useful starting assignment."
+  ],
+  "heroId": "",
+  "ctaId": "",
+  "directoryId": "",
+  "scopeCtaId": "",
+  "heroLabel": "Contact us",
+  "ctaLabel": "Book a Free Consultation",
+  "hero": {
+    "src": "/service-overview/hero.webp",
+    "alt": "Headset-equipped call support specialists working together at their desks",
+    "width": 1320,
+    "height": 754
+  }
+}
