@@ -1,0 +1,892 @@
+Series,Occupation,Question,Answer,Value,N,Period,Lower bound,Upper bound,Source URL
+Occupations (%),Chief Executives,Frequency of Decision Making,Every day,72.35,36,08/2023,57.4446,83.5338,https://www.onetonline.org/link/details/11-1011.00
+Occupations (%),Chief Sustainability Officers,Frequency of Decision Making,Every day,25.93,27,08/2021,,,https://www.onetonline.org/link/details/11-1011.03
+Occupations (%),General and Operations Managers,Frequency of Decision Making,Every day,93.36,22,08/2023,69.3503,98.8701,https://www.onetonline.org/link/details/11-1021.00
+Occupations (%),Advertising and Promotions Managers,Frequency of Decision Making,Every day,42.46,17,08/2026,19.5804,69.1082,https://www.onetonline.org/link/details/11-2011.00
+Occupations (%),Marketing Managers,Frequency of Decision Making,Every day,55.78,20,08/2026,22.9593,84.2295,https://www.onetonline.org/link/details/11-2021.00
+Occupations (%),Sales Managers,Frequency of Decision Making,Every day,50.0,20,08/2025,,,https://www.onetonline.org/link/details/11-2022.00
+Occupations (%),Public Relations Managers,Frequency of Decision Making,Every day,55.56,36,08/2026,,,https://www.onetonline.org/link/details/11-2032.00
+Occupations (%),Administrative Services Managers,Frequency of Decision Making,Every day,41.83,44,07/2017,26.1936,59.3002,https://www.onetonline.org/link/details/11-3012.00
+Occupations (%),Facilities Managers,Frequency of Decision Making,Every day,65.42,33,08/2024,39.7725,84.4214,https://www.onetonline.org/link/details/11-3013.00
+Occupations (%),Security Managers,Frequency of Decision Making,Every day,33.33,18,08/2025,,,https://www.onetonline.org/link/details/11-3013.01
+Occupations (%),Computer and Information Systems Managers,Frequency of Decision Making,Every day,44.52,21,07/2016,15.7747,77.4709,https://www.onetonline.org/link/details/11-3021.00
+Occupations (%),Financial Managers,Frequency of Decision Making,Every day,40.75,22,08/2022,17.9579,68.3570,https://www.onetonline.org/link/details/11-3031.00
+Occupations (%),Treasurers and Controllers,Frequency of Decision Making,Every day,48.0,25,08/2026,,,https://www.onetonline.org/link/details/11-3031.01
+Occupations (%),Investment Fund Managers,Frequency of Decision Making,Every day,65.91,29,07/2014,41.6666,83.9605,https://www.onetonline.org/link/details/11-3031.03
+Occupations (%),Industrial Production Managers,Frequency of Decision Making,Every day,66.29,43,08/2021,45.2264,82.4021,https://www.onetonline.org/link/details/11-3051.00
+Occupations (%),Geothermal Production Managers,Frequency of Decision Making,Every day,52.46,17,07/2011,25.0041,78.5080,https://www.onetonline.org/link/details/11-3051.02
+Occupations (%),Biofuels Production Managers,Frequency of Decision Making,Every day,82.39,20,07/2016,53.1349,95.0749,https://www.onetonline.org/link/details/11-3051.03
+Occupations (%),Biomass Power Plant Managers,Frequency of Decision Making,Every day,59.5,21,08/2020,34.2895,80.5364,https://www.onetonline.org/link/details/11-3051.04
+Occupations (%),Hydroelectric Production Managers,Frequency of Decision Making,Every day,55.94,28,07/2016,35.7132,74.3658,https://www.onetonline.org/link/details/11-3051.06
+Occupations (%),Purchasing Managers,Frequency of Decision Making,Every day,31.58,19,08/2023,,,https://www.onetonline.org/link/details/11-3061.00
+Occupations (%),Supply Chain Managers,Frequency of Decision Making,Every day,30.0,20,07/2017,,,https://www.onetonline.org/link/details/11-3071.04
+Occupations (%),Compensation and Benefits Managers,Frequency of Decision Making,Every day,38.1,21,08/2023,,,https://www.onetonline.org/link/details/11-3111.00
+Occupations (%),Human Resources Managers,Frequency of Decision Making,Every day,50.0,22,08/2025,,,https://www.onetonline.org/link/details/11-3121.00
+Occupations (%),Training and Development Managers,Frequency of Decision Making,Every day,14.29,28,08/2024,,,https://www.onetonline.org/link/details/11-3131.00
+Occupations (%),Construction Managers,Frequency of Decision Making,Every day,45.0,20,08/2025,,,https://www.onetonline.org/link/details/11-9021.00
+Occupations (%),"Education and Childcare Administrators, Preschool and Daycare",Frequency of Decision Making,Every day,76.09,46,08/2026,,,https://www.onetonline.org/link/details/11-9031.00
+Occupations (%),"Education Administrators, Kindergarten through Secondary",Frequency of Decision Making,Every day,54.96,41,08/2026,28.7980,78.6412,https://www.onetonline.org/link/details/11-9032.00
+Occupations (%),"Education Administrators, Postsecondary",Frequency of Decision Making,Every day,56.72,42,08/2018,40.6543,71.4841,https://www.onetonline.org/link/details/11-9033.00
+Occupations (%),Architectural and Engineering Managers,Frequency of Decision Making,Every day,35.34,19,08/2020,21.3716,52.3571,https://www.onetonline.org/link/details/11-9041.00
+Occupations (%),Biofuels/Biodiesel Technology and Product Development Managers,Frequency of Decision Making,Every day,50.73,34,07/2014,26.1462,74.9631,https://www.onetonline.org/link/details/11-9041.01
+Occupations (%),Food Service Managers,Frequency of Decision Making,Every day,69.82,34,08/2025,39.8254,88.9920,https://www.onetonline.org/link/details/11-9051.00
+Occupations (%),Gambling Managers,Frequency of Decision Making,Every day,85.86,28,08/2023,70.5590,93.8954,https://www.onetonline.org/link/details/11-9071.00
+Occupations (%),"Entertainment and Recreation Managers, Except Gambling",Frequency of Decision Making,Every day,40.63,30,08/2026,20.3082,64.7580,https://www.onetonline.org/link/details/11-9072.00
+Occupations (%),Lodging Managers,Frequency of Decision Making,Every day,80.15,15,07/2017,44.6184,95.2921,https://www.onetonline.org/link/details/11-9081.00
+Occupations (%),Medical and Health Services Managers,Frequency of Decision Making,Every day,48.15,27,08/2022,,,https://www.onetonline.org/link/details/11-9111.00
+Occupations (%),Natural Sciences Managers,Frequency of Decision Making,Every day,10.81,22,08/2021,3.4109,29.3664,https://www.onetonline.org/link/details/11-9121.00
+Occupations (%),Clinical Research Coordinators,Frequency of Decision Making,Every day,18.12,19,08/2021,6.2300,42.4492,https://www.onetonline.org/link/details/11-9121.01
+Occupations (%),Water Resource Specialists,Frequency of Decision Making,Every day,23.81,21,08/2020,,,https://www.onetonline.org/link/details/11-9121.02
+Occupations (%),Postmasters and Mail Superintendents,Frequency of Decision Making,Every day,65.06,28,07/2016,40.0434,83.8481,https://www.onetonline.org/link/details/11-9131.00
+Occupations (%),"Property, Real Estate, and Community Association Managers",Frequency of Decision Making,Every day,48.15,27,08/2026,,,https://www.onetonline.org/link/details/11-9141.00
+Occupations (%),Social and Community Service Managers,Frequency of Decision Making,Every day,60.73,23,08/2018,34.4791,81.9617,https://www.onetonline.org/link/details/11-9151.00
+Occupations (%),Emergency Management Directors,Frequency of Decision Making,Every day,28.57,21,08/2023,,,https://www.onetonline.org/link/details/11-9161.00
+Occupations (%),Funeral Home Managers,Frequency of Decision Making,Every day,71.58,20,08/2024,43.6502,89.1218,https://www.onetonline.org/link/details/11-9171.00
+Occupations (%),Fitness and Wellness Coordinators,Frequency of Decision Making,Every day,24.0,25,08/2022,,,https://www.onetonline.org/link/details/11-9179.01
+Occupations (%),Regulatory Affairs Managers,Frequency of Decision Making,Every day,34.78,23,08/2024,,,https://www.onetonline.org/link/details/11-9199.01
+Occupations (%),Compliance Managers,Frequency of Decision Making,Every day,48.74,26,08/2019,23.3815,74.7670,https://www.onetonline.org/link/details/11-9199.02
+Occupations (%),Loss Prevention Managers,Frequency of Decision Making,Every day,45.45,22,08/2019,,,https://www.onetonline.org/link/details/11-9199.08
+Occupations (%),Wind Energy Operations Managers,Frequency of Decision Making,Every day,40.99,21,08/2021,16.1241,71.5164,https://www.onetonline.org/link/details/11-9199.09
+Occupations (%),Wind Energy Development Managers,Frequency of Decision Making,Every day,21.24,19,07/2016,7.4856,47.3224,https://www.onetonline.org/link/details/11-9199.10
+Occupations (%),Brownfield Redevelopment Specialists and Site Managers,Frequency of Decision Making,Every day,22.73,22,08/2021,,,https://www.onetonline.org/link/details/11-9199.11
+Occupations (%),"Agents and Business Managers of Artists, Performers, and Athletes",Frequency of Decision Making,Every day,71.48,21,08/2020,38.2816,91.0092,https://www.onetonline.org/link/details/13-1011.00
+Occupations (%),"Buyers and Purchasing Agents, Farm Products",Frequency of Decision Making,Every day,84.16,13,08/2026,47.4051,96.9052,https://www.onetonline.org/link/details/13-1021.00
+Occupations (%),"Purchasing Agents, Except Wholesale, Retail, and Farm Products",Frequency of Decision Making,Every day,52.63,19,08/2025,,,https://www.onetonline.org/link/details/13-1023.00
+Occupations (%),"Claims Adjusters, Examiners, and Investigators",Frequency of Decision Making,Every day,92.95,45,08/2022,80.2149,97.7239,https://www.onetonline.org/link/details/13-1031.00
+Occupations (%),"Insurance Appraisers, Auto Damage",Frequency of Decision Making,Every day,79.72,22,07/2016,42.5529,95.4262,https://www.onetonline.org/link/details/13-1032.00
+Occupations (%),Environmental Compliance Inspectors,Frequency of Decision Making,Every day,15.79,19,08/2021,,,https://www.onetonline.org/link/details/13-1041.01
+Occupations (%),Equal Opportunity Representatives and Officers,Frequency of Decision Making,Every day,43.45,40,07/2015,21.6422,68.1251,https://www.onetonline.org/link/details/13-1041.03
+Occupations (%),Government Property Inspectors and Investigators,Frequency of Decision Making,Every day,57.93,18,07/2016,23.4315,86.0988,https://www.onetonline.org/link/details/13-1041.04
+Occupations (%),Coroners,Frequency of Decision Making,Every day,55.0,20,08/2024,,,https://www.onetonline.org/link/details/13-1041.06
+Occupations (%),Regulatory Affairs Specialists,Frequency of Decision Making,Every day,11.11,27,08/2026,,,https://www.onetonline.org/link/details/13-1041.07
+Occupations (%),Customs Brokers,Frequency of Decision Making,Every day,70.0,20,08/2026,,,https://www.onetonline.org/link/details/13-1041.08
+Occupations (%),Cost Estimators,Frequency of Decision Making,Every day,13.64,22,08/2023,,,https://www.onetonline.org/link/details/13-1051.00
+Occupations (%),Farm Labor Contractors,Frequency of Decision Making,Every day,52.83,14,08/2026,31.9169,72.7883,https://www.onetonline.org/link/details/13-1074.00
+Occupations (%),Labor Relations Specialists,Frequency of Decision Making,Every day,36.84,19,08/2023,,,https://www.onetonline.org/link/details/13-1075.00
+Occupations (%),Logisticians,Frequency of Decision Making,Every day,33.33,24,07/2016,,,https://www.onetonline.org/link/details/13-1081.00
+Occupations (%),Logistics Engineers,Frequency of Decision Making,Every day,8.7,23,08/2025,,,https://www.onetonline.org/link/details/13-1081.01
+Occupations (%),Logistics Analysts,Frequency of Decision Making,Every day,27.27,22,08/2020,,,https://www.onetonline.org/link/details/13-1081.02
+Occupations (%),Project Management Specialists,Frequency of Decision Making,Every day,33.33,33,08/2026,,,https://www.onetonline.org/link/details/13-1082.00
+Occupations (%),Management Analysts,Frequency of Decision Making,Every day,35.0,20,08/2022,,,https://www.onetonline.org/link/details/13-1111.00
+Occupations (%),"Meeting, Convention, and Event Planners",Frequency of Decision Making,Every day,64.1,25,07/2016,34.3817,85.8871,https://www.onetonline.org/link/details/13-1121.00
+Occupations (%),Fundraisers,Frequency of Decision Making,Every day,33.33,21,08/2021,,,https://www.onetonline.org/link/details/13-1131.00
+Occupations (%),"Compensation, Benefits, and Job Analysis Specialists",Frequency of Decision Making,Every day,42.86,21,08/2024,,,https://www.onetonline.org/link/details/13-1141.00
+Occupations (%),Training and Development Specialists,Frequency of Decision Making,Every day,18.18,22,08/2022,,,https://www.onetonline.org/link/details/13-1151.00
+Occupations (%),Market Research Analysts and Marketing Specialists,Frequency of Decision Making,Every day,25.0,20,08/2026,,,https://www.onetonline.org/link/details/13-1161.00
+Occupations (%),Search Marketing Strategists,Frequency of Decision Making,Every day,17.39,23,08/2021,,,https://www.onetonline.org/link/details/13-1161.01
+Occupations (%),Business Continuity Planners,Frequency of Decision Making,Every day,13.64,22,08/2025,,,https://www.onetonline.org/link/details/13-1199.04
+Occupations (%),Sustainability Specialists,Frequency of Decision Making,Every day,8.7,23,08/2020,,,https://www.onetonline.org/link/details/13-1199.05
+Occupations (%),Online Merchants,Frequency of Decision Making,Every day,60.0,26,07/2014,34.9456,80.7255,https://www.onetonline.org/link/details/13-1199.06
+Occupations (%),Security Management Specialists,Frequency of Decision Making,Every day,31.58,19,08/2025,,,https://www.onetonline.org/link/details/13-1199.07
+Occupations (%),Accountants and Auditors,Frequency of Decision Making,Every day,27.59,29,08/2026,,,https://www.onetonline.org/link/details/13-2011.00
+Occupations (%),Appraisers of Personal and Business Property,Frequency of Decision Making,Every day,26.09,23,08/2025,,,https://www.onetonline.org/link/details/13-2022.00
+Occupations (%),Appraisers and Assessors of Real Estate,Frequency of Decision Making,Every day,39.13,23,08/2025,,,https://www.onetonline.org/link/details/13-2023.00
+Occupations (%),Budget Analysts,Frequency of Decision Making,Every day,63.82,16,08/2024,31.2282,87.2693,https://www.onetonline.org/link/details/13-2031.00
+Occupations (%),Credit Analysts,Frequency of Decision Making,Every day,40.0,20,08/2020,,,https://www.onetonline.org/link/details/13-2041.00
+Occupations (%),Personal Financial Advisors,Frequency of Decision Making,Every day,40.0,25,08/2024,,,https://www.onetonline.org/link/details/13-2052.00
+Occupations (%),Insurance Underwriters,Frequency of Decision Making,Every day,63.33,30,08/2018,,,https://www.onetonline.org/link/details/13-2053.00
+Occupations (%),Financial Examiners,Frequency of Decision Making,Every day,17.39,23,08/2020,,,https://www.onetonline.org/link/details/13-2061.00
+Occupations (%),Credit Counselors,Frequency of Decision Making,Every day,58.62,29,08/2026,,,https://www.onetonline.org/link/details/13-2071.00
+Occupations (%),Loan Officers,Frequency of Decision Making,Every day,84.41,22,08/2020,52.2569,96.4010,https://www.onetonline.org/link/details/13-2072.00
+Occupations (%),Tax Preparers,Frequency of Decision Making,Every day,30.0,20,08/2025,,,https://www.onetonline.org/link/details/13-2082.00
+Occupations (%),Financial Quantitative Analysts,Frequency of Decision Making,Every day,36.84,19,08/2023,,,https://www.onetonline.org/link/details/13-2099.01
+Occupations (%),"Fraud Examiners, Investigators and Analysts",Frequency of Decision Making,Every day,37.5,24,08/2026,,,https://www.onetonline.org/link/details/13-2099.04
+Occupations (%),Computer Systems Analysts,Frequency of Decision Making,Every day,15.27,22,08/2023,2.2450,58.5751,https://www.onetonline.org/link/details/15-1211.00
+Occupations (%),Health Informatics Specialists,Frequency of Decision Making,Every day,28.57,21,08/2024,,,https://www.onetonline.org/link/details/15-1211.01
+Occupations (%),Information Security Analysts,Frequency of Decision Making,Every day,30.83,25,08/2018,13.9875,54.9803,https://www.onetonline.org/link/details/15-1212.00
+Occupations (%),Computer and Information Research Scientists,Frequency of Decision Making,Every day,8.7,17,08/2019,2.2239,28.5373,https://www.onetonline.org/link/details/15-1221.00
+Occupations (%),Computer Network Support Specialists,Frequency of Decision Making,Every day,29.99,42,07/2014,15.0489,50.8716,https://www.onetonline.org/link/details/15-1231.00
+Occupations (%),Computer Network Architects,Frequency of Decision Making,Every day,25.0,20,08/2024,,,https://www.onetonline.org/link/details/15-1241.00
+Occupations (%),Telecommunications Engineering Specialists,Frequency of Decision Making,Every day,22.58,31,08/2026,,,https://www.onetonline.org/link/details/15-1241.01
+Occupations (%),Database Administrators,Frequency of Decision Making,Every day,17.09,20,08/2023,4.5858,46.9194,https://www.onetonline.org/link/details/15-1242.00
+Occupations (%),Database Architects,Frequency of Decision Making,Every day,19.05,21,08/2023,,,https://www.onetonline.org/link/details/15-1243.00
+Occupations (%),Data Warehousing Specialists,Frequency of Decision Making,Every day,4.35,23,08/2018,,,https://www.onetonline.org/link/details/15-1243.01
+Occupations (%),Network and Computer Systems Administrators,Frequency of Decision Making,Every day,33.33,30,08/2026,,,https://www.onetonline.org/link/details/15-1244.00
+Occupations (%),Computer Programmers,Frequency of Decision Making,Every day,10.43,21,08/2018,1.5646,46.0611,https://www.onetonline.org/link/details/15-1251.00
+Occupations (%),Software Developers,Frequency of Decision Making,Every day,2.73,28,08/2025,0.3562,18.0110,https://www.onetonline.org/link/details/15-1252.00
+Occupations (%),Software Quality Assurance Analysts and Testers,Frequency of Decision Making,Every day,18.18,33,08/2022,,,https://www.onetonline.org/link/details/15-1253.00
+Occupations (%),Web Developers,Frequency of Decision Making,Every day,25.0,24,07/2017,,,https://www.onetonline.org/link/details/15-1254.00
+Occupations (%),Video Game Designers,Frequency of Decision Making,Every day,10.0,20,08/2022,,,https://www.onetonline.org/link/details/15-1255.01
+Occupations (%),Web Administrators,Frequency of Decision Making,Every day,40.0,20,08/2018,,,https://www.onetonline.org/link/details/15-1299.01
+Occupations (%),Geographic Information Systems Technologists and Technicians,Frequency of Decision Making,Every day,14.34,16,08/2026,2.7672,49.6196,https://www.onetonline.org/link/details/15-1299.02
+Occupations (%),Document Management Specialists,Frequency of Decision Making,Every day,15.79,19,08/2021,,,https://www.onetonline.org/link/details/15-1299.03
+Occupations (%),Penetration Testers,Frequency of Decision Making,Every day,38.89,18,08/2026,,,https://www.onetonline.org/link/details/15-1299.04
+Occupations (%),Information Security Engineers,Frequency of Decision Making,Every day,42.11,19,08/2025,,,https://www.onetonline.org/link/details/15-1299.05
+Occupations (%),Digital Forensics Analysts,Frequency of Decision Making,Every day,46.15,26,08/2026,,,https://www.onetonline.org/link/details/15-1299.06
+Occupations (%),Blockchain Engineers,Frequency of Decision Making,Every day,35.71,14,08/2026,,,https://www.onetonline.org/link/details/15-1299.07
+Occupations (%),Computer Systems Engineers/Architects,Frequency of Decision Making,Every day,33.33,21,08/2024,,,https://www.onetonline.org/link/details/15-1299.08
+Occupations (%),Information Technology Project Managers,Frequency of Decision Making,Every day,30.0,20,08/2019,,,https://www.onetonline.org/link/details/15-1299.09
+Occupations (%),Actuaries,Frequency of Decision Making,Every day,5.88,34,08/2026,,,https://www.onetonline.org/link/details/15-2011.00
+Occupations (%),Mathematicians,Frequency of Decision Making,Every day,5.0,20,08/2025,,,https://www.onetonline.org/link/details/15-2021.00
+Occupations (%),Operations Research Analysts,Frequency of Decision Making,Every day,9.52,21,08/2024,,,https://www.onetonline.org/link/details/15-2031.00
+Occupations (%),Statisticians,Frequency of Decision Making,Every day,4.76,21,08/2024,,,https://www.onetonline.org/link/details/15-2041.00
+Occupations (%),Biostatisticians,Frequency of Decision Making,Every day,17.39,23,08/2021,,,https://www.onetonline.org/link/details/15-2041.01
+Occupations (%),Data Scientists,Frequency of Decision Making,Every day,13.04,23,08/2026,,,https://www.onetonline.org/link/details/15-2051.00
+Occupations (%),Business Intelligence Analysts,Frequency of Decision Making,Every day,18.18,22,08/2024,,,https://www.onetonline.org/link/details/15-2051.01
+Occupations (%),Clinical Data Managers,Frequency of Decision Making,Every day,20.0,20,07/2016,,,https://www.onetonline.org/link/details/15-2051.02
+Occupations (%),Bioinformatics Technicians,Frequency of Decision Making,Every day,17.85,22,07/2014,4.2818,51.3600,https://www.onetonline.org/link/details/15-2099.01
+Occupations (%),"Architects, Except Landscape and Naval",Frequency of Decision Making,Every day,39.13,23,08/2026,,,https://www.onetonline.org/link/details/17-1011.00
+Occupations (%),Landscape Architects,Frequency of Decision Making,Every day,15.0,20,08/2025,,,https://www.onetonline.org/link/details/17-1012.00
+Occupations (%),Cartographers and Photogrammetrists,Frequency of Decision Making,Every day,10.79,16,08/2018,0.9489,60.4164,https://www.onetonline.org/link/details/17-1021.00
+Occupations (%),Surveyors,Frequency of Decision Making,Every day,45.0,20,08/2023,,,https://www.onetonline.org/link/details/17-1022.00
+Occupations (%),Geodetic Surveyors,Frequency of Decision Making,Every day,25.0,24,08/2022,,,https://www.onetonline.org/link/details/17-1022.01
+Occupations (%),Aerospace Engineers,Frequency of Decision Making,Every day,24.67,12,08/2026,11.5773,45.0227,https://www.onetonline.org/link/details/17-2011.00
+Occupations (%),Agricultural Engineers,Frequency of Decision Making,Every day,10.0,20,08/2024,,,https://www.onetonline.org/link/details/17-2021.00
+Occupations (%),Bioengineers and Biomedical Engineers,Frequency of Decision Making,Every day,0.0,23,08/2024,,,https://www.onetonline.org/link/details/17-2031.00
+Occupations (%),Chemical Engineers,Frequency of Decision Making,Every day,21.74,23,08/2025,,,https://www.onetonline.org/link/details/17-2041.00
+Occupations (%),Civil Engineers,Frequency of Decision Making,Every day,38.1,21,08/2021,,,https://www.onetonline.org/link/details/17-2051.00
+Occupations (%),Transportation Engineers,Frequency of Decision Making,Every day,27.27,22,08/2023,,,https://www.onetonline.org/link/details/17-2051.01
+Occupations (%),Water/Wastewater Engineers,Frequency of Decision Making,Every day,26.09,23,08/2020,,,https://www.onetonline.org/link/details/17-2051.02
+Occupations (%),Computer Hardware Engineers,Frequency of Decision Making,Every day,0.0,28,08/2021,,,https://www.onetonline.org/link/details/17-2061.00
+Occupations (%),Electrical Engineers,Frequency of Decision Making,Every day,39.21,19,08/2023,15.0630,70.1048,https://www.onetonline.org/link/details/17-2071.00
+Occupations (%),"Electronics Engineers, Except Computer",Frequency of Decision Making,Every day,0.6,19,08/2022,0.0706,4.8940,https://www.onetonline.org/link/details/17-2072.00
+Occupations (%),Radio Frequency Identification Device Specialists,Frequency of Decision Making,Every day,34.1,30,07/2015,16.2709,57.9524,https://www.onetonline.org/link/details/17-2072.01
+Occupations (%),Environmental Engineers,Frequency of Decision Making,Every day,15.79,19,08/2024,,,https://www.onetonline.org/link/details/17-2081.00
+Occupations (%),Fire-Prevention and Protection Engineers,Frequency of Decision Making,Every day,23.08,26,08/2025,,,https://www.onetonline.org/link/details/17-2111.02
+Occupations (%),Industrial Engineers,Frequency of Decision Making,Every day,37.22,23,08/2020,21.6673,55.9550,https://www.onetonline.org/link/details/17-2112.00
+Occupations (%),Human Factors Engineers and Ergonomists,Frequency of Decision Making,Every day,0.0,19,08/2024,,,https://www.onetonline.org/link/details/17-2112.01
+Occupations (%),Validation Engineers,Frequency of Decision Making,Every day,25.0,20,08/2018,,,https://www.onetonline.org/link/details/17-2112.02
+Occupations (%),Manufacturing Engineers,Frequency of Decision Making,Every day,15.38,26,07/2017,,,https://www.onetonline.org/link/details/17-2112.03
+Occupations (%),Marine Engineers and Naval Architects,Frequency of Decision Making,Every day,0.0,18,08/2025,,,https://www.onetonline.org/link/details/17-2121.00
+Occupations (%),Materials Engineers,Frequency of Decision Making,Every day,12.0,25,08/2026,,,https://www.onetonline.org/link/details/17-2131.00
+Occupations (%),Mechanical Engineers,Frequency of Decision Making,Every day,27.0,27,08/2024,7.3550,63.2824,https://www.onetonline.org/link/details/17-2141.00
+Occupations (%),Fuel Cell Engineers,Frequency of Decision Making,Every day,4.55,22,08/2022,,,https://www.onetonline.org/link/details/17-2141.01
+Occupations (%),Automotive Engineers,Frequency of Decision Making,Every day,14.29,21,08/2022,,,https://www.onetonline.org/link/details/17-2141.02
+Occupations (%),"Mining and Geological Engineers, Including Mining Safety Engineers",Frequency of Decision Making,Every day,34.63,20,08/2018,13.6240,64.0201,https://www.onetonline.org/link/details/17-2151.00
+Occupations (%),Nuclear Engineers,Frequency of Decision Making,Every day,10.53,19,08/2024,,,https://www.onetonline.org/link/details/17-2161.00
+Occupations (%),Petroleum Engineers,Frequency of Decision Making,Every day,53.94,19,08/2020,26.4935,79.1916,https://www.onetonline.org/link/details/17-2171.00
+Occupations (%),"Energy Engineers, Except Wind and Solar",Frequency of Decision Making,Every day,33.33,18,08/2026,,,https://www.onetonline.org/link/details/17-2199.03
+Occupations (%),Microsystems Engineers,Frequency of Decision Making,Every day,12.31,18,07/2016,1.4486,57.2618,https://www.onetonline.org/link/details/17-2199.06
+Occupations (%),Photonics Engineers,Frequency of Decision Making,Every day,0.0,23,08/2018,,,https://www.onetonline.org/link/details/17-2199.07
+Occupations (%),Robotics Engineers,Frequency of Decision Making,Every day,30.0,30,08/2018,,,https://www.onetonline.org/link/details/17-2199.08
+Occupations (%),Nanosystems Engineers,Frequency of Decision Making,Every day,14.29,21,08/2023,,,https://www.onetonline.org/link/details/17-2199.09
+Occupations (%),Wind Energy Engineers,Frequency of Decision Making,Every day,24.85,37,07/2012,14.0738,40.0419,https://www.onetonline.org/link/details/17-2199.10
+Occupations (%),Solar Energy Systems Engineers,Frequency of Decision Making,Every day,50.0,28,08/2023,,,https://www.onetonline.org/link/details/17-2199.11
+Occupations (%),Architectural and Civil Drafters,Frequency of Decision Making,Every day,40.66,20,08/2026,16.5726,70.2662,https://www.onetonline.org/link/details/17-3011.00
+Occupations (%),Electrical and Electronics Drafters,Frequency of Decision Making,Every day,28.36,69,08/2022,14.6238,47.7748,https://www.onetonline.org/link/details/17-3012.00
+Occupations (%),Mechanical Drafters,Frequency of Decision Making,Every day,39.58,18,08/2026,18.6748,65.1396,https://www.onetonline.org/link/details/17-3013.00
+Occupations (%),Electrical and Electronic Engineering Technologists and Technicians,Frequency of Decision Making,Every day,43.15,24,08/2026,14.4621,77.3129,https://www.onetonline.org/link/details/17-3023.00
+Occupations (%),Electro-Mechanical and Mechatronics Technologists and Technicians,Frequency of Decision Making,Every day,67.09,42,08/2022,35.2815,88.3989,https://www.onetonline.org/link/details/17-3024.00
+Occupations (%),Robotics Technicians,Frequency of Decision Making,Every day,18.18,22,08/2018,,,https://www.onetonline.org/link/details/17-3024.01
+Occupations (%),Environmental Engineering Technologists and Technicians,Frequency of Decision Making,Every day,15.96,34,07/2014,4.7402,42.0357,https://www.onetonline.org/link/details/17-3025.00
+Occupations (%),Industrial Engineering Technologists and Technicians,Frequency of Decision Making,Every day,41.36,17,08/2026,18.7544,68.2987,https://www.onetonline.org/link/details/17-3026.00
+Occupations (%),Nanotechnology Engineering Technologists and Technicians,Frequency of Decision Making,Every day,35.0,20,08/2025,,,https://www.onetonline.org/link/details/17-3026.01
+Occupations (%),Mechanical Engineering Technologists and Technicians,Frequency of Decision Making,Every day,31.41,33,08/2022,17.6744,49.4107,https://www.onetonline.org/link/details/17-3027.00
+Occupations (%),Automotive Engineering Technicians,Frequency of Decision Making,Every day,29.63,27,07/2016,,,https://www.onetonline.org/link/details/17-3027.01
+Occupations (%),Calibration Technologists and Technicians,Frequency of Decision Making,Every day,66.35,15,08/2026,34.8655,87.9005,https://www.onetonline.org/link/details/17-3028.00
+Occupations (%),Non-Destructive Testing Specialists,Frequency of Decision Making,Every day,50.0,22,08/2023,,,https://www.onetonline.org/link/details/17-3029.01
+Occupations (%),Photonics Technicians,Frequency of Decision Making,Every day,14.29,21,08/2024,,,https://www.onetonline.org/link/details/17-3029.08
+Occupations (%),Surveying and Mapping Technicians,Frequency of Decision Making,Every day,33.48,37,08/2026,20.2490,49.9528,https://www.onetonline.org/link/details/17-3031.00
+Occupations (%),Animal Scientists,Frequency of Decision Making,Every day,36.36,22,08/2022,,,https://www.onetonline.org/link/details/19-1011.00
+Occupations (%),Food Scientists and Technologists,Frequency of Decision Making,Every day,23.81,21,08/2025,,,https://www.onetonline.org/link/details/19-1012.00
+Occupations (%),Soil and Plant Scientists,Frequency of Decision Making,Every day,4.76,21,08/2021,,,https://www.onetonline.org/link/details/19-1013.00
+Occupations (%),Biochemists and Biophysicists,Frequency of Decision Making,Every day,36.84,19,08/2020,,,https://www.onetonline.org/link/details/19-1021.00
+Occupations (%),Microbiologists,Frequency of Decision Making,Every day,36.36,22,08/2024,,,https://www.onetonline.org/link/details/19-1022.00
+Occupations (%),Zoologists and Wildlife Biologists,Frequency of Decision Making,Every day,31.03,29,08/2026,,,https://www.onetonline.org/link/details/19-1023.00
+Occupations (%),Bioinformatics Scientists,Frequency of Decision Making,Every day,8.2,14,08/2026,1.2096,39.4743,https://www.onetonline.org/link/details/19-1029.01
+Occupations (%),Molecular and Cellular Biologists,Frequency of Decision Making,Every day,7.69,26,08/2021,,,https://www.onetonline.org/link/details/19-1029.02
+Occupations (%),Geneticists,Frequency of Decision Making,Every day,20.83,24,08/2021,,,https://www.onetonline.org/link/details/19-1029.03
+Occupations (%),Biologists,Frequency of Decision Making,Every day,12.12,16,08/2025,2.2637,45.0725,https://www.onetonline.org/link/details/19-1029.04
+Occupations (%),Conservation Scientists,Frequency of Decision Making,Every day,0.0,23,08/2022,,,https://www.onetonline.org/link/details/19-1031.00
+Occupations (%),Range Managers,Frequency of Decision Making,Every day,12.5,24,08/2026,,,https://www.onetonline.org/link/details/19-1031.02
+Occupations (%),Park Naturalists,Frequency of Decision Making,Every day,42.86,28,08/2026,,,https://www.onetonline.org/link/details/19-1031.03
+Occupations (%),Foresters,Frequency of Decision Making,Every day,30.61,49,08/2026,,,https://www.onetonline.org/link/details/19-1032.00
+Occupations (%),Epidemiologists,Frequency of Decision Making,Every day,16.67,18,08/2023,,,https://www.onetonline.org/link/details/19-1041.00
+Occupations (%),"Medical Scientists, Except Epidemiologists",Frequency of Decision Making,Every day,15.75,25,08/2021,5.6199,36.9850,https://www.onetonline.org/link/details/19-1042.00
+Occupations (%),Astronomers,Frequency of Decision Making,Every day,0.0,23,08/2024,,,https://www.onetonline.org/link/details/19-2011.00
+Occupations (%),Physicists,Frequency of Decision Making,Every day,3.45,29,08/2026,,,https://www.onetonline.org/link/details/19-2012.00
+Occupations (%),Atmospheric and Space Scientists,Frequency of Decision Making,Every day,25.0,20,08/2024,,,https://www.onetonline.org/link/details/19-2021.00
+Occupations (%),Chemists,Frequency of Decision Making,Every day,28.51,19,08/2023,10.1215,58.5434,https://www.onetonline.org/link/details/19-2031.00
+Occupations (%),Materials Scientists,Frequency of Decision Making,Every day,14.29,21,08/2024,,,https://www.onetonline.org/link/details/19-2032.00
+Occupations (%),"Environmental Scientists and Specialists, Including Health",Frequency of Decision Making,Every day,11.76,28,08/2023,3.0031,36.4699,https://www.onetonline.org/link/details/19-2041.00
+Occupations (%),Climate Change Policy Analysts,Frequency of Decision Making,Every day,8.7,23,08/2021,,,https://www.onetonline.org/link/details/19-2041.01
+Occupations (%),Environmental Restoration Planners,Frequency of Decision Making,Every day,4.55,22,08/2021,,,https://www.onetonline.org/link/details/19-2041.02
+Occupations (%),Industrial Ecologists,Frequency of Decision Making,Every day,9.09,22,08/2021,,,https://www.onetonline.org/link/details/19-2041.03
+Occupations (%),"Geoscientists, Except Hydrologists and Geographers",Frequency of Decision Making,Every day,3.7,27,08/2026,,,https://www.onetonline.org/link/details/19-2042.00
+Occupations (%),Hydrologists,Frequency of Decision Making,Every day,9.52,21,08/2026,,,https://www.onetonline.org/link/details/19-2043.00
+Occupations (%),Remote Sensing Scientists and Technologists,Frequency of Decision Making,Every day,12.0,25,08/2023,,,https://www.onetonline.org/link/details/19-2099.01
+Occupations (%),Economists,Frequency of Decision Making,Every day,31.82,22,08/2024,,,https://www.onetonline.org/link/details/19-3011.00
+Occupations (%),Environmental Economists,Frequency of Decision Making,Every day,0.0,27,08/2020,,,https://www.onetonline.org/link/details/19-3011.01
+Occupations (%),Survey Researchers,Frequency of Decision Making,Every day,19.23,26,08/2025,,,https://www.onetonline.org/link/details/19-3022.00
+Occupations (%),Industrial-Organizational Psychologists,Frequency of Decision Making,Every day,34.62,26,08/2023,,,https://www.onetonline.org/link/details/19-3032.00
+Occupations (%),Clinical and Counseling Psychologists,Frequency of Decision Making,Every day,44.0,25,08/2024,,,https://www.onetonline.org/link/details/19-3033.00
+Occupations (%),School Psychologists,Frequency of Decision Making,Every day,28.0,25,08/2026,,,https://www.onetonline.org/link/details/19-3034.00
+Occupations (%),Neuropsychologists,Frequency of Decision Making,Every day,56.0,25,08/2024,,,https://www.onetonline.org/link/details/19-3039.02
+Occupations (%),Clinical Neuropsychologists,Frequency of Decision Making,Every day,50.0,24,08/2024,,,https://www.onetonline.org/link/details/19-3039.03
+Occupations (%),Sociologists,Frequency of Decision Making,Every day,10.53,19,08/2023,,,https://www.onetonline.org/link/details/19-3041.00
+Occupations (%),Urban and Regional Planners,Frequency of Decision Making,Every day,12.0,25,08/2021,,,https://www.onetonline.org/link/details/19-3051.00
+Occupations (%),Anthropologists and Archeologists,Frequency of Decision Making,Every day,0.0,19,08/2024,,,https://www.onetonline.org/link/details/19-3091.00
+Occupations (%),Geographers,Frequency of Decision Making,Every day,0.0,20,08/2023,,,https://www.onetonline.org/link/details/19-3092.00
+Occupations (%),Historians,Frequency of Decision Making,Every day,21.16,18,08/2025,7.6661,46.4608,https://www.onetonline.org/link/details/19-3093.00
+Occupations (%),Political Scientists,Frequency of Decision Making,Every day,16.0,25,08/2022,,,https://www.onetonline.org/link/details/19-3094.00
+Occupations (%),Transportation Planners,Frequency of Decision Making,Every day,10.0,20,08/2023,,,https://www.onetonline.org/link/details/19-3099.01
+Occupations (%),Agricultural Technicians,Frequency of Decision Making,Every day,14.34,18,08/2024,3.0401,47.1825,https://www.onetonline.org/link/details/19-4012.00
+Occupations (%),Precision Agriculture Technicians,Frequency of Decision Making,Every day,34.78,23,08/2023,,,https://www.onetonline.org/link/details/19-4012.01
+Occupations (%),Food Science Technicians,Frequency of Decision Making,Every day,72.16,17,08/2023,36.4781,92.1261,https://www.onetonline.org/link/details/19-4013.00
+Occupations (%),Biological Technicians,Frequency of Decision Making,Every day,26.88,16,08/2026,10.7736,52.8043,https://www.onetonline.org/link/details/19-4021.00
+Occupations (%),Chemical Technicians,Frequency of Decision Making,Every day,47.66,16,08/2021,26.0290,70.2139,https://www.onetonline.org/link/details/19-4031.00
+Occupations (%),"Environmental Science and Protection Technicians, Including Health",Frequency of Decision Making,Every day,13.64,22,08/2023,,,https://www.onetonline.org/link/details/19-4042.00
+Occupations (%),Nuclear Monitoring Technicians,Frequency of Decision Making,Every day,45.31,36,07/2014,26.0171,66.1190,https://www.onetonline.org/link/details/19-4051.02
+Occupations (%),Social Science Research Assistants,Frequency of Decision Making,Every day,0.0,27,08/2019,,,https://www.onetonline.org/link/details/19-4061.00
+Occupations (%),Forest and Conservation Technicians,Frequency of Decision Making,Every day,57.08,31,08/2018,35.2511,76.4639,https://www.onetonline.org/link/details/19-4071.00
+Occupations (%),Quality Control Analysts,Frequency of Decision Making,Every day,33.57,17,08/2020,13.5896,61.8962,https://www.onetonline.org/link/details/19-4099.01
+Occupations (%),Remote Sensing Technicians,Frequency of Decision Making,Every day,14.54,19,07/2012,2.8286,49.8753,https://www.onetonline.org/link/details/19-4099.03
+Occupations (%),Occupational Health and Safety Specialists,Frequency of Decision Making,Every day,36.36,22,08/2024,,,https://www.onetonline.org/link/details/19-5011.00
+Occupations (%),Occupational Health and Safety Technicians,Frequency of Decision Making,Every day,30.0,20,08/2024,,,https://www.onetonline.org/link/details/19-5012.00
+Occupations (%),Substance Abuse and Behavioral Disorder Counselors,Frequency of Decision Making,Every day,45.83,24,08/2026,,,https://www.onetonline.org/link/details/21-1011.00
+Occupations (%),"Educational, Guidance, and Career Counselors and Advisors",Frequency of Decision Making,Every day,34.91,29,08/2024,14.6096,62.7107,https://www.onetonline.org/link/details/21-1012.00
+Occupations (%),Marriage and Family Therapists,Frequency of Decision Making,Every day,62.07,29,08/2026,,,https://www.onetonline.org/link/details/21-1013.00
+Occupations (%),Mental Health Counselors,Frequency of Decision Making,Every day,57.14,28,08/2025,,,https://www.onetonline.org/link/details/21-1014.00
+Occupations (%),Rehabilitation Counselors,Frequency of Decision Making,Every day,50.0,34,08/2026,,,https://www.onetonline.org/link/details/21-1015.00
+Occupations (%),"Child, Family, and School Social Workers",Frequency of Decision Making,Every day,71.4,21,08/2018,46.9724,87.5580,https://www.onetonline.org/link/details/21-1021.00
+Occupations (%),Healthcare Social Workers,Frequency of Decision Making,Every day,44.44,27,08/2021,,,https://www.onetonline.org/link/details/21-1022.00
+Occupations (%),Mental Health and Substance Abuse Social Workers,Frequency of Decision Making,Every day,39.11,23,08/2021,17.6970,65.7416,https://www.onetonline.org/link/details/21-1023.00
+Occupations (%),Health Education Specialists,Frequency of Decision Making,Every day,29.53,18,08/2019,8.0459,66.7521,https://www.onetonline.org/link/details/21-1091.00
+Occupations (%),Probation Officers and Correctional Treatment Specialists,Frequency of Decision Making,Every day,66.06,35,08/2020,47.4334,80.7578,https://www.onetonline.org/link/details/21-1092.00
+Occupations (%),Social and Human Service Assistants,Frequency of Decision Making,Every day,46.48,26,08/2020,26.9574,67.1374,https://www.onetonline.org/link/details/21-1093.00
+Occupations (%),Community Health Workers,Frequency of Decision Making,Every day,29.01,16,08/2026,7.8218,66.3118,https://www.onetonline.org/link/details/21-1094.00
+Occupations (%),"Directors, Religious Activities and Education",Frequency of Decision Making,Every day,20.14,18,08/2023,4.7550,56.0228,https://www.onetonline.org/link/details/21-2021.00
+Occupations (%),Lawyers,Frequency of Decision Making,Every day,50.38,25,08/2024,24.8314,75.7293,https://www.onetonline.org/link/details/23-1011.00
+Occupations (%),Judicial Law Clerks,Frequency of Decision Making,Every day,47.35,17,08/2021,22.1035,74.0336,https://www.onetonline.org/link/details/23-1012.00
+Occupations (%),"Administrative Law Judges, Adjudicators, and Hearing Officers",Frequency of Decision Making,Every day,74.29,35,08/2026,,,https://www.onetonline.org/link/details/23-1021.00
+Occupations (%),"Arbitrators, Mediators, and Conciliators",Frequency of Decision Making,Every day,35.0,20,08/2024,,,https://www.onetonline.org/link/details/23-1022.00
+Occupations (%),"Judges, Magistrate Judges, and Magistrates",Frequency of Decision Making,Every day,90.16,20,08/2020,50.2144,98.8126,https://www.onetonline.org/link/details/23-1023.00
+Occupations (%),Paralegals and Legal Assistants,Frequency of Decision Making,Every day,62.3,18,08/2024,27.4715,87.8174,https://www.onetonline.org/link/details/23-2011.00
+Occupations (%),"Title Examiners, Abstractors, and Searchers",Frequency of Decision Making,Every day,77.69,23,08/2026,46.7095,93.2572,https://www.onetonline.org/link/details/23-2093.00
+Occupations (%),"Business Teachers, Postsecondary",Frequency of Decision Making,Every day,38.33,35,08/2019,15.4500,67.8938,https://www.onetonline.org/link/details/25-1011.00
+Occupations (%),"Computer Science Teachers, Postsecondary",Frequency of Decision Making,Every day,44.8,32,08/2019,21.4440,70.7004,https://www.onetonline.org/link/details/25-1021.00
+Occupations (%),"Mathematical Science Teachers, Postsecondary",Frequency of Decision Making,Every day,26.11,40,08/2019,11.6301,48.6917,https://www.onetonline.org/link/details/25-1022.00
+Occupations (%),"Architecture Teachers, Postsecondary",Frequency of Decision Making,Every day,24.5,27,08/2019,9.7574,49.3477,https://www.onetonline.org/link/details/25-1031.00
+Occupations (%),"Engineering Teachers, Postsecondary",Frequency of Decision Making,Every day,20.03,21,08/2019,5.1009,53.8674,https://www.onetonline.org/link/details/25-1032.00
+Occupations (%),"Agricultural Sciences Teachers, Postsecondary",Frequency of Decision Making,Every day,23.99,24,08/2019,7.7988,54.0888,https://www.onetonline.org/link/details/25-1041.00
+Occupations (%),"Biological Science Teachers, Postsecondary",Frequency of Decision Making,Every day,52.92,43,08/2019,30.5938,74.1299,https://www.onetonline.org/link/details/25-1042.00
+Occupations (%),"Forestry and Conservation Science Teachers, Postsecondary",Frequency of Decision Making,Every day,15.06,19,08/2020,2.7883,52.3030,https://www.onetonline.org/link/details/25-1043.00
+Occupations (%),"Atmospheric, Earth, Marine, and Space Sciences Teachers, Postsecondary",Frequency of Decision Making,Every day,10.32,34,08/2019,2.5889,33.2551,https://www.onetonline.org/link/details/25-1051.00
+Occupations (%),"Chemistry Teachers, Postsecondary",Frequency of Decision Making,Every day,24.93,33,08/2019,7.0077,59.4014,https://www.onetonline.org/link/details/25-1052.00
+Occupations (%),"Environmental Science Teachers, Postsecondary",Frequency of Decision Making,Every day,28.06,52,08/2019,14.8443,46.6053,https://www.onetonline.org/link/details/25-1053.00
+Occupations (%),"Physics Teachers, Postsecondary",Frequency of Decision Making,Every day,24.15,41,08/2019,10.5358,46.2497,https://www.onetonline.org/link/details/25-1054.00
+Occupations (%),"Anthropology and Archeology Teachers, Postsecondary",Frequency of Decision Making,Every day,9.09,22,08/2025,,,https://www.onetonline.org/link/details/25-1061.00
+Occupations (%),"Area, Ethnic, and Cultural Studies Teachers, Postsecondary",Frequency of Decision Making,Every day,29.33,41,08/2019,10.7605,58.8239,https://www.onetonline.org/link/details/25-1062.00
+Occupations (%),"Economics Teachers, Postsecondary",Frequency of Decision Making,Every day,28.22,25,08/2019,7.1300,66.8044,https://www.onetonline.org/link/details/25-1063.00
+Occupations (%),"Geography Teachers, Postsecondary",Frequency of Decision Making,Every day,19.01,38,08/2019,6.7093,43.3771,https://www.onetonline.org/link/details/25-1064.00
+Occupations (%),"Political Science Teachers, Postsecondary",Frequency of Decision Making,Every day,52.69,36,08/2019,32.5116,72.0338,https://www.onetonline.org/link/details/25-1065.00
+Occupations (%),"Psychology Teachers, Postsecondary",Frequency of Decision Making,Every day,16.86,30,08/2019,4.3143,47.7076,https://www.onetonline.org/link/details/25-1066.00
+Occupations (%),"Sociology Teachers, Postsecondary",Frequency of Decision Making,Every day,25.66,33,08/2019,10.3493,50.7940,https://www.onetonline.org/link/details/25-1067.00
+Occupations (%),"Health Specialties Teachers, Postsecondary",Frequency of Decision Making,Every day,40.45,19,08/2019,15.2787,71.9009,https://www.onetonline.org/link/details/25-1071.00
+Occupations (%),"Nursing Instructors and Teachers, Postsecondary",Frequency of Decision Making,Every day,28.08,34,08/2019,12.2412,52.2164,https://www.onetonline.org/link/details/25-1072.00
+Occupations (%),"Education Teachers, Postsecondary",Frequency of Decision Making,Every day,58.42,19,08/2019,29.9306,82.2152,https://www.onetonline.org/link/details/25-1081.00
+Occupations (%),"Library Science Teachers, Postsecondary",Frequency of Decision Making,Every day,46.46,18,08/2019,22.6528,72.0029,https://www.onetonline.org/link/details/25-1082.00
+Occupations (%),"Criminal Justice and Law Enforcement Teachers, Postsecondary",Frequency of Decision Making,Every day,51.42,22,08/2019,27.7752,74.4392,https://www.onetonline.org/link/details/25-1111.00
+Occupations (%),"Law Teachers, Postsecondary",Frequency of Decision Making,Every day,26.92,26,08/2026,,,https://www.onetonline.org/link/details/25-1112.00
+Occupations (%),"Social Work Teachers, Postsecondary",Frequency of Decision Making,Every day,29.78,17,08/2021,9.9426,61.9711,https://www.onetonline.org/link/details/25-1113.00
+Occupations (%),"Art, Drama, and Music Teachers, Postsecondary",Frequency of Decision Making,Every day,22.01,56,08/2019,10.8237,39.6250,https://www.onetonline.org/link/details/25-1121.00
+Occupations (%),"Communications Teachers, Postsecondary",Frequency of Decision Making,Every day,21.74,23,08/2026,,,https://www.onetonline.org/link/details/25-1122.00
+Occupations (%),"English Language and Literature Teachers, Postsecondary",Frequency of Decision Making,Every day,31.93,34,08/2019,10.9546,64.1465,https://www.onetonline.org/link/details/25-1123.00
+Occupations (%),"Foreign Language and Literature Teachers, Postsecondary",Frequency of Decision Making,Every day,27.45,25,08/2019,8.1828,61.6292,https://www.onetonline.org/link/details/25-1124.00
+Occupations (%),"History Teachers, Postsecondary",Frequency of Decision Making,Every day,14.74,22,08/2019,3.7554,43.3700,https://www.onetonline.org/link/details/25-1125.00
+Occupations (%),"Philosophy and Religion Teachers, Postsecondary",Frequency of Decision Making,Every day,41.42,33,08/2019,18.6812,68.5212,https://www.onetonline.org/link/details/25-1126.00
+Occupations (%),"Family and Consumer Sciences Teachers, Postsecondary",Frequency of Decision Making,Every day,60.16,29,08/2019,32.1881,82.7655,https://www.onetonline.org/link/details/25-1192.00
+Occupations (%),"Recreation and Fitness Studies Teachers, Postsecondary",Frequency of Decision Making,Every day,40.47,33,08/2019,18.5558,66.9759,https://www.onetonline.org/link/details/25-1193.00
+Occupations (%),"Career/Technical Education Teachers, Postsecondary",Frequency of Decision Making,Every day,42.88,43,08/2019,23.3299,64.9345,https://www.onetonline.org/link/details/25-1194.00
+Occupations (%),"Preschool Teachers, Except Special Education",Frequency of Decision Making,Every day,55.04,31,08/2019,26.9872,80.2221,https://www.onetonline.org/link/details/25-2011.00
+Occupations (%),"Kindergarten Teachers, Except Special Education",Frequency of Decision Making,Every day,69.66,37,08/2018,50.3852,83.8438,https://www.onetonline.org/link/details/25-2012.00
+Occupations (%),"Elementary School Teachers, Except Special Education",Frequency of Decision Making,Every day,67.72,21,08/2024,47.9277,82.7081,https://www.onetonline.org/link/details/25-2021.00
+Occupations (%),"Middle School Teachers, Except Special and Career/Technical Education",Frequency of Decision Making,Every day,72.14,22,08/2024,53.0872,85.5619,https://www.onetonline.org/link/details/25-2022.00
+Occupations (%),"Career/Technical Education Teachers, Middle School",Frequency of Decision Making,Every day,45.09,26,08/2026,21.2967,71.3638,https://www.onetonline.org/link/details/25-2023.00
+Occupations (%),"Secondary School Teachers, Except Special and Career/Technical Education",Frequency of Decision Making,Every day,41.23,36,08/2025,24.3842,60.4209,https://www.onetonline.org/link/details/25-2031.00
+Occupations (%),"Career/Technical Education Teachers, Secondary School",Frequency of Decision Making,Every day,59.34,37,08/2025,41.8505,74.7390,https://www.onetonline.org/link/details/25-2032.00
+Occupations (%),"Special Education Teachers, Preschool",Frequency of Decision Making,Every day,38.98,24,08/2026,20.7367,60.9291,https://www.onetonline.org/link/details/25-2051.00
+Occupations (%),"Special Education Teachers, Kindergarten",Frequency of Decision Making,Every day,72.5,26,08/2026,39.2071,91.5118,https://www.onetonline.org/link/details/25-2055.00
+Occupations (%),"Special Education Teachers, Elementary School",Frequency of Decision Making,Every day,10.7,25,08/2025,2.7947,33.2879,https://www.onetonline.org/link/details/25-2056.00
+Occupations (%),"Special Education Teachers, Middle School",Frequency of Decision Making,Every day,44.03,28,08/2026,22.1163,68.5549,https://www.onetonline.org/link/details/25-2057.00
+Occupations (%),"Special Education Teachers, Secondary School",Frequency of Decision Making,Every day,51.95,32,08/2025,27.8889,75.1388,https://www.onetonline.org/link/details/25-2058.00
+Occupations (%),Adapted Physical Education Specialists,Frequency of Decision Making,Every day,45.45,22,08/2026,,,https://www.onetonline.org/link/details/25-2059.01
+Occupations (%),"Adult Basic Education, Adult Secondary Education, and English as a Second Language Instructors",Frequency of Decision Making,Every day,52.91,22,08/2018,23.3688,80.5467,https://www.onetonline.org/link/details/25-3011.00
+Occupations (%),Self-Enrichment Teachers,Frequency of Decision Making,Every day,18.56,32,08/2019,3.8471,56.4943,https://www.onetonline.org/link/details/25-3021.00
+Occupations (%),"Substitute Teachers, Short-Term",Frequency of Decision Making,Every day,50.48,33,08/2025,26.9542,73.7927,https://www.onetonline.org/link/details/25-3031.00
+Occupations (%),Tutors,Frequency of Decision Making,Every day,23.81,21,08/2022,,,https://www.onetonline.org/link/details/25-3041.00
+Occupations (%),Archivists,Frequency of Decision Making,Every day,10.34,29,08/2024,,,https://www.onetonline.org/link/details/25-4011.00
+Occupations (%),Curators,Frequency of Decision Making,Every day,26.24,35,08/2018,11.4063,49.5634,https://www.onetonline.org/link/details/25-4012.00
+Occupations (%),Museum Technicians and Conservators,Frequency of Decision Making,Every day,12.0,25,08/2026,,,https://www.onetonline.org/link/details/25-4013.00
+Occupations (%),Librarians and Media Collections Specialists,Frequency of Decision Making,Every day,22.22,27,08/2026,,,https://www.onetonline.org/link/details/25-4022.00
+Occupations (%),Library Technicians,Frequency of Decision Making,Every day,51.48,36,07/2017,34.6323,67.9940,https://www.onetonline.org/link/details/25-4031.00
+Occupations (%),Farm and Home Management Educators,Frequency of Decision Making,Every day,37.04,27,08/2022,,,https://www.onetonline.org/link/details/25-9021.00
+Occupations (%),Instructional Coordinators,Frequency of Decision Making,Every day,44.33,23,08/2018,19.7252,72.0634,https://www.onetonline.org/link/details/25-9031.00
+Occupations (%),"Teaching Assistants, Preschool, Elementary, Middle, and Secondary School, Except Special Education",Frequency of Decision Making,Every day,68.86,22,08/2024,36.5629,89.4589,https://www.onetonline.org/link/details/25-9042.00
+Occupations (%),"Teaching Assistants, Special Education",Frequency of Decision Making,Every day,47.44,28,08/2025,18.3673,78.3523,https://www.onetonline.org/link/details/25-9043.00
+Occupations (%),"Teaching Assistants, Postsecondary",Frequency of Decision Making,Every day,30.24,32,07/2016,12.2348,57.3989,https://www.onetonline.org/link/details/25-9044.00
+Occupations (%),Art Directors,Frequency of Decision Making,Every day,46.97,16,08/2023,18.3758,77.7047,https://www.onetonline.org/link/details/27-1011.00
+Occupations (%),Craft Artists,Frequency of Decision Making,Every day,9.09,22,08/2025,,,https://www.onetonline.org/link/details/27-1012.00
+Occupations (%),Commercial and Industrial Designers,Frequency of Decision Making,Every day,37.53,18,08/2019,13.2970,70.1714,https://www.onetonline.org/link/details/27-1021.00
+Occupations (%),Fashion Designers,Frequency of Decision Making,Every day,17.49,21,08/2024,3.6446,54.2915,https://www.onetonline.org/link/details/27-1022.00
+Occupations (%),Floral Designers,Frequency of Decision Making,Every day,68.18,22,08/2026,,,https://www.onetonline.org/link/details/27-1023.00
+Occupations (%),Graphic Designers,Frequency of Decision Making,Every day,26.32,19,08/2023,,,https://www.onetonline.org/link/details/27-1024.00
+Occupations (%),Interior Designers,Frequency of Decision Making,Every day,37.5,24,08/2024,,,https://www.onetonline.org/link/details/27-1025.00
+Occupations (%),Merchandise Displayers and Window Trimmers,Frequency of Decision Making,Every day,63.43,21,07/2015,34.9482,84.8468,https://www.onetonline.org/link/details/27-1026.00
+Occupations (%),Set and Exhibit Designers,Frequency of Decision Making,Every day,9.52,21,08/2021,,,https://www.onetonline.org/link/details/27-1027.00
+Occupations (%),Actors,Frequency of Decision Making,Every day,31.43,35,08/2026,,,https://www.onetonline.org/link/details/27-2011.00
+Occupations (%),Producers and Directors,Frequency of Decision Making,Every day,75.92,38,08/2022,52.9452,89.8284,https://www.onetonline.org/link/details/27-2012.00
+Occupations (%),Media Programming Directors,Frequency of Decision Making,Every day,68.37,19,08/2023,35.4745,89.4754,https://www.onetonline.org/link/details/27-2012.03
+Occupations (%),Talent Directors,Frequency of Decision Making,Every day,41.27,20,08/2019,16.9730,70.7144,https://www.onetonline.org/link/details/27-2012.04
+Occupations (%),Media Technical Directors/Managers,Frequency of Decision Making,Every day,83.79,17,08/2019,43.4136,97.2105,https://www.onetonline.org/link/details/27-2012.05
+Occupations (%),Athletes and Sports Competitors,Frequency of Decision Making,Every day,39.83,24,07/2016,15.2768,70.8461,https://www.onetonline.org/link/details/27-2021.00
+Occupations (%),Coaches and Scouts,Frequency of Decision Making,Every day,62.23,38,08/2019,39.1907,80.8073,https://www.onetonline.org/link/details/27-2022.00
+Occupations (%),"Umpires, Referees, and Other Sports Officials",Frequency of Decision Making,Every day,19.05,21,08/2021,,,https://www.onetonline.org/link/details/27-2023.00
+Occupations (%),Dancers,Frequency of Decision Making,Every day,22.26,18,08/2019,6.8773,52.5983,https://www.onetonline.org/link/details/27-2031.00
+Occupations (%),Choreographers,Frequency of Decision Making,Every day,14.29,21,08/2024,,,https://www.onetonline.org/link/details/27-2032.00
+Occupations (%),Music Directors and Composers,Frequency of Decision Making,Every day,34.65,45,08/2022,16.2906,59.0847,https://www.onetonline.org/link/details/27-2041.00
+Occupations (%),Musicians and Singers,Frequency of Decision Making,Every day,18.75,49,08/2022,7.3223,40.2547,https://www.onetonline.org/link/details/27-2042.00
+Occupations (%),"Disc Jockeys, Except Radio",Frequency of Decision Making,Every day,20.0,25,08/2026,,,https://www.onetonline.org/link/details/27-2091.00
+Occupations (%),Broadcast Announcers and Radio Disc Jockeys,Frequency of Decision Making,Every day,64.51,17,08/2025,33.1655,86.9445,https://www.onetonline.org/link/details/27-3011.00
+Occupations (%),"News Analysts, Reporters, and Journalists",Frequency of Decision Making,Every day,45.47,20,08/2026,23.7587,69.0483,https://www.onetonline.org/link/details/27-3023.00
+Occupations (%),Public Relations Specialists,Frequency of Decision Making,Every day,47.62,21,08/2022,,,https://www.onetonline.org/link/details/27-3031.00
+Occupations (%),Editors,Frequency of Decision Making,Every day,51.28,19,08/2026,28.7331,73.3188,https://www.onetonline.org/link/details/27-3041.00
+Occupations (%),Writers and Authors,Frequency of Decision Making,Every day,10.53,19,08/2026,,,https://www.onetonline.org/link/details/27-3043.00
+Occupations (%),"Poets, Lyricists and Creative Writers",Frequency of Decision Making,Every day,4.76,21,08/2024,,,https://www.onetonline.org/link/details/27-3043.05
+Occupations (%),Interpreters and Translators,Frequency of Decision Making,Every day,63.62,20,08/2021,34.9277,85.0691,https://www.onetonline.org/link/details/27-3091.00
+Occupations (%),Court Reporters and Simultaneous Captioners,Frequency of Decision Making,Every day,50.0,20,08/2026,,,https://www.onetonline.org/link/details/27-3092.00
+Occupations (%),Audio and Video Technicians,Frequency of Decision Making,Every day,53.76,22,08/2018,22.6099,82.2300,https://www.onetonline.org/link/details/27-4011.00
+Occupations (%),Broadcast Technicians,Frequency of Decision Making,Every day,29.0,12,08/2026,6.8415,69.4327,https://www.onetonline.org/link/details/27-4012.00
+Occupations (%),Sound Engineering Technicians,Frequency of Decision Making,Every day,29.17,24,08/2025,,,https://www.onetonline.org/link/details/27-4014.00
+Occupations (%),Photographers,Frequency of Decision Making,Every day,31.82,22,08/2021,,,https://www.onetonline.org/link/details/27-4021.00
+Occupations (%),Film and Video Editors,Frequency of Decision Making,Every day,20.67,20,08/2020,6.0919,51.1317,https://www.onetonline.org/link/details/27-4032.00
+Occupations (%),Chiropractors,Frequency of Decision Making,Every day,88.03,17,08/2026,42.5404,98.6506,https://www.onetonline.org/link/details/29-1011.00
+Occupations (%),"Dentists, General",Frequency of Decision Making,Every day,90.39,20,08/2026,58.3221,98.4415,https://www.onetonline.org/link/details/29-1021.00
+Occupations (%),Oral and Maxillofacial Surgeons,Frequency of Decision Making,Every day,62.96,27,08/2026,,,https://www.onetonline.org/link/details/29-1022.00
+Occupations (%),Orthodontists,Frequency of Decision Making,Every day,84.36,22,08/2023,55.5089,95.8893,https://www.onetonline.org/link/details/29-1023.00
+Occupations (%),Prosthodontists,Frequency of Decision Making,Every day,82.39,15,08/2024,51.7660,95.3256,https://www.onetonline.org/link/details/29-1024.00
+Occupations (%),Dietitians and Nutritionists,Frequency of Decision Making,Every day,34.48,29,08/2021,,,https://www.onetonline.org/link/details/29-1031.00
+Occupations (%),Optometrists,Frequency of Decision Making,Every day,70.0,20,08/2021,,,https://www.onetonline.org/link/details/29-1041.00
+Occupations (%),Pharmacists,Frequency of Decision Making,Every day,64.29,28,08/2026,,,https://www.onetonline.org/link/details/29-1051.00
+Occupations (%),Physician Assistants,Frequency of Decision Making,Every day,81.08,37,08/2021,,,https://www.onetonline.org/link/details/29-1071.00
+Occupations (%),Anesthesiologist Assistants,Frequency of Decision Making,Every day,80.77,26,08/2026,,,https://www.onetonline.org/link/details/29-1071.01
+Occupations (%),Podiatrists,Frequency of Decision Making,Every day,84.93,28,08/2022,49.9833,96.9514,https://www.onetonline.org/link/details/29-1081.00
+Occupations (%),Occupational Therapists,Frequency of Decision Making,Every day,63.64,22,08/2021,,,https://www.onetonline.org/link/details/29-1122.00
+Occupations (%),"Low Vision Therapists, Orientation and Mobility Specialists, and Vision Rehabilitation Therapists",Frequency of Decision Making,Every day,39.13,23,08/2021,,,https://www.onetonline.org/link/details/29-1122.01
+Occupations (%),Physical Therapists,Frequency of Decision Making,Every day,82.6,25,08/2020,53.9344,95.0607,https://www.onetonline.org/link/details/29-1123.00
+Occupations (%),Radiation Therapists,Frequency of Decision Making,Every day,72.64,36,07/2013,53.7574,85.8372,https://www.onetonline.org/link/details/29-1124.00
+Occupations (%),Recreational Therapists,Frequency of Decision Making,Every day,26.32,38,08/2022,,,https://www.onetonline.org/link/details/29-1125.00
+Occupations (%),Speech-Language Pathologists,Frequency of Decision Making,Every day,62.78,21,08/2022,30.4218,86.6802,https://www.onetonline.org/link/details/29-1127.00
+Occupations (%),Exercise Physiologists,Frequency of Decision Making,Every day,25.0,24,08/2026,,,https://www.onetonline.org/link/details/29-1128.00
+Occupations (%),Art Therapists,Frequency of Decision Making,Every day,62.86,35,08/2026,,,https://www.onetonline.org/link/details/29-1129.01
+Occupations (%),Music Therapists,Frequency of Decision Making,Every day,30.77,26,08/2021,,,https://www.onetonline.org/link/details/29-1129.02
+Occupations (%),Veterinarians,Frequency of Decision Making,Every day,90.14,24,08/2020,65.1337,97.8159,https://www.onetonline.org/link/details/29-1131.00
+Occupations (%),Registered Nurses,Frequency of Decision Making,Every day,64.91,32,08/2021,41.2937,82.9432,https://www.onetonline.org/link/details/29-1141.00
+Occupations (%),Acute Care Nurses,Frequency of Decision Making,Every day,71.43,21,08/2025,,,https://www.onetonline.org/link/details/29-1141.01
+Occupations (%),Advanced Practice Psychiatric Nurses,Frequency of Decision Making,Every day,56.52,23,08/2023,,,https://www.onetonline.org/link/details/29-1141.02
+Occupations (%),Critical Care Nurses,Frequency of Decision Making,Every day,76.92,26,08/2021,,,https://www.onetonline.org/link/details/29-1141.03
+Occupations (%),Clinical Nurse Specialists,Frequency of Decision Making,Every day,42.86,21,08/2025,,,https://www.onetonline.org/link/details/29-1141.04
+Occupations (%),Nurse Anesthetists,Frequency of Decision Making,Every day,65.38,26,08/2021,,,https://www.onetonline.org/link/details/29-1151.00
+Occupations (%),Nurse Midwives,Frequency of Decision Making,Every day,81.25,32,08/2021,,,https://www.onetonline.org/link/details/29-1161.00
+Occupations (%),Nurse Practitioners,Frequency of Decision Making,Every day,73.91,23,08/2021,,,https://www.onetonline.org/link/details/29-1171.00
+Occupations (%),Audiologists,Frequency of Decision Making,Every day,68.18,22,08/2021,,,https://www.onetonline.org/link/details/29-1181.00
+Occupations (%),Anesthesiologists,Frequency of Decision Making,Every day,97.26,20,08/2026,83.8132,99.5901,https://www.onetonline.org/link/details/29-1211.00
+Occupations (%),Dermatologists,Frequency of Decision Making,Every day,81.2,26,08/2021,51.4243,94.6305,https://www.onetonline.org/link/details/29-1213.00
+Occupations (%),Emergency Medicine Physicians,Frequency of Decision Making,Every day,80.0,30,08/2025,,,https://www.onetonline.org/link/details/29-1214.00
+Occupations (%),Family Medicine Physicians,Frequency of Decision Making,Every day,99.73,21,08/2020,97.2864,99.9739,https://www.onetonline.org/link/details/29-1215.00
+Occupations (%),Neurologists,Frequency of Decision Making,Every day,78.19,21,07/2012,51.5680,92.3492,https://www.onetonline.org/link/details/29-1217.00
+Occupations (%),Obstetricians and Gynecologists,Frequency of Decision Making,Every day,80.01,16,08/2023,46.2238,94.9099,https://www.onetonline.org/link/details/29-1218.00
+Occupations (%),"Pediatricians, General",Frequency of Decision Making,Every day,76.71,20,08/2020,37.3283,94.7971,https://www.onetonline.org/link/details/29-1221.00
+Occupations (%),"Physicians, Pathologists",Frequency of Decision Making,Every day,76.88,24,08/2020,48.9700,92.0129,https://www.onetonline.org/link/details/29-1222.00
+Occupations (%),Psychiatrists,Frequency of Decision Making,Every day,34.02,17,08/2026,11.6204,66.9183,https://www.onetonline.org/link/details/29-1223.00
+Occupations (%),Radiologists,Frequency of Decision Making,Every day,88.87,21,08/2023,56.5963,97.9952,https://www.onetonline.org/link/details/29-1224.00
+Occupations (%),Allergists and Immunologists,Frequency of Decision Making,Every day,69.83,27,08/2022,41.3159,88.3870,https://www.onetonline.org/link/details/29-1229.01
+Occupations (%),Hospitalists,Frequency of Decision Making,Every day,91.67,24,08/2021,,,https://www.onetonline.org/link/details/29-1229.02
+Occupations (%),Physical Medicine and Rehabilitation Physicians,Frequency of Decision Making,Every day,68.0,25,08/2026,,,https://www.onetonline.org/link/details/29-1229.04
+Occupations (%),Preventive Medicine Physicians,Frequency of Decision Making,Every day,61.11,18,08/2023,,,https://www.onetonline.org/link/details/29-1229.05
+Occupations (%),Sports Medicine Physicians,Frequency of Decision Making,Every day,56.25,32,08/2026,,,https://www.onetonline.org/link/details/29-1229.06
+Occupations (%),"Ophthalmologists, Except Pediatric",Frequency of Decision Making,Every day,98.84,15,08/2022,88.6609,99.8926,https://www.onetonline.org/link/details/29-1241.00
+Occupations (%),Acupuncturists,Frequency of Decision Making,Every day,64.29,28,08/2025,,,https://www.onetonline.org/link/details/29-1291.00
+Occupations (%),Dental Hygienists,Frequency of Decision Making,Every day,68.39,17,08/2021,31.1357,91.1903,https://www.onetonline.org/link/details/29-1292.00
+Occupations (%),Naturopathic Physicians,Frequency of Decision Making,Every day,68.0,25,08/2021,,,https://www.onetonline.org/link/details/29-1299.01
+Occupations (%),Orthoptists,Frequency of Decision Making,Every day,69.7,33,08/2026,,,https://www.onetonline.org/link/details/29-1299.02
+Occupations (%),Medical and Clinical Laboratory Technologists,Frequency of Decision Making,Every day,84.97,32,08/2025,68.3471,93.6732,https://www.onetonline.org/link/details/29-2011.00
+Occupations (%),Cytogenetic Technologists,Frequency of Decision Making,Every day,52.63,19,08/2026,,,https://www.onetonline.org/link/details/29-2011.01
+Occupations (%),Cytotechnologists,Frequency of Decision Making,Every day,68.18,22,08/2021,,,https://www.onetonline.org/link/details/29-2011.02
+Occupations (%),Histotechnologists,Frequency of Decision Making,Every day,42.86,21,08/2024,,,https://www.onetonline.org/link/details/29-2011.04
+Occupations (%),Medical and Clinical Laboratory Technicians,Frequency of Decision Making,Every day,51.34,21,08/2026,29.3730,72.7997,https://www.onetonline.org/link/details/29-2012.00
+Occupations (%),Histology Technicians,Frequency of Decision Making,Every day,44.0,25,08/2025,,,https://www.onetonline.org/link/details/29-2012.01
+Occupations (%),Cardiovascular Technologists and Technicians,Frequency of Decision Making,Every day,68.33,35,07/2014,42.6289,86.2305,https://www.onetonline.org/link/details/29-2031.00
+Occupations (%),Diagnostic Medical Sonographers,Frequency of Decision Making,Every day,58.49,22,08/2026,31.1402,81.4544,https://www.onetonline.org/link/details/29-2032.00
+Occupations (%),Nuclear Medicine Technologists,Frequency of Decision Making,Every day,71.27,40,07/2013,51.5488,85.2597,https://www.onetonline.org/link/details/29-2033.00
+Occupations (%),Radiologic Technologists and Technicians,Frequency of Decision Making,Every day,82.14,28,08/2026,,,https://www.onetonline.org/link/details/29-2034.00
+Occupations (%),Magnetic Resonance Imaging Technologists,Frequency of Decision Making,Every day,56.52,23,08/2023,,,https://www.onetonline.org/link/details/29-2035.00
+Occupations (%),Medical Dosimetrists,Frequency of Decision Making,Every day,63.16,19,08/2024,,,https://www.onetonline.org/link/details/29-2036.00
+Occupations (%),Paramedics,Frequency of Decision Making,Every day,58.06,31,08/2026,,,https://www.onetonline.org/link/details/29-2043.00
+Occupations (%),Dietetic Technicians,Frequency of Decision Making,Every day,50.04,15,08/2021,20.0438,80.0100,https://www.onetonline.org/link/details/29-2051.00
+Occupations (%),Pharmacy Technicians,Frequency of Decision Making,Every day,56.64,25,08/2021,35.3040,75.7647,https://www.onetonline.org/link/details/29-2052.00
+Occupations (%),Psychiatric Technicians,Frequency of Decision Making,Every day,38.9,22,08/2023,23.5447,56.8255,https://www.onetonline.org/link/details/29-2053.00
+Occupations (%),Veterinary Technologists and Technicians,Frequency of Decision Making,Every day,54.75,32,08/2020,35.0070,73.0978,https://www.onetonline.org/link/details/29-2056.00
+Occupations (%),Ophthalmic Medical Technicians,Frequency of Decision Making,Every day,63.64,22,08/2020,,,https://www.onetonline.org/link/details/29-2057.00
+Occupations (%),Licensed Practical and Licensed Vocational Nurses,Frequency of Decision Making,Every day,68.88,36,08/2021,49.1813,83.5047,https://www.onetonline.org/link/details/29-2061.00
+Occupations (%),Medical Records Specialists,Frequency of Decision Making,Every day,43.47,26,08/2026,19.0515,71.5381,https://www.onetonline.org/link/details/29-2072.00
+Occupations (%),"Opticians, Dispensing",Frequency of Decision Making,Every day,70.83,24,08/2022,,,https://www.onetonline.org/link/details/29-2081.00
+Occupations (%),Orthotists and Prosthetists,Frequency of Decision Making,Every day,76.19,21,08/2024,,,https://www.onetonline.org/link/details/29-2091.00
+Occupations (%),Hearing Aid Specialists,Frequency of Decision Making,Every day,78.0,17,08/2020,50.9503,92.3665,https://www.onetonline.org/link/details/29-2092.00
+Occupations (%),Neurodiagnostic Technologists,Frequency of Decision Making,Every day,72.41,29,08/2022,,,https://www.onetonline.org/link/details/29-2099.01
+Occupations (%),Ophthalmic Medical Technologists,Frequency of Decision Making,Every day,65.0,20,08/2020,,,https://www.onetonline.org/link/details/29-2099.05
+Occupations (%),Patient Representatives,Frequency of Decision Making,Every day,56.0,25,08/2026,,,https://www.onetonline.org/link/details/29-2099.08
+Occupations (%),Athletic Trainers,Frequency of Decision Making,Every day,71.75,19,08/2021,44.8832,88.7955,https://www.onetonline.org/link/details/29-9091.00
+Occupations (%),Genetic Counselors,Frequency of Decision Making,Every day,52.38,21,08/2026,,,https://www.onetonline.org/link/details/29-9092.00
+Occupations (%),Surgical Assistants,Frequency of Decision Making,Every day,73.1,13,08/2026,34.0123,93.4747,https://www.onetonline.org/link/details/29-9093.00
+Occupations (%),Midwives,Frequency of Decision Making,Every day,64.7,22,08/2021,42.4776,81.9830,https://www.onetonline.org/link/details/29-9099.01
+Occupations (%),Home Health Aides,Frequency of Decision Making,Every day,56.35,15,08/2026,22.6454,85.0618,https://www.onetonline.org/link/details/31-1121.00
+Occupations (%),Personal Care Aides,Frequency of Decision Making,Every day,72.72,23,08/2023,47.2289,88.8105,https://www.onetonline.org/link/details/31-1122.00
+Occupations (%),Nursing Assistants,Frequency of Decision Making,Every day,53.02,27,08/2020,27.4697,77.0751,https://www.onetonline.org/link/details/31-1131.00
+Occupations (%),Orderlies,Frequency of Decision Making,Every day,71.69,31,07/2016,49.8502,86.5802,https://www.onetonline.org/link/details/31-1132.00
+Occupations (%),Psychiatric Aides,Frequency of Decision Making,Every day,50.16,20,08/2023,30.2549,70.0076,https://www.onetonline.org/link/details/31-1133.00
+Occupations (%),Occupational Therapy Assistants,Frequency of Decision Making,Every day,80.88,18,08/2022,59.0753,92.5385,https://www.onetonline.org/link/details/31-2011.00
+Occupations (%),Occupational Therapy Aides,Frequency of Decision Making,Every day,61.2,18,08/2020,24.5749,88.4237,https://www.onetonline.org/link/details/31-2012.00
+Occupations (%),Physical Therapist Assistants,Frequency of Decision Making,Every day,95.28,20,08/2020,77.1455,99.1791,https://www.onetonline.org/link/details/31-2021.00
+Occupations (%),Physical Therapist Aides,Frequency of Decision Making,Every day,52.17,21,08/2023,22.4524,80.4323,https://www.onetonline.org/link/details/31-2022.00
+Occupations (%),Massage Therapists,Frequency of Decision Making,Every day,53.85,26,08/2026,,,https://www.onetonline.org/link/details/31-9011.00
+Occupations (%),Dental Assistants,Frequency of Decision Making,Every day,39.49,19,08/2021,14.6717,71.2431,https://www.onetonline.org/link/details/31-9091.00
+Occupations (%),Medical Assistants,Frequency of Decision Making,Every day,61.98,20,08/2021,46.5513,75.3176,https://www.onetonline.org/link/details/31-9092.00
+Occupations (%),Medical Equipment Preparers,Frequency of Decision Making,Every day,62.13,16,08/2026,32.6186,84.7589,https://www.onetonline.org/link/details/31-9093.00
+Occupations (%),Pharmacy Aides,Frequency of Decision Making,Every day,51.36,15,08/2026,23.1331,78.7476,https://www.onetonline.org/link/details/31-9095.00
+Occupations (%),Veterinary Assistants and Laboratory Animal Caretakers,Frequency of Decision Making,Every day,59.27,23,08/2020,28.8237,83.9476,https://www.onetonline.org/link/details/31-9096.00
+Occupations (%),Phlebotomists,Frequency of Decision Making,Every day,68.0,25,08/2026,,,https://www.onetonline.org/link/details/31-9097.00
+Occupations (%),Speech-Language Pathology Assistants,Frequency of Decision Making,Every day,58.09,17,08/2022,30.1584,81.6514,https://www.onetonline.org/link/details/31-9099.01
+Occupations (%),Endoscopy Technicians,Frequency of Decision Making,Every day,72.0,25,08/2023,,,https://www.onetonline.org/link/details/31-9099.02
+Occupations (%),First-Line Supervisors of Correctional Officers,Frequency of Decision Making,Every day,74.25,28,08/2020,55.4056,87.0037,https://www.onetonline.org/link/details/33-1011.00
+Occupations (%),First-Line Supervisors of Police and Detectives,Frequency of Decision Making,Every day,72.91,29,08/2024,40.5312,91.3971,https://www.onetonline.org/link/details/33-1012.00
+Occupations (%),First-Line Supervisors of Firefighting and Prevention Workers,Frequency of Decision Making,Every day,82.44,17,08/2026,39.3356,97.1422,https://www.onetonline.org/link/details/33-1021.00
+Occupations (%),First-Line Supervisors of Security Workers,Frequency of Decision Making,Every day,81.58,19,08/2025,40.7025,96.6177,https://www.onetonline.org/link/details/33-1091.00
+Occupations (%),Firefighters,Frequency of Decision Making,Every day,31.2,27,08/2026,11.1873,62.0077,https://www.onetonline.org/link/details/33-2011.00
+Occupations (%),Fire Inspectors and Investigators,Frequency of Decision Making,Every day,69.02,45,08/2022,51.6130,82.3159,https://www.onetonline.org/link/details/33-2021.00
+Occupations (%),Forest Fire Inspectors and Prevention Specialists,Frequency of Decision Making,Every day,59.4,18,08/2019,23.4921,87.4580,https://www.onetonline.org/link/details/33-2022.00
+Occupations (%),Bailiffs,Frequency of Decision Making,Every day,41.96,16,08/2020,28.5089,56.7138,https://www.onetonline.org/link/details/33-3011.00
+Occupations (%),Correctional Officers and Jailers,Frequency of Decision Making,Every day,78.48,28,08/2023,53.0579,92.1707,https://www.onetonline.org/link/details/33-3012.00
+Occupations (%),Detectives and Criminal Investigators,Frequency of Decision Making,Every day,82.45,21,08/2026,56.0412,94.5397,https://www.onetonline.org/link/details/33-3021.00
+Occupations (%),Police Identification and Records Officers,Frequency of Decision Making,Every day,34.25,20,08/2025,11.0148,68.6738,https://www.onetonline.org/link/details/33-3021.02
+Occupations (%),Intelligence Analysts,Frequency of Decision Making,Every day,17.39,23,08/2024,,,https://www.onetonline.org/link/details/33-3021.06
+Occupations (%),Fish and Game Wardens,Frequency of Decision Making,Every day,69.97,20,08/2026,40.4943,88.8578,https://www.onetonline.org/link/details/33-3031.00
+Occupations (%),Police and Sheriff's Patrol Officers,Frequency of Decision Making,Every day,65.52,40,08/2026,43.4380,82.4576,https://www.onetonline.org/link/details/33-3051.00
+Occupations (%),Customs and Border Protection Officers,Frequency of Decision Making,Every day,83.86,27,07/2012,60.5469,94.6185,https://www.onetonline.org/link/details/33-3051.04
+Occupations (%),Transit and Railroad Police,Frequency of Decision Making,Every day,65.77,28,07/2017,43.5680,82.6985,https://www.onetonline.org/link/details/33-3052.00
+Occupations (%),Animal Control Workers,Frequency of Decision Making,Every day,73.08,26,08/2025,,,https://www.onetonline.org/link/details/33-9011.00
+Occupations (%),Private Detectives and Investigators,Frequency of Decision Making,Every day,45.52,34,07/2015,26.8217,65.5672,https://www.onetonline.org/link/details/33-9021.00
+Occupations (%),Gambling Surveillance Officers and Gambling Investigators,Frequency of Decision Making,Every day,70.81,31,08/2019,43.5761,88.4005,https://www.onetonline.org/link/details/33-9031.00
+Occupations (%),Crossing Guards and Flaggers,Frequency of Decision Making,Every day,78.12,31,07/2016,50.6336,92.5539,https://www.onetonline.org/link/details/33-9091.00
+Occupations (%),"Lifeguards, Ski Patrol, and Other Recreational Protective Service Workers",Frequency of Decision Making,Every day,48.88,33,08/2020,35.7595,62.1652,https://www.onetonline.org/link/details/33-9092.00
+Occupations (%),Transportation Security Screeners,Frequency of Decision Making,Every day,48.15,27,06/2009,,,https://www.onetonline.org/link/details/33-9093.00
+Occupations (%),School Bus Monitors,Frequency of Decision Making,Every day,49.56,35,08/2026,27.0002,72.3055,https://www.onetonline.org/link/details/33-9094.00
+Occupations (%),Retail Loss Prevention Specialists,Frequency of Decision Making,Every day,50.38,31,07/2014,29.2887,71.3421,https://www.onetonline.org/link/details/33-9099.02
+Occupations (%),Chefs and Head Cooks,Frequency of Decision Making,Every day,73.91,23,08/2025,,,https://www.onetonline.org/link/details/35-1011.00
+Occupations (%),"Cooks, Fast Food",Frequency of Decision Making,Every day,37.67,35,08/2026,17.7129,62.9181,https://www.onetonline.org/link/details/35-2011.00
+Occupations (%),"Cooks, Institution and Cafeteria",Frequency of Decision Making,Every day,63.18,46,08/2019,43.9839,78.9491,https://www.onetonline.org/link/details/35-2012.00
+Occupations (%),"Cooks, Private Household",Frequency of Decision Making,Every day,34.62,26,08/2023,,,https://www.onetonline.org/link/details/35-2013.00
+Occupations (%),"Cooks, Restaurant",Frequency of Decision Making,Every day,59.34,23,08/2025,33.3112,81.0067,https://www.onetonline.org/link/details/35-2014.00
+Occupations (%),"Cooks, Short Order",Frequency of Decision Making,Every day,26.44,22,08/2025,5.9268,67.2285,https://www.onetonline.org/link/details/35-2015.00
+Occupations (%),Bartenders,Frequency of Decision Making,Every day,62.56,25,07/2017,33.4841,84.7212,https://www.onetonline.org/link/details/35-3011.00
+Occupations (%),Baristas,Frequency of Decision Making,Every day,21.17,21,08/2026,10.1953,38.8544,https://www.onetonline.org/link/details/35-3023.01
+Occupations (%),Waiters and Waitresses,Frequency of Decision Making,Every day,34.52,40,08/2025,17.6001,56.5488,https://www.onetonline.org/link/details/35-3031.00
+Occupations (%),"Food Servers, Nonrestaurant",Frequency of Decision Making,Every day,59.99,29,08/2020,38.4933,78.2185,https://www.onetonline.org/link/details/35-3041.00
+Occupations (%),Dining Room and Cafeteria Attendants and Bartender Helpers,Frequency of Decision Making,Every day,47.14,17,08/2021,37.0884,57.4309,https://www.onetonline.org/link/details/35-9011.00
+Occupations (%),Dishwashers,Frequency of Decision Making,Every day,2.5,22,08/2025,0.4616,12.4568,https://www.onetonline.org/link/details/35-9021.00
+Occupations (%),"Hosts and Hostesses, Restaurant, Lounge, and Coffee Shop",Frequency of Decision Making,Every day,50.99,23,08/2025,21.3767,79.9286,https://www.onetonline.org/link/details/35-9031.00
+Occupations (%),First-Line Supervisors of Housekeeping and Janitorial Workers,Frequency of Decision Making,Every day,55.21,22,08/2020,22.8953,83.6477,https://www.onetonline.org/link/details/37-1011.00
+Occupations (%),"First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers",Frequency of Decision Making,Every day,84.35,17,08/2021,53.0031,96.2614,https://www.onetonline.org/link/details/37-1012.00
+Occupations (%),"Janitors and Cleaners, Except Maids and Housekeeping Cleaners",Frequency of Decision Making,Every day,42.43,23,08/2023,16.5814,73.2108,https://www.onetonline.org/link/details/37-2011.00
+Occupations (%),Maids and Housekeeping Cleaners,Frequency of Decision Making,Every day,25.36,27,08/2020,10.3647,49.9521,https://www.onetonline.org/link/details/37-2012.00
+Occupations (%),Pest Control Workers,Frequency of Decision Making,Every day,63.99,43,07/2015,42.4684,81.0531,https://www.onetonline.org/link/details/37-2021.00
+Occupations (%),Landscaping and Groundskeeping Workers,Frequency of Decision Making,Every day,31.84,27,08/2026,23.9181,40.9792,https://www.onetonline.org/link/details/37-3011.00
+Occupations (%),"Pesticide Handlers, Sprayers, and Applicators, Vegetation",Frequency of Decision Making,Every day,41.36,13,08/2026,12.4247,77.8160,https://www.onetonline.org/link/details/37-3012.00
+Occupations (%),Tree Trimmers and Pruners,Frequency of Decision Making,Every day,77.95,18,08/2018,47.0018,93.3766,https://www.onetonline.org/link/details/37-3013.00
+Occupations (%),First-Line Supervisors of Gambling Services Workers,Frequency of Decision Making,Every day,60.73,29,08/2022,39.6940,78.4236,https://www.onetonline.org/link/details/39-1013.00
+Occupations (%),"First-Line Supervisors of Entertainment and Recreation Workers, Except Gambling Services",Frequency of Decision Making,Every day,48.21,36,08/2026,22.4866,74.9166,https://www.onetonline.org/link/details/39-1014.00
+Occupations (%),First-Line Supervisors of Personal Service Workers,Frequency of Decision Making,Every day,66.47,16,08/2024,25.9494,91.8118,https://www.onetonline.org/link/details/39-1022.00
+Occupations (%),Animal Trainers,Frequency of Decision Making,Every day,49.13,39,07/2014,29.1794,69.3692,https://www.onetonline.org/link/details/39-2011.00
+Occupations (%),Animal Caretakers,Frequency of Decision Making,Every day,61.28,33,08/2019,32.8032,83.6908,https://www.onetonline.org/link/details/39-2021.00
+Occupations (%),Gambling Dealers,Frequency of Decision Making,Every day,74.72,26,08/2019,49.8438,89.7868,https://www.onetonline.org/link/details/39-3011.00
+Occupations (%),Gambling and Sports Book Writers and Runners,Frequency of Decision Making,Every day,47.04,26,07/2014,24.6911,70.6452,https://www.onetonline.org/link/details/39-3012.00
+Occupations (%),Motion Picture Projectionists,Frequency of Decision Making,Every day,45.46,26,08/2020,25.3781,67.1363,https://www.onetonline.org/link/details/39-3021.00
+Occupations (%),"Ushers, Lobby Attendants, and Ticket Takers",Frequency of Decision Making,Every day,43.86,19,08/2026,21.0975,69.5320,https://www.onetonline.org/link/details/39-3031.00
+Occupations (%),Amusement and Recreation Attendants,Frequency of Decision Making,Every day,24.04,24,08/2020,5.9756,61.1850,https://www.onetonline.org/link/details/39-3091.00
+Occupations (%),Costume Attendants,Frequency of Decision Making,Every day,30.89,34,07/2016,12.5040,58.2904,https://www.onetonline.org/link/details/39-3092.00
+Occupations (%),"Locker Room, Coatroom, and Dressing Room Attendants",Frequency of Decision Making,Every day,55.34,22,08/2026,25.6913,81.6181,https://www.onetonline.org/link/details/39-3093.00
+Occupations (%),Embalmers,Frequency of Decision Making,Every day,67.82,19,08/2021,35.0810,89.1491,https://www.onetonline.org/link/details/39-4011.00
+Occupations (%),Funeral Attendants,Frequency of Decision Making,Every day,33.94,21,08/2024,16.2484,57.6273,https://www.onetonline.org/link/details/39-4021.00
+Occupations (%),Barbers,Frequency of Decision Making,Every day,71.88,32,08/2026,,,https://www.onetonline.org/link/details/39-5011.00
+Occupations (%),"Hairdressers, Hairstylists, and Cosmetologists",Frequency of Decision Making,Every day,61.08,14,08/2026,26.3505,87.3122,https://www.onetonline.org/link/details/39-5012.00
+Occupations (%),"Makeup Artists, Theatrical and Performance",Frequency of Decision Making,Every day,28.57,21,08/2025,,,https://www.onetonline.org/link/details/39-5091.00
+Occupations (%),Shampooers,Frequency of Decision Making,Every day,52.06,35,06/2008,23.2440,79.5629,https://www.onetonline.org/link/details/39-5093.00
+Occupations (%),Skincare Specialists,Frequency of Decision Making,Every day,85.62,14,08/2025,37.1235,98.3614,https://www.onetonline.org/link/details/39-5094.00
+Occupations (%),Baggage Porters and Bellhops,Frequency of Decision Making,Every day,60.99,16,08/2018,23.3196,88.9344,https://www.onetonline.org/link/details/39-6011.00
+Occupations (%),Concierges,Frequency of Decision Making,Every day,31.82,22,08/2025,,,https://www.onetonline.org/link/details/39-6012.00
+Occupations (%),Tour Guides and Escorts,Frequency of Decision Making,Every day,41.88,25,08/2020,20.6290,66.6376,https://www.onetonline.org/link/details/39-7011.00
+Occupations (%),Travel Guides,Frequency of Decision Making,Every day,81.5,20,08/2022,49.1692,95.2520,https://www.onetonline.org/link/details/39-7012.00
+Occupations (%),Childcare Workers,Frequency of Decision Making,Every day,47.39,61,08/2018,18.6117,78.0125,https://www.onetonline.org/link/details/39-9011.00
+Occupations (%),Nannies,Frequency of Decision Making,Every day,52.0,25,08/2023,,,https://www.onetonline.org/link/details/39-9011.01
+Occupations (%),Exercise Trainers and Group Fitness Instructors,Frequency of Decision Making,Every day,52.38,21,08/2025,,,https://www.onetonline.org/link/details/39-9031.00
+Occupations (%),Recreation Workers,Frequency of Decision Making,Every day,56.57,25,07/2017,31.6755,78.5440,https://www.onetonline.org/link/details/39-9032.00
+Occupations (%),Residential Advisors,Frequency of Decision Making,Every day,36.0,31,08/2019,16.7011,61.2050,https://www.onetonline.org/link/details/39-9041.00
+Occupations (%),First-Line Supervisors of Retail Sales Workers,Frequency of Decision Making,Every day,37.66,23,08/2018,13.0228,70.8998,https://www.onetonline.org/link/details/41-1011.00
+Occupations (%),First-Line Supervisors of Non-Retail Sales Workers,Frequency of Decision Making,Every day,64.55,35,08/2020,39.5850,83.5039,https://www.onetonline.org/link/details/41-1012.00
+Occupations (%),Cashiers,Frequency of Decision Making,Every day,67.31,20,08/2024,48.1995,82.0003,https://www.onetonline.org/link/details/41-2011.00
+Occupations (%),Gambling Change Persons and Booth Cashiers,Frequency of Decision Making,Every day,64.49,29,08/2019,41.1284,82.5166,https://www.onetonline.org/link/details/41-2012.00
+Occupations (%),Counter and Rental Clerks,Frequency of Decision Making,Every day,65.56,21,08/2019,37.0945,85.9999,https://www.onetonline.org/link/details/41-2021.00
+Occupations (%),Parts Salespersons,Frequency of Decision Making,Every day,48.55,18,08/2023,20.7064,77.3257,https://www.onetonline.org/link/details/41-2022.00
+Occupations (%),Retail Salespersons,Frequency of Decision Making,Every day,70.77,30,08/2018,41.2386,89.3101,https://www.onetonline.org/link/details/41-2031.00
+Occupations (%),Advertising Sales Agents,Frequency of Decision Making,Every day,63.88,24,08/2026,45.1372,79.1786,https://www.onetonline.org/link/details/41-3011.00
+Occupations (%),Insurance Sales Agents,Frequency of Decision Making,Every day,84.34,18,08/2018,37.6377,97.9616,https://www.onetonline.org/link/details/41-3021.00
+Occupations (%),"Securities, Commodities, and Financial Services Sales Agents",Frequency of Decision Making,Every day,58.48,94,08/2022,43.9979,71.6399,https://www.onetonline.org/link/details/41-3031.00
+Occupations (%),"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",Frequency of Decision Making,Every day,55.44,31,08/2026,32.3884,76.3730,https://www.onetonline.org/link/details/41-3091.00
+Occupations (%),"Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products",Frequency of Decision Making,Every day,82.6,29,07/2014,54.0911,95.0310,https://www.onetonline.org/link/details/41-4011.00
+Occupations (%),Solar Sales Representatives and Assessors,Frequency of Decision Making,Every day,45.97,18,08/2024,23.0885,70.6804,https://www.onetonline.org/link/details/41-4011.07
+Occupations (%),"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",Frequency of Decision Making,Every day,88.93,23,08/2020,72.9441,95.9883,https://www.onetonline.org/link/details/41-4012.00
+Occupations (%),Real Estate Sales Agents,Frequency of Decision Making,Every day,33.33,21,08/2026,,,https://www.onetonline.org/link/details/41-9022.00
+Occupations (%),Sales Engineers,Frequency of Decision Making,Every day,68.39,16,08/2022,37.2201,88.7596,https://www.onetonline.org/link/details/41-9031.00
+Occupations (%),Telemarketers,Frequency of Decision Making,Every day,50.6,14,08/2023,22.6639,78.1627,https://www.onetonline.org/link/details/41-9041.00
+Occupations (%),"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers",Frequency of Decision Making,Every day,20.83,24,08/2018,,,https://www.onetonline.org/link/details/41-9091.00
+Occupations (%),First-Line Supervisors of Office and Administrative Support Workers,Frequency of Decision Making,Every day,37.42,44,07/2015,16.5946,64.2443,https://www.onetonline.org/link/details/43-1011.00
+Occupations (%),"Switchboard Operators, Including Answering Service",Frequency of Decision Making,Every day,72.29,26,08/2022,30.7306,93.8826,https://www.onetonline.org/link/details/43-2011.00
+Occupations (%),Telephone Operators,Frequency of Decision Making,Every day,68.35,17,08/2024,40.0419,87.4769,https://www.onetonline.org/link/details/43-2021.00
+Occupations (%),Bill and Account Collectors,Frequency of Decision Making,Every day,77.49,26,08/2018,40.1513,94.6408,https://www.onetonline.org/link/details/43-3011.00
+Occupations (%),Billing and Posting Clerks,Frequency of Decision Making,Every day,22.3,30,08/2026,5.5613,58.3120,https://www.onetonline.org/link/details/43-3021.00
+Occupations (%),"Bookkeeping, Accounting, and Auditing Clerks",Frequency of Decision Making,Every day,60.19,46,07/2017,32.4104,82.6634,https://www.onetonline.org/link/details/43-3031.00
+Occupations (%),Gambling Cage Workers,Frequency of Decision Making,Every day,71.03,23,08/2023,48.1797,86.6054,https://www.onetonline.org/link/details/43-3041.00
+Occupations (%),Payroll and Timekeeping Clerks,Frequency of Decision Making,Every day,43.33,24,08/2022,17.9956,72.7016,https://www.onetonline.org/link/details/43-3051.00
+Occupations (%),Procurement Clerks,Frequency of Decision Making,Every day,78.09,20,08/2022,47.2839,93.4042,https://www.onetonline.org/link/details/43-3061.00
+Occupations (%),Tellers,Frequency of Decision Making,Every day,63.29,24,08/2018,37.6324,83.1312,https://www.onetonline.org/link/details/43-3071.00
+Occupations (%),Correspondence Clerks,Frequency of Decision Making,Every day,48.04,17,08/2023,23.2009,73.8933,https://www.onetonline.org/link/details/43-4021.00
+Occupations (%),"Court, Municipal, and License Clerks",Frequency of Decision Making,Every day,84.36,19,08/2026,51.6759,96.4546,https://www.onetonline.org/link/details/43-4031.00
+Occupations (%),Customer Service Representatives,Frequency of Decision Making,Every day,68.3,27,08/2022,44.1712,85.4413,https://www.onetonline.org/link/details/43-4051.00
+Occupations (%),"Eligibility Interviewers, Government Programs",Frequency of Decision Making,Every day,73.16,27,08/2023,51.9949,87.2772,https://www.onetonline.org/link/details/43-4061.00
+Occupations (%),File Clerks,Frequency of Decision Making,Every day,41.52,21,08/2025,20.1294,66.6592,https://www.onetonline.org/link/details/43-4071.00
+Occupations (%),"Hotel, Motel, and Resort Desk Clerks",Frequency of Decision Making,Every day,65.43,13,08/2026,41.7916,83.3082,https://www.onetonline.org/link/details/43-4081.00
+Occupations (%),"Interviewers, Except Eligibility and Loan",Frequency of Decision Making,Every day,52.24,21,08/2021,28.0423,75.4345,https://www.onetonline.org/link/details/43-4111.00
+Occupations (%),"Library Assistants, Clerical",Frequency of Decision Making,Every day,47.37,29,08/2018,26.9970,68.6626,https://www.onetonline.org/link/details/43-4121.00
+Occupations (%),Loan Interviewers and Clerks,Frequency of Decision Making,Every day,83.7,13,08/2026,52.2642,96.0140,https://www.onetonline.org/link/details/43-4131.00
+Occupations (%),New Accounts Clerks,Frequency of Decision Making,Every day,47.66,17,08/2020,21.6146,75.0463,https://www.onetonline.org/link/details/43-4141.00
+Occupations (%),Order Clerks,Frequency of Decision Making,Every day,58.65,19,08/2023,23.5789,86.7059,https://www.onetonline.org/link/details/43-4151.00
+Occupations (%),"Human Resources Assistants, Except Payroll and Timekeeping",Frequency of Decision Making,Every day,34.62,33,07/2017,16.1260,59.3309,https://www.onetonline.org/link/details/43-4161.00
+Occupations (%),Receptionists and Information Clerks,Frequency of Decision Making,Every day,88.26,32,08/2023,66.8338,96.5591,https://www.onetonline.org/link/details/43-4171.00
+Occupations (%),Freight Forwarders,Frequency of Decision Making,Every day,65.0,17,08/2024,28.4181,89.6753,https://www.onetonline.org/link/details/43-5011.01
+Occupations (%),Couriers and Messengers,Frequency of Decision Making,Every day,54.92,21,07/2016,39.4114,69.5211,https://www.onetonline.org/link/details/43-5021.00
+Occupations (%),Public Safety Telecommunicators,Frequency of Decision Making,Every day,94.28,24,08/2023,72.3888,99.0434,https://www.onetonline.org/link/details/43-5031.00
+Occupations (%),"Dispatchers, Except Police, Fire, and Ambulance",Frequency of Decision Making,Every day,90.64,20,08/2021,59.7365,98.4432,https://www.onetonline.org/link/details/43-5032.00
+Occupations (%),"Meter Readers, Utilities",Frequency of Decision Making,Every day,27.61,17,08/2026,8.3644,61.4478,https://www.onetonline.org/link/details/43-5041.00
+Occupations (%),Postal Service Clerks,Frequency of Decision Making,Every day,48.44,35,07/2016,24.9095,72.6842,https://www.onetonline.org/link/details/43-5051.00
+Occupations (%),Postal Service Mail Carriers,Frequency of Decision Making,Every day,54.29,43,07/2016,37.2225,70.4030,https://www.onetonline.org/link/details/43-5052.00
+Occupations (%),"Postal Service Mail Sorters, Processors, and Processing Machine Operators",Frequency of Decision Making,Every day,46.35,42,07/2016,27.9877,65.7552,https://www.onetonline.org/link/details/43-5053.00
+Occupations (%),"Production, Planning, and Expediting Clerks",Frequency of Decision Making,Every day,66.75,25,08/2022,37.9016,86.8463,https://www.onetonline.org/link/details/43-5061.00
+Occupations (%),"Shipping, Receiving, and Inventory Clerks",Frequency of Decision Making,Every day,39.53,22,08/2019,13.4655,73.3064,https://www.onetonline.org/link/details/43-5071.00
+Occupations (%),"Weighers, Measurers, Checkers, and Samplers, Recordkeeping",Frequency of Decision Making,Every day,25.99,30,08/2018,8.8143,56.0542,https://www.onetonline.org/link/details/43-5111.00
+Occupations (%),Executive Secretaries and Executive Administrative Assistants,Frequency of Decision Making,Every day,25.6,45,07/2017,11.1224,48.6065,https://www.onetonline.org/link/details/43-6011.00
+Occupations (%),Legal Secretaries and Administrative Assistants,Frequency of Decision Making,Every day,33.7,21,08/2024,11.3525,66.8675,https://www.onetonline.org/link/details/43-6012.00
+Occupations (%),Medical Secretaries and Administrative Assistants,Frequency of Decision Making,Every day,42.13,30,08/2021,20.2484,67.6047,https://www.onetonline.org/link/details/43-6013.00
+Occupations (%),"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Frequency of Decision Making,Every day,37.65,52,08/2019,16.5809,64.7296,https://www.onetonline.org/link/details/43-6014.00
+Occupations (%),Data Entry Keyers,Frequency of Decision Making,Every day,51.83,18,08/2018,24.3941,78.2119,https://www.onetonline.org/link/details/43-9021.00
+Occupations (%),Desktop Publishers,Frequency of Decision Making,Every day,19.25,22,08/2021,5.9383,47.3878,https://www.onetonline.org/link/details/43-9031.00
+Occupations (%),Insurance Claims and Policy Processing Clerks,Frequency of Decision Making,Every day,53.12,50,08/2022,37.2348,68.3971,https://www.onetonline.org/link/details/43-9041.00
+Occupations (%),"Mail Clerks and Mail Machine Operators, Except Postal Service",Frequency of Decision Making,Every day,80.78,31,07/2016,54.2241,93.7189,https://www.onetonline.org/link/details/43-9051.00
+Occupations (%),"Office Clerks, General",Frequency of Decision Making,Every day,32.92,79,08/2018,19.0249,50.6292,https://www.onetonline.org/link/details/43-9061.00
+Occupations (%),"Office Machine Operators, Except Computer",Frequency of Decision Making,Every day,21.54,19,07/2017,9.4955,41.8184,https://www.onetonline.org/link/details/43-9071.00
+Occupations (%),Proofreaders and Copy Markers,Frequency of Decision Making,Every day,33.24,18,07/2016,9.8914,69.3153,https://www.onetonline.org/link/details/43-9081.00
+Occupations (%),Statistical Assistants,Frequency of Decision Making,Every day,18.29,37,07/2015,5.1611,47.9344,https://www.onetonline.org/link/details/43-9111.00
+Occupations (%),"First-Line Supervisors of Farming, Fishing, and Forestry Workers",Frequency of Decision Making,Every day,65.45,96,08/2022,48.8817,78.9533,https://www.onetonline.org/link/details/45-1011.00
+Occupations (%),Agricultural Inspectors,Frequency of Decision Making,Every day,54.1,31,07/2013,34.9993,72.0602,https://www.onetonline.org/link/details/45-2011.00
+Occupations (%),"Graders and Sorters, Agricultural Products",Frequency of Decision Making,Every day,34.53,19,07/2017,11.7442,67.6327,https://www.onetonline.org/link/details/45-2041.00
+Occupations (%),Agricultural Equipment Operators,Frequency of Decision Making,Every day,18.54,23,08/2019,2.9493,63.0388,https://www.onetonline.org/link/details/45-2091.00
+Occupations (%),"Farmworkers and Laborers, Crop, Nursery, and Greenhouse",Frequency of Decision Making,Every day,20.73,50,08/2022,8.3425,42.9133,https://www.onetonline.org/link/details/45-2092.00
+Occupations (%),"Farmworkers, Farm, Ranch, and Aquacultural Animals",Frequency of Decision Making,Every day,42.54,25,08/2019,15.4988,74.9194,https://www.onetonline.org/link/details/45-2093.00
+Occupations (%),Fishing and Hunting Workers,Frequency of Decision Making,Every day,42.11,19,08/2025,,,https://www.onetonline.org/link/details/45-3031.00
+Occupations (%),Logging Equipment Operators,Frequency of Decision Making,Every day,83.14,18,07/2017,40.9221,97.2320,https://www.onetonline.org/link/details/45-4022.00
+Occupations (%),Log Graders and Scalers,Frequency of Decision Making,Every day,67.34,26,07/2017,35.8557,88.3756,https://www.onetonline.org/link/details/45-4023.00
+Occupations (%),First-Line Supervisors of Construction Trades and Extraction Workers,Frequency of Decision Making,Every day,85.77,33,08/2020,58.9511,96.1979,https://www.onetonline.org/link/details/47-1011.00
+Occupations (%),Solar Energy Installation Managers,Frequency of Decision Making,Every day,75.86,17,08/2024,39.0961,93.8953,https://www.onetonline.org/link/details/47-1011.03
+Occupations (%),Brickmasons and Blockmasons,Frequency of Decision Making,Every day,25.74,15,08/2018,5.5159,67.3099,https://www.onetonline.org/link/details/47-2021.00
+Occupations (%),Stonemasons,Frequency of Decision Making,Every day,60.87,17,08/2025,42.7427,76.4183,https://www.onetonline.org/link/details/47-2022.00
+Occupations (%),Carpenters,Frequency of Decision Making,Every day,67.02,40,08/2022,40.3828,85.9039,https://www.onetonline.org/link/details/47-2031.00
+Occupations (%),Carpet Installers,Frequency of Decision Making,Every day,54.03,22,07/2011,33.5730,73.2074,https://www.onetonline.org/link/details/47-2041.00
+Occupations (%),Floor Sanders and Finishers,Frequency of Decision Making,Every day,55.39,18,08/2021,34.9630,74.1474,https://www.onetonline.org/link/details/47-2043.00
+Occupations (%),Tile and Stone Setters,Frequency of Decision Making,Every day,35.75,20,08/2023,16.1524,61.6430,https://www.onetonline.org/link/details/47-2044.00
+Occupations (%),Cement Masons and Concrete Finishers,Frequency of Decision Making,Every day,62.47,17,08/2018,28.5197,87.4097,https://www.onetonline.org/link/details/47-2051.00
+Occupations (%),Terrazzo Workers and Finishers,Frequency of Decision Making,Every day,20.36,23,07/2015,10.1799,36.5735,https://www.onetonline.org/link/details/47-2053.00
+Occupations (%),Construction Laborers,Frequency of Decision Making,Every day,41.39,21,08/2020,13.3690,76.3715,https://www.onetonline.org/link/details/47-2061.00
+Occupations (%),"Paving, Surfacing, and Tamping Equipment Operators",Frequency of Decision Making,Every day,6.69,15,08/2020,1.2316,29.2042,https://www.onetonline.org/link/details/47-2071.00
+Occupations (%),Pile Driver Operators,Frequency of Decision Making,Every day,55.78,24,08/2018,38.4530,71.8060,https://www.onetonline.org/link/details/47-2072.00
+Occupations (%),Operating Engineers and Other Construction Equipment Operators,Frequency of Decision Making,Every day,95.45,22,08/2020,67.8560,99.5219,https://www.onetonline.org/link/details/47-2073.00
+Occupations (%),Drywall and Ceiling Tile Installers,Frequency of Decision Making,Every day,73.61,14,08/2026,55.4086,86.2286,https://www.onetonline.org/link/details/47-2081.00
+Occupations (%),Tapers,Frequency of Decision Making,Every day,20.39,15,08/2026,6.0534,50.4510,https://www.onetonline.org/link/details/47-2082.00
+Occupations (%),Electricians,Frequency of Decision Making,Every day,69.32,16,08/2022,28.7789,92.6681,https://www.onetonline.org/link/details/47-2111.00
+Occupations (%),Glaziers,Frequency of Decision Making,Every day,56.65,25,08/2023,39.0712,72.6978,https://www.onetonline.org/link/details/47-2121.00
+Occupations (%),"Insulation Workers, Floor, Ceiling, and Wall",Frequency of Decision Making,Every day,43.53,22,07/2015,21.2935,68.7219,https://www.onetonline.org/link/details/47-2131.00
+Occupations (%),"Insulation Workers, Mechanical",Frequency of Decision Making,Every day,44.57,31,08/2023,18.7365,73.7075,https://www.onetonline.org/link/details/47-2132.00
+Occupations (%),"Painters, Construction and Maintenance",Frequency of Decision Making,Every day,47.88,20,08/2025,26.3449,70.2254,https://www.onetonline.org/link/details/47-2141.00
+Occupations (%),Paperhangers,Frequency of Decision Making,Every day,55.61,27,06/2008,30.9884,77.7572,https://www.onetonline.org/link/details/47-2142.00
+Occupations (%),"Plumbers, Pipefitters, and Steamfitters",Frequency of Decision Making,Every day,64.54,45,08/2022,51.4839,75.7328,https://www.onetonline.org/link/details/47-2152.00
+Occupations (%),Solar Thermal Installers and Technicians,Frequency of Decision Making,Every day,60.46,16,07/2015,28.0684,85.7015,https://www.onetonline.org/link/details/47-2152.04
+Occupations (%),Roofers,Frequency of Decision Making,Every day,76.7,17,08/2026,49.6473,91.6618,https://www.onetonline.org/link/details/47-2181.00
+Occupations (%),Sheet Metal Workers,Frequency of Decision Making,Every day,32.57,15,08/2023,15.9922,55.0600,https://www.onetonline.org/link/details/47-2211.00
+Occupations (%),Solar Photovoltaic Installers,Frequency of Decision Making,Every day,55.52,24,08/2024,31.1366,77.5108,https://www.onetonline.org/link/details/47-2231.00
+Occupations (%),"Helpers--Brickmasons, Blockmasons, Stonemasons, and Tile and Marble Setters",Frequency of Decision Making,Every day,39.15,23,07/2013,18.5024,64.5838,https://www.onetonline.org/link/details/47-3011.00
+Occupations (%),Helpers--Carpenters,Frequency of Decision Making,Every day,24.97,19,07/2013,6.4418,61.6776,https://www.onetonline.org/link/details/47-3012.00
+Occupations (%),Helpers--Electricians,Frequency of Decision Making,Every day,65.0,24,08/2023,37.6583,85.0939,https://www.onetonline.org/link/details/47-3013.00
+Occupations (%),"Helpers--Painters, Paperhangers, Plasterers, and Stucco Masons",Frequency of Decision Making,Every day,48.08,29,06/2007,20.7985,76.5635,https://www.onetonline.org/link/details/47-3014.00
+Occupations (%),Construction and Building Inspectors,Frequency of Decision Making,Every day,52.0,25,08/2024,,,https://www.onetonline.org/link/details/47-4011.00
+Occupations (%),Energy Auditors,Frequency of Decision Making,Every day,48.28,29,08/2022,,,https://www.onetonline.org/link/details/47-4011.01
+Occupations (%),Elevator and Escalator Installers and Repairers,Frequency of Decision Making,Every day,97.27,18,08/2023,80.0853,99.6830,https://www.onetonline.org/link/details/47-4021.00
+Occupations (%),Fence Erectors,Frequency of Decision Making,Every day,35.35,17,08/2019,27.8499,43.6399,https://www.onetonline.org/link/details/47-4031.00
+Occupations (%),Hazardous Materials Removal Workers,Frequency of Decision Making,Every day,67.82,14,08/2026,33.2331,89.9198,https://www.onetonline.org/link/details/47-4041.00
+Occupations (%),Highway Maintenance Workers,Frequency of Decision Making,Every day,59.85,28,07/2017,43.9843,73.8841,https://www.onetonline.org/link/details/47-4051.00
+Occupations (%),Rail-Track Laying and Maintenance Equipment Operators,Frequency of Decision Making,Every day,45.61,16,08/2026,17.0203,77.4213,https://www.onetonline.org/link/details/47-4061.00
+Occupations (%),Septic Tank Servicers and Sewer Pipe Cleaners,Frequency of Decision Making,Every day,52.49,23,07/2017,24.4912,79.0075,https://www.onetonline.org/link/details/47-4071.00
+Occupations (%),Segmental Pavers,Frequency of Decision Making,Every day,36.16,19,06/2008,14.8779,64.7244,https://www.onetonline.org/link/details/47-4091.00
+Occupations (%),Weatherization Installers and Technicians,Frequency of Decision Making,Every day,26.09,23,08/2020,,,https://www.onetonline.org/link/details/47-4099.03
+Occupations (%),"Derrick Operators, Oil and Gas",Frequency of Decision Making,Every day,28.46,12,08/2026,8.6427,62.5907,https://www.onetonline.org/link/details/47-5011.00
+Occupations (%),"Rotary Drill Operators, Oil and Gas",Frequency of Decision Making,Every day,64.6,26,12/2005,46.5411,79.2773,https://www.onetonline.org/link/details/47-5012.00
+Occupations (%),"Service Unit Operators, Oil and Gas",Frequency of Decision Making,Every day,92.75,17,07/2013,62.0234,99.0124,https://www.onetonline.org/link/details/47-5013.00
+Occupations (%),"Excavating and Loading Machine and Dragline Operators, Surface Mining",Frequency of Decision Making,Every day,66.22,26,07/2013,41.9499,84.1668,https://www.onetonline.org/link/details/47-5022.00
+Occupations (%),"Earth Drillers, Except Oil and Gas",Frequency of Decision Making,Every day,44.47,20,07/2017,21.1499,70.5156,https://www.onetonline.org/link/details/47-5023.00
+Occupations (%),"Explosives Workers, Ordnance Handling Experts, and Blasters",Frequency of Decision Making,Every day,66.67,24,06/2006,,,https://www.onetonline.org/link/details/47-5032.00
+Occupations (%),Continuous Mining Machine Operators,Frequency of Decision Making,Every day,83.2,21,07/2016,40.3789,97.3137,https://www.onetonline.org/link/details/47-5041.00
+Occupations (%),"Roof Bolters, Mining",Frequency of Decision Making,Every day,61.3,15,07/2017,44.6259,75.6835,https://www.onetonline.org/link/details/47-5043.00
+Occupations (%),"Loading and Moving Machine Operators, Underground Mining",Frequency of Decision Making,Every day,49.56,37,08/2022,27.8497,71.4296,https://www.onetonline.org/link/details/47-5044.00
+Occupations (%),"Rock Splitters, Quarry",Frequency of Decision Making,Every day,28.46,14,06/2008,9.0819,61.2970,https://www.onetonline.org/link/details/47-5051.00
+Occupations (%),"Roustabouts, Oil and Gas",Frequency of Decision Making,Every day,76.09,17,08/2023,47.0407,91.9393,https://www.onetonline.org/link/details/47-5071.00
+Occupations (%),Helpers--Extraction Workers,Frequency of Decision Making,Every day,68.41,16,08/2018,42.2863,86.4844,https://www.onetonline.org/link/details/47-5081.00
+Occupations (%),"First-Line Supervisors of Mechanics, Installers, and Repairers",Frequency of Decision Making,Every day,57.65,45,08/2021,26.4013,83.7767,https://www.onetonline.org/link/details/49-1011.00
+Occupations (%),"Computer, Automated Teller, and Office Machine Repairers",Frequency of Decision Making,Every day,62.84,24,07/2015,33.4919,85.0310,https://www.onetonline.org/link/details/49-2011.00
+Occupations (%),"Radio, Cellular, and Tower Equipment Installers and Repairers",Frequency of Decision Making,Every day,43.29,22,08/2022,20.6769,69.0903,https://www.onetonline.org/link/details/49-2021.00
+Occupations (%),"Telecommunications Equipment Installers and Repairers, Except Line Installers",Frequency of Decision Making,Every day,50.81,22,08/2026,29.4159,71.9095,https://www.onetonline.org/link/details/49-2022.00
+Occupations (%),Avionics Technicians,Frequency of Decision Making,Every day,25.8,12,08/2026,8.2245,57.4278,https://www.onetonline.org/link/details/49-2091.00
+Occupations (%),"Electric Motor, Power Tool, and Related Repairers",Frequency of Decision Making,Every day,70.26,22,07/2017,48.0942,85.7659,https://www.onetonline.org/link/details/49-2092.00
+Occupations (%),"Electrical and Electronics Installers and Repairers, Transportation Equipment",Frequency of Decision Making,Every day,40.22,16,08/2019,14.6935,72.4311,https://www.onetonline.org/link/details/49-2093.00
+Occupations (%),"Electrical and Electronics Repairers, Powerhouse, Substation, and Relay",Frequency of Decision Making,Every day,64.32,27,07/2017,40.5478,82.6590,https://www.onetonline.org/link/details/49-2095.00
+Occupations (%),"Electronic Equipment Installers and Repairers, Motor Vehicles",Frequency of Decision Making,Every day,51.67,23,07/2016,28.0150,74.6003,https://www.onetonline.org/link/details/49-2096.00
+Occupations (%),Audiovisual Equipment Installers and Repairers,Frequency of Decision Making,Every day,16.87,15,08/2023,3.7596,51.3364,https://www.onetonline.org/link/details/49-2097.00
+Occupations (%),Security and Fire Alarm Systems Installers,Frequency of Decision Making,Every day,77.28,23,07/2015,49.1307,92.2977,https://www.onetonline.org/link/details/49-2098.00
+Occupations (%),Aircraft Mechanics and Service Technicians,Frequency of Decision Making,Every day,63.6,20,08/2025,32.6847,86.2795,https://www.onetonline.org/link/details/49-3011.00
+Occupations (%),Automotive Body and Related Repairers,Frequency of Decision Making,Every day,56.14,16,08/2019,24.5092,83.4616,https://www.onetonline.org/link/details/49-3021.00
+Occupations (%),Automotive Service Technicians and Mechanics,Frequency of Decision Making,Every day,55.67,23,08/2026,31.1857,77.6775,https://www.onetonline.org/link/details/49-3023.00
+Occupations (%),Bus and Truck Mechanics and Diesel Engine Specialists,Frequency of Decision Making,Every day,66.05,26,08/2022,36.6093,86.7639,https://www.onetonline.org/link/details/49-3031.00
+Occupations (%),Farm Equipment Mechanics and Service Technicians,Frequency of Decision Making,Every day,66.58,31,08/2025,34.3977,88.3352,https://www.onetonline.org/link/details/49-3041.00
+Occupations (%),"Mobile Heavy Equipment Mechanics, Except Engines",Frequency of Decision Making,Every day,78.84,49,07/2017,57.0262,91.2734,https://www.onetonline.org/link/details/49-3042.00
+Occupations (%),Rail Car Repairers,Frequency of Decision Making,Every day,31.27,28,08/2019,15.8831,52.2854,https://www.onetonline.org/link/details/49-3043.00
+Occupations (%),Motorboat Mechanics and Service Technicians,Frequency of Decision Making,Every day,66.15,32,07/2015,39.7408,85.2772,https://www.onetonline.org/link/details/49-3051.00
+Occupations (%),Motorcycle Mechanics,Frequency of Decision Making,Every day,91.6,15,08/2021,63.6831,98.5455,https://www.onetonline.org/link/details/49-3052.00
+Occupations (%),Mechanical Door Repairers,Frequency of Decision Making,Every day,59.06,16,08/2026,29.7736,83.0793,https://www.onetonline.org/link/details/49-9011.00
+Occupations (%),"Control and Valve Installers and Repairers, Except Mechanical Door",Frequency of Decision Making,Every day,52.39,33,07/2017,33.2398,70.8652,https://www.onetonline.org/link/details/49-9012.00
+Occupations (%),"Heating, Air Conditioning, and Refrigeration Mechanics and Installers",Frequency of Decision Making,Every day,43.77,15,08/2026,30.9597,57.4596,https://www.onetonline.org/link/details/49-9021.00
+Occupations (%),Home Appliance Repairers,Frequency of Decision Making,Every day,77.09,26,08/2018,54.4999,90.4288,https://www.onetonline.org/link/details/49-9031.00
+Occupations (%),Industrial Machinery Mechanics,Frequency of Decision Making,Every day,27.98,25,08/2021,11.8981,52.7825,https://www.onetonline.org/link/details/49-9041.00
+Occupations (%),"Maintenance Workers, Machinery",Frequency of Decision Making,Every day,42.86,22,08/2024,15.4811,75.4415,https://www.onetonline.org/link/details/49-9043.00
+Occupations (%),Millwrights,Frequency of Decision Making,Every day,68.18,22,08/2024,,,https://www.onetonline.org/link/details/49-9044.00
+Occupations (%),"Refractory Materials Repairers, Except Brickmasons",Frequency of Decision Making,Every day,27.44,24,06/2007,11.5272,52.3170,https://www.onetonline.org/link/details/49-9045.00
+Occupations (%),Electrical Power-Line Installers and Repairers,Frequency of Decision Making,Every day,84.13,23,08/2021,67.0661,93.2452,https://www.onetonline.org/link/details/49-9051.00
+Occupations (%),Telecommunications Line Installers and Repairers,Frequency of Decision Making,Every day,32.56,20,08/2026,23.2852,43.4330,https://www.onetonline.org/link/details/49-9052.00
+Occupations (%),Camera and Photographic Equipment Repairers,Frequency of Decision Making,Every day,48.46,19,07/2015,27.1951,70.2916,https://www.onetonline.org/link/details/49-9061.00
+Occupations (%),Medical Equipment Repairers,Frequency of Decision Making,Every day,38.81,27,08/2023,22.5134,58.0616,https://www.onetonline.org/link/details/49-9062.00
+Occupations (%),Musical Instrument Repairers and Tuners,Frequency of Decision Making,Every day,47.62,21,08/2025,,,https://www.onetonline.org/link/details/49-9063.00
+Occupations (%),"Maintenance and Repair Workers, General",Frequency of Decision Making,Every day,57.08,53,08/2021,30.4444,80.1642,https://www.onetonline.org/link/details/49-9071.00
+Occupations (%),Wind Turbine Service Technicians,Frequency of Decision Making,Every day,68.03,30,08/2021,44.3577,85.0307,https://www.onetonline.org/link/details/49-9081.00
+Occupations (%),"Coin, Vending, and Amusement Machine Servicers and Repairers",Frequency of Decision Making,Every day,59.12,25,07/2017,36.9774,78.0989,https://www.onetonline.org/link/details/49-9091.00
+Occupations (%),Commercial Divers,Frequency of Decision Making,Every day,51.27,19,08/2026,25.1471,76.7207,https://www.onetonline.org/link/details/49-9092.00
+Occupations (%),Locksmiths and Safe Repairers,Frequency of Decision Making,Every day,65.38,26,08/2025,,,https://www.onetonline.org/link/details/49-9094.00
+Occupations (%),Manufactured Building and Mobile Home Installers,Frequency of Decision Making,Every day,75.05,15,06/2007,33.0893,94.8203,https://www.onetonline.org/link/details/49-9095.00
+Occupations (%),Riggers,Frequency of Decision Making,Every day,64.66,17,08/2020,30.5965,88.3635,https://www.onetonline.org/link/details/49-9096.00
+Occupations (%),"Helpers--Installation, Maintenance, and Repair Workers",Frequency of Decision Making,Every day,53.32,32,08/2020,30.7537,74.6073,https://www.onetonline.org/link/details/49-9098.00
+Occupations (%),Geothermal Technicians,Frequency of Decision Making,Every day,65.81,20,08/2020,48.9265,79.4553,https://www.onetonline.org/link/details/49-9099.01
+Occupations (%),First-Line Supervisors of Production and Operating Workers,Frequency of Decision Making,Every day,73.17,35,08/2020,53.0939,86.7941,https://www.onetonline.org/link/details/51-1011.00
+Occupations (%),"Aircraft Structure, Surfaces, Rigging, and Systems Assemblers",Frequency of Decision Making,Every day,33.87,32,07/2015,13.0752,63.5491,https://www.onetonline.org/link/details/51-2011.00
+Occupations (%),"Coil Winders, Tapers, and Finishers",Frequency of Decision Making,Every day,45.34,18,07/2017,37.4027,53.5170,https://www.onetonline.org/link/details/51-2021.00
+Occupations (%),Electrical and Electronic Equipment Assemblers,Frequency of Decision Making,Every day,52.44,18,08/2026,23.1116,80.1747,https://www.onetonline.org/link/details/51-2022.00
+Occupations (%),Electromechanical Equipment Assemblers,Frequency of Decision Making,Every day,28.21,21,07/2017,8.7827,61.6045,https://www.onetonline.org/link/details/51-2023.00
+Occupations (%),Engine and Other Machine Assemblers,Frequency of Decision Making,Every day,58.81,38,07/2014,38.6388,76.4041,https://www.onetonline.org/link/details/51-2031.00
+Occupations (%),Structural Metal Fabricators and Fitters,Frequency of Decision Making,Every day,33.87,32,08/2024,13.5818,62.5381,https://www.onetonline.org/link/details/51-2041.00
+Occupations (%),Fiberglass Laminators and Fabricators,Frequency of Decision Making,Every day,20.15,21,08/2020,4.9161,55.1849,https://www.onetonline.org/link/details/51-2051.00
+Occupations (%),Team Assemblers,Frequency of Decision Making,Every day,53.69,33,08/2020,33.8994,72.3814,https://www.onetonline.org/link/details/51-2092.00
+Occupations (%),Butchers and Meat Cutters,Frequency of Decision Making,Every day,61.83,24,07/2016,34.0409,83.5586,https://www.onetonline.org/link/details/51-3021.00
+Occupations (%),"Meat, Poultry, and Fish Cutters and Trimmers",Frequency of Decision Making,Every day,86.98,15,07/2017,58.5037,96.9362,https://www.onetonline.org/link/details/51-3022.00
+Occupations (%),Slaughterers and Meat Packers,Frequency of Decision Making,Every day,29.12,15,07/2017,9.8806,60.6258,https://www.onetonline.org/link/details/51-3023.00
+Occupations (%),"Food and Tobacco Roasting, Baking, and Drying Machine Operators and Tenders",Frequency of Decision Making,Every day,50.44,27,07/2017,28.7403,71.9778,https://www.onetonline.org/link/details/51-3091.00
+Occupations (%),Food Batchmakers,Frequency of Decision Making,Every day,25.53,19,08/2021,7.7381,58.3549,https://www.onetonline.org/link/details/51-3092.00
+Occupations (%),Food Cooking Machine Operators and Tenders,Frequency of Decision Making,Every day,49.72,19,08/2021,23.2462,76.3571,https://www.onetonline.org/link/details/51-3093.00
+Occupations (%),"Extruding and Drawing Machine Setters, Operators, and Tenders, Metal and Plastic",Frequency of Decision Making,Every day,13.6,18,08/2026,3.1517,43.2390,https://www.onetonline.org/link/details/51-4021.00
+Occupations (%),"Rolling Machine Setters, Operators, and Tenders, Metal and Plastic",Frequency of Decision Making,Every day,69.48,28,08/2018,43.5683,87.0388,https://www.onetonline.org/link/details/51-4023.00
+Occupations (%),"Drilling and Boring Machine Tool Setters, Operators, and Tenders, Metal and Plastic",Frequency of Decision Making,Every day,54.4,32,08/2022,41.2720,66.9431,https://www.onetonline.org/link/details/51-4032.00
+Occupations (%),"Grinding, Lapping, Polishing, and Buffing Machine Tool Setters, Operators, and Tenders, Metal and Plastic",Frequency of Decision Making,Every day,45.01,21,08/2026,25.7205,65.9176,https://www.onetonline.org/link/details/51-4033.00
+Occupations (%),"Lathe and Turning Machine Tool Setters, Operators, and Tenders, Metal and Plastic",Frequency of Decision Making,Every day,22.7,24,08/2024,5.4481,59.9571,https://www.onetonline.org/link/details/51-4034.00
+Occupations (%),"Milling and Planing Machine Setters, Operators, and Tenders, Metal and Plastic",Frequency of Decision Making,Every day,19.51,22,08/2023,8.3225,39.3046,https://www.onetonline.org/link/details/51-4035.00
+Occupations (%),Machinists,Frequency of Decision Making,Every day,54.03,31,08/2020,35.9887,71.0670,https://www.onetonline.org/link/details/51-4041.00
+Occupations (%),Metal-Refining Furnace Operators and Tenders,Frequency of Decision Making,Every day,42.11,22,08/2018,21.5426,65.8329,https://www.onetonline.org/link/details/51-4051.00
+Occupations (%),"Pourers and Casters, Metal",Frequency of Decision Making,Every day,27.2,22,08/2024,9.7986,56.2486,https://www.onetonline.org/link/details/51-4052.00
+Occupations (%),"Model Makers, Metal and Plastic",Frequency of Decision Making,Every day,42.76,19,08/2025,20.8974,67.8756,https://www.onetonline.org/link/details/51-4061.00
+Occupations (%),"Patternmakers, Metal and Plastic",Frequency of Decision Making,Every day,33.0,19,08/2026,11.5819,64.9344,https://www.onetonline.org/link/details/51-4062.00
+Occupations (%),"Molding, Coremaking, and Casting Machine Setters, Operators, and Tenders, Metal and Plastic",Frequency of Decision Making,Every day,36.12,31,07/2016,14.9172,64.5917,https://www.onetonline.org/link/details/51-4072.00
+Occupations (%),"Multiple Machine Tool Setters, Operators, and Tenders, Metal and Plastic",Frequency of Decision Making,Every day,12.83,16,08/2021,2.9984,41.1968,https://www.onetonline.org/link/details/51-4081.00
+Occupations (%),Tool and Die Makers,Frequency of Decision Making,Every day,46.09,18,08/2021,29.7591,63.3109,https://www.onetonline.org/link/details/51-4111.00
+Occupations (%),"Welders, Cutters, Solderers, and Brazers",Frequency of Decision Making,Every day,49.76,40,08/2022,33.7582,65.8189,https://www.onetonline.org/link/details/51-4121.00
+Occupations (%),"Welding, Soldering, and Brazing Machine Setters, Operators, and Tenders",Frequency of Decision Making,Every day,66.51,25,08/2024,46.2417,82.0933,https://www.onetonline.org/link/details/51-4122.00
+Occupations (%),"Heat Treating Equipment Setters, Operators, and Tenders, Metal and Plastic",Frequency of Decision Making,Every day,36.01,24,07/2016,15.7098,62.9596,https://www.onetonline.org/link/details/51-4191.00
+Occupations (%),"Layout Workers, Metal and Plastic",Frequency of Decision Making,Every day,41.11,19,08/2018,21.3906,64.1636,https://www.onetonline.org/link/details/51-4192.00
+Occupations (%),"Plating Machine Setters, Operators, and Tenders, Metal and Plastic",Frequency of Decision Making,Every day,50.23,28,07/2016,24.1376,76.1987,https://www.onetonline.org/link/details/51-4193.00
+Occupations (%),Prepress Technicians and Workers,Frequency of Decision Making,Every day,24.6,29,07/2016,9.3343,50.8343,https://www.onetonline.org/link/details/51-5111.00
+Occupations (%),Printing Press Operators,Frequency of Decision Making,Every day,68.38,20,08/2020,40.8839,87.1206,https://www.onetonline.org/link/details/51-5112.00
+Occupations (%),Print Binding and Finishing Workers,Frequency of Decision Making,Every day,50.44,24,07/2015,25.2243,75.4283,https://www.onetonline.org/link/details/51-5113.00
+Occupations (%),Laundry and Dry-Cleaning Workers,Frequency of Decision Making,Every day,30.38,28,08/2026,14.7394,52.4109,https://www.onetonline.org/link/details/51-6011.00
+Occupations (%),"Pressers, Textile, Garment, and Related Materials",Frequency of Decision Making,Every day,1.58,22,07/2017,0.3827,6.2733,https://www.onetonline.org/link/details/51-6021.00
+Occupations (%),Sewing Machine Operators,Frequency of Decision Making,Every day,31.24,38,07/2017,15.3848,53.1662,https://www.onetonline.org/link/details/51-6031.00
+Occupations (%),Shoe Machine Operators and Tenders,Frequency of Decision Making,Every day,36.08,20,08/2024,15.3280,63.7662,https://www.onetonline.org/link/details/51-6042.00
+Occupations (%),"Sewers, Hand",Frequency of Decision Making,Every day,33.05,14,08/2024,11.9424,64.2481,https://www.onetonline.org/link/details/51-6051.00
+Occupations (%),"Tailors, Dressmakers, and Custom Sewers",Frequency of Decision Making,Every day,58.95,21,08/2020,36.1586,78.4542,https://www.onetonline.org/link/details/51-6052.00
+Occupations (%),Textile Bleaching and Dyeing Machine Operators and Tenders,Frequency of Decision Making,Every day,70.06,15,08/2023,31.7922,92.1578,https://www.onetonline.org/link/details/51-6061.00
+Occupations (%),"Textile Cutting Machine Setters, Operators, and Tenders",Frequency of Decision Making,Every day,21.45,21,08/2019,5.3694,56.7907,https://www.onetonline.org/link/details/51-6062.00
+Occupations (%),"Textile Knitting and Weaving Machine Setters, Operators, and Tenders",Frequency of Decision Making,Every day,39.12,21,08/2023,15.3424,69.5017,https://www.onetonline.org/link/details/51-6063.00
+Occupations (%),"Textile Winding, Twisting, and Drawing Out Machine Setters, Operators, and Tenders",Frequency of Decision Making,Every day,15.52,22,08/2019,4.2915,42.9529,https://www.onetonline.org/link/details/51-6064.00
+Occupations (%),"Extruding and Forming Machine Setters, Operators, and Tenders, Synthetic and Glass Fibers",Frequency of Decision Making,Every day,64.61,17,08/2019,40.3838,83.1095,https://www.onetonline.org/link/details/51-6091.00
+Occupations (%),Fabric and Apparel Patternmakers,Frequency of Decision Making,Every day,67.77,20,07/2016,44.6166,84.5861,https://www.onetonline.org/link/details/51-6092.00
+Occupations (%),Upholsterers,Frequency of Decision Making,Every day,39.98,18,07/2016,15.0665,71.4470,https://www.onetonline.org/link/details/51-6093.00
+Occupations (%),Cabinetmakers and Bench Carpenters,Frequency of Decision Making,Every day,23.6,17,08/2026,4.7757,65.5466,https://www.onetonline.org/link/details/51-7011.00
+Occupations (%),Furniture Finishers,Frequency of Decision Making,Every day,50.9,21,07/2017,29.9701,71.5135,https://www.onetonline.org/link/details/51-7021.00
+Occupations (%),"Patternmakers, Wood",Frequency of Decision Making,Every day,41.56,23,08/2021,25.6874,59.3908,https://www.onetonline.org/link/details/51-7032.00
+Occupations (%),"Sawing Machine Setters, Operators, and Tenders, Wood",Frequency of Decision Making,Every day,39.32,19,07/2013,18.8867,64.3206,https://www.onetonline.org/link/details/51-7041.00
+Occupations (%),"Woodworking Machine Setters, Operators, and Tenders, Except Sawing",Frequency of Decision Making,Every day,57.5,28,07/2015,33.1545,78.6765,https://www.onetonline.org/link/details/51-7042.00
+Occupations (%),Nuclear Power Reactor Operators,Frequency of Decision Making,Every day,71.17,41,07/2014,53.8531,83.9276,https://www.onetonline.org/link/details/51-8011.00
+Occupations (%),Power Distributors and Dispatchers,Frequency of Decision Making,Every day,72.74,18,08/2024,40.6556,91.2259,https://www.onetonline.org/link/details/51-8012.00
+Occupations (%),Power Plant Operators,Frequency of Decision Making,Every day,48.92,17,08/2024,31.5623,66.5430,https://www.onetonline.org/link/details/51-8013.00
+Occupations (%),Biomass Plant Technicians,Frequency of Decision Making,Every day,72.55,46,08/2020,41.7283,90.7035,https://www.onetonline.org/link/details/51-8013.03
+Occupations (%),Hydroelectric Plant Technicians,Frequency of Decision Making,Every day,40.56,32,08/2024,26.5497,56.2991,https://www.onetonline.org/link/details/51-8013.04
+Occupations (%),Stationary Engineers and Boiler Operators,Frequency of Decision Making,Every day,47.16,21,08/2023,21.2436,74.6976,https://www.onetonline.org/link/details/51-8021.00
+Occupations (%),Water and Wastewater Treatment Plant and System Operators,Frequency of Decision Making,Every day,45.83,24,08/2025,,,https://www.onetonline.org/link/details/51-8031.00
+Occupations (%),Chemical Plant and System Operators,Frequency of Decision Making,Every day,73.29,21,08/2026,40.0692,91.8416,https://www.onetonline.org/link/details/51-8091.00
+Occupations (%),Gas Plant Operators,Frequency of Decision Making,Every day,49.81,21,08/2023,23.7987,75.9303,https://www.onetonline.org/link/details/51-8092.00
+Occupations (%),"Petroleum Pump System Operators, Refinery Operators, and Gaugers",Frequency of Decision Making,Every day,59.0,26,08/2023,36.6701,78.1498,https://www.onetonline.org/link/details/51-8093.00
+Occupations (%),Biofuels Processing Technicians,Frequency of Decision Making,Every day,54.17,22,07/2016,32.1401,74.6766,https://www.onetonline.org/link/details/51-8099.01
+Occupations (%),Chemical Equipment Operators and Tenders,Frequency of Decision Making,Every day,37.9,13,08/2026,21.7994,57.1860,https://www.onetonline.org/link/details/51-9011.00
+Occupations (%),"Separating, Filtering, Clarifying, Precipitating, and Still Machine Setters, Operators, and Tenders",Frequency of Decision Making,Every day,69.01,12,08/2026,35.7051,89.9274,https://www.onetonline.org/link/details/51-9012.00
+Occupations (%),"Grinding and Polishing Workers, Hand",Frequency of Decision Making,Every day,2.58,17,08/2023,0.7186,8.8461,https://www.onetonline.org/link/details/51-9022.00
+Occupations (%),"Mixing and Blending Machine Setters, Operators, and Tenders",Frequency of Decision Making,Every day,76.15,18,08/2023,41.1531,93.5821,https://www.onetonline.org/link/details/51-9023.00
+Occupations (%),"Cutters and Trimmers, Hand",Frequency of Decision Making,Every day,20.9,15,08/2019,3.3764,66.6508,https://www.onetonline.org/link/details/51-9031.00
+Occupations (%),"Cutting and Slicing Machine Setters, Operators, and Tenders",Frequency of Decision Making,Every day,63.01,17,08/2026,26.7938,88.7973,https://www.onetonline.org/link/details/51-9032.00
+Occupations (%),"Extruding, Forming, Pressing, and Compacting Machine Setters, Operators, and Tenders",Frequency of Decision Making,Every day,53.51,39,07/2016,33.4399,72.5029,https://www.onetonline.org/link/details/51-9041.00
+Occupations (%),"Furnace, Kiln, Oven, Drier, and Kettle Operators and Tenders",Frequency of Decision Making,Every day,56.78,24,07/2015,33.5461,77.3695,https://www.onetonline.org/link/details/51-9051.00
+Occupations (%),"Inspectors, Testers, Sorters, Samplers, and Weighers",Frequency of Decision Making,Every day,52.39,22,08/2020,22.4050,80.7507,https://www.onetonline.org/link/details/51-9061.00
+Occupations (%),Jewelers and Precious Stone and Metal Workers,Frequency of Decision Making,Every day,72.28,18,08/2025,35.8421,92.4042,https://www.onetonline.org/link/details/51-9071.00
+Occupations (%),Dental Laboratory Technicians,Frequency of Decision Making,Every day,40.9,20,08/2022,15.2768,72.6549,https://www.onetonline.org/link/details/51-9081.00
+Occupations (%),Medical Appliance Technicians,Frequency of Decision Making,Every day,37.16,15,08/2026,14.9011,66.6328,https://www.onetonline.org/link/details/51-9082.00
+Occupations (%),Ophthalmic Laboratory Technicians,Frequency of Decision Making,Every day,54.55,26,07/2015,27.6554,79.0305,https://www.onetonline.org/link/details/51-9083.00
+Occupations (%),Packaging and Filling Machine Operators and Tenders,Frequency of Decision Making,Every day,56.44,29,07/2017,33.1402,77.2081,https://www.onetonline.org/link/details/51-9111.00
+Occupations (%),"Painting, Coating, and Decorating Workers",Frequency of Decision Making,Every day,16.6,18,08/2019,2.9886,56.2448,https://www.onetonline.org/link/details/51-9123.00
+Occupations (%),"Coating, Painting, and Spraying Machine Setters, Operators, and Tenders",Frequency of Decision Making,Every day,63.52,37,08/2022,34.5508,85.1740,https://www.onetonline.org/link/details/51-9124.00
+Occupations (%),Semiconductor Processing Technicians,Frequency of Decision Making,Every day,42.83,14,08/2026,30.8621,55.6961,https://www.onetonline.org/link/details/51-9141.00
+Occupations (%),Photographic Process Workers and Processing Machine Operators,Frequency of Decision Making,Every day,6.94,19,07/2017,1.4633,27.2183,https://www.onetonline.org/link/details/51-9151.00
+Occupations (%),Computer Numerically Controlled Tool Operators,Frequency of Decision Making,Every day,47.99,31,08/2023,25.6815,71.1254,https://www.onetonline.org/link/details/51-9161.00
+Occupations (%),Computer Numerically Controlled Tool Programmers,Frequency of Decision Making,Every day,40.54,22,08/2025,29.5066,52.6161,https://www.onetonline.org/link/details/51-9162.00
+Occupations (%),Adhesive Bonding Machine Operators and Tenders,Frequency of Decision Making,Every day,56.04,22,07/2015,36.9294,73.5157,https://www.onetonline.org/link/details/51-9191.00
+Occupations (%),"Cleaning, Washing, and Metal Pickling Equipment Operators and Tenders",Frequency of Decision Making,Every day,35.47,17,07/2017,9.4911,74.2290,https://www.onetonline.org/link/details/51-9192.00
+Occupations (%),Etchers and Engravers,Frequency of Decision Making,Every day,36.51,23,07/2017,18.1346,59.8892,https://www.onetonline.org/link/details/51-9194.00
+Occupations (%),"Stone Cutters and Carvers, Manufacturing",Frequency of Decision Making,Every day,30.23,32,07/2015,15.9826,49.6622,https://www.onetonline.org/link/details/51-9195.03
+Occupations (%),"Glass Blowers, Molders, Benders, and Finishers",Frequency of Decision Making,Every day,39.13,23,08/2026,,,https://www.onetonline.org/link/details/51-9195.04
+Occupations (%),"Potters, Manufacturing",Frequency of Decision Making,Every day,62.08,17,08/2020,34.9691,83.2953,https://www.onetonline.org/link/details/51-9195.05
+Occupations (%),"Paper Goods Machine Setters, Operators, and Tenders",Frequency of Decision Making,Every day,66.2,28,08/2018,45.7074,81.9991,https://www.onetonline.org/link/details/51-9196.00
+Occupations (%),Tire Builders,Frequency of Decision Making,Every day,50.66,16,08/2020,35.8464,65.3541,https://www.onetonline.org/link/details/51-9197.00
+Occupations (%),Helpers--Production Workers,Frequency of Decision Making,Every day,46.27,21,08/2026,25.1581,68.8143,https://www.onetonline.org/link/details/51-9198.00
+Occupations (%),Aircraft Cargo Handling Supervisors,Frequency of Decision Making,Every day,73.07,18,07/2016,52.5243,86.9338,https://www.onetonline.org/link/details/53-1041.00
+Occupations (%),"First-Line Supervisors of Helpers, Laborers, and Material Movers, Hand",Frequency of Decision Making,Every day,95.06,19,08/2024,75.1605,99.1882,https://www.onetonline.org/link/details/53-1042.00
+Occupations (%),Recycling Coordinators,Frequency of Decision Making,Every day,48.86,19,07/2014,21.9273,76.4704,https://www.onetonline.org/link/details/53-1042.01
+Occupations (%),First-Line Supervisors of Material-Moving Machine and Vehicle Operators,Frequency of Decision Making,Every day,70.03,17,08/2023,30.7348,92.4872,https://www.onetonline.org/link/details/53-1043.00
+Occupations (%),First-Line Supervisors of Passenger Attendants,Frequency of Decision Making,Every day,64.38,15,08/2026,37.9299,84.2471,https://www.onetonline.org/link/details/53-1044.00
+Occupations (%),"Airline Pilots, Copilots, and Flight Engineers",Frequency of Decision Making,Every day,64.79,29,08/2021,43.4725,81.4944,https://www.onetonline.org/link/details/53-2011.00
+Occupations (%),Air Traffic Controllers,Frequency of Decision Making,Every day,95.66,54,07/2014,85.3632,98.8163,https://www.onetonline.org/link/details/53-2021.00
+Occupations (%),Airfield Operations Specialists,Frequency of Decision Making,Every day,65.93,25,08/2021,33.5798,88.1080,https://www.onetonline.org/link/details/53-2022.00
+Occupations (%),Flight Attendants,Frequency of Decision Making,Every day,72.59,23,08/2021,34.6364,92.9750,https://www.onetonline.org/link/details/53-2031.00
+Occupations (%),"Ambulance Drivers and Attendants, Except Emergency Medical Technicians",Frequency of Decision Making,Every day,92.94,22,08/2026,76.2851,98.1767,https://www.onetonline.org/link/details/53-3011.00
+Occupations (%),Driver/Sales Workers,Frequency of Decision Making,Every day,38.58,15,08/2020,20.0811,61.0858,https://www.onetonline.org/link/details/53-3031.00
+Occupations (%),Heavy and Tractor-Trailer Truck Drivers,Frequency of Decision Making,Every day,75.85,40,08/2022,55.7201,88.6889,https://www.onetonline.org/link/details/53-3032.00
+Occupations (%),Light Truck Drivers,Frequency of Decision Making,Every day,69.99,29,08/2023,38.5328,89.6619,https://www.onetonline.org/link/details/53-3033.00
+Occupations (%),"Bus Drivers, School",Frequency of Decision Making,Every day,80.29,31,08/2026,48.1367,94.7050,https://www.onetonline.org/link/details/53-3051.00
+Occupations (%),"Bus Drivers, Transit and Intercity",Frequency of Decision Making,Every day,69.73,34,08/2018,51.1777,83.5087,https://www.onetonline.org/link/details/53-3052.00
+Occupations (%),Shuttle Drivers and Chauffeurs,Frequency of Decision Making,Every day,54.41,22,08/2025,32.6038,74.6525,https://www.onetonline.org/link/details/53-3053.00
+Occupations (%),Locomotive Engineers,Frequency of Decision Making,Every day,79.58,20,08/2026,45.5339,94.7798,https://www.onetonline.org/link/details/53-4011.00
+Occupations (%),"Rail Yard Engineers, Dinkey Operators, and Hostlers",Frequency of Decision Making,Every day,42.82,29,08/2021,20.9164,67.9475,https://www.onetonline.org/link/details/53-4013.00
+Occupations (%),Subway and Streetcar Operators,Frequency of Decision Making,Every day,81.89,29,08/2021,58.4758,93.5602,https://www.onetonline.org/link/details/53-4041.00
+Occupations (%),Sailors and Marine Oilers,Frequency of Decision Making,Every day,38.04,15,08/2026,18.0445,63.1199,https://www.onetonline.org/link/details/53-5011.00
+Occupations (%),"Captains, Mates, and Pilots of Water Vessels",Frequency of Decision Making,Every day,79.77,83,08/2022,67.9985,87.9802,https://www.onetonline.org/link/details/53-5021.00
+Occupations (%),Motorboat Operators,Frequency of Decision Making,Every day,99.19,17,08/2023,92.4980,99.9178,https://www.onetonline.org/link/details/53-5022.00
+Occupations (%),Ship Engineers,Frequency of Decision Making,Every day,58.09,15,08/2024,32.6419,79.8560,https://www.onetonline.org/link/details/53-5031.00
+Occupations (%),Bridge and Lock Tenders,Frequency of Decision Making,Every day,52.63,19,08/2020,,,https://www.onetonline.org/link/details/53-6011.00
+Occupations (%),Parking Attendants,Frequency of Decision Making,Every day,42.8,23,07/2015,22.4547,65.9032,https://www.onetonline.org/link/details/53-6021.00
+Occupations (%),Automotive and Watercraft Service Attendants,Frequency of Decision Making,Every day,75.5,29,07/2016,36.5178,94.2874,https://www.onetonline.org/link/details/53-6031.00
+Occupations (%),Aircraft Service Attendants,Frequency of Decision Making,Every day,66.79,13,08/2026,38.2305,86.7273,https://www.onetonline.org/link/details/53-6032.00
+Occupations (%),Traffic Technicians,Frequency of Decision Making,Every day,38.69,12,08/2026,17.2080,65.7078,https://www.onetonline.org/link/details/53-6041.00
+Occupations (%),Aviation Inspectors,Frequency of Decision Making,Every day,79.2,16,08/2021,60.1029,90.5905,https://www.onetonline.org/link/details/53-6051.01
+Occupations (%),Passenger Attendants,Frequency of Decision Making,Every day,36.77,15,08/2026,26.2110,48.7682,https://www.onetonline.org/link/details/53-6061.00
+Occupations (%),Crane and Tower Operators,Frequency of Decision Making,Every day,91.52,11,08/2026,65.5606,98.3912,https://www.onetonline.org/link/details/53-7021.00
+Occupations (%),Hoist and Winch Operators,Frequency of Decision Making,Every day,21.28,13,08/2026,4.0335,63.4944,https://www.onetonline.org/link/details/53-7041.00
+Occupations (%),Industrial Truck and Tractor Operators,Frequency of Decision Making,Every day,61.74,17,08/2021,34.7629,83.0106,https://www.onetonline.org/link/details/53-7051.00
+Occupations (%),Cleaners of Vehicles and Equipment,Frequency of Decision Making,Every day,42.67,16,08/2022,20.6159,68.0841,https://www.onetonline.org/link/details/53-7061.00
+Occupations (%),"Laborers and Freight, Stock, and Material Movers, Hand",Frequency of Decision Making,Every day,50.96,25,08/2024,31.0136,70.6068,https://www.onetonline.org/link/details/53-7062.00
+Occupations (%),Recycling and Reclamation Workers,Frequency of Decision Making,Every day,41.33,29,07/2012,25.3733,59.3435,https://www.onetonline.org/link/details/53-7062.04
+Occupations (%),Machine Feeders and Offbearers,Frequency of Decision Making,Every day,27.19,39,07/2016,13.7356,46.6851,https://www.onetonline.org/link/details/53-7063.00
+Occupations (%),"Packers and Packagers, Hand",Frequency of Decision Making,Every day,47.03,21,08/2020,22.1796,73.4530,https://www.onetonline.org/link/details/53-7064.00
+Occupations (%),Stockers and Order Fillers,Frequency of Decision Making,Every day,24.62,31,08/2026,11.2111,45.7926,https://www.onetonline.org/link/details/53-7065.00
+Occupations (%),Gas Compressor and Gas Pumping Station Operators,Frequency of Decision Making,Every day,40.57,17,07/2017,23.6575,60.0512,https://www.onetonline.org/link/details/53-7071.00
+Occupations (%),Refuse and Recyclable Material Collectors,Frequency of Decision Making,Every day,29.46,19,08/2023,8.0333,66.6307,https://www.onetonline.org/link/details/53-7081.00
+Occupations (%),"Tank Car, Truck, and Ship Loaders",Frequency of Decision Making,Every day,64.77,31,08/2019,40.7961,83.0663,https://www.onetonline.org/link/details/53-7121.00
+Work context,Customer Service Representatives,Frequency of Decision Making,Every day,68.3,27,08/2022,44.1712,85.4413,https://www.onetonline.org/link/details/43-4051.00
+Work context,Receptionists and Information Clerks,Frequency of Decision Making,Every day,88.26,32,08/2023,66.8338,96.5591,https://www.onetonline.org/link/details/43-4171.00
+Work context,Customer Service Representatives,Telephone Conversations,Every day,100.0,27,08/2022,,,https://www.onetonline.org/link/details/43-4051.00
+Work context,Receptionists and Information Clerks,Telephone Conversations,Every day,100.0,30,08/2023,,,https://www.onetonline.org/link/details/43-4171.00
+Work context,Customer Service Representatives,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,42.47,27,08/2022,15.2002,75.2468,https://www.onetonline.org/link/details/43-4051.00
+Work context,Receptionists and Information Clerks,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,32.05,31,08/2023,11.5034,63.1271,https://www.onetonline.org/link/details/43-4171.00
+Work context,Customer Service Representatives,Conflict Situations,Every day,20.38,27,08/2022,7.4921,44.7104,https://www.onetonline.org/link/details/43-4051.00
+Work context,Receptionists and Information Clerks,Conflict Situations,Every day,11.6,31,08/2023,2.9500,36.1554,https://www.onetonline.org/link/details/43-4171.00
+Work context,Customer Service Representatives,E-Mail,Every day,83.32,27,08/2022,46.7712,96.5991,https://www.onetonline.org/link/details/43-4051.00
+Work context,Receptionists and Information Clerks,E-Mail,Every day,68.21,32,08/2023,30.7874,91.1883,https://www.onetonline.org/link/details/43-4171.00
+Work context,Customer Service Representatives,Time Pressure,Every day,72.93,27,08/2022,44.2144,90.1550,https://www.onetonline.org/link/details/43-4051.00
+Work context,Receptionists and Information Clerks,Time Pressure,Every day,23.21,31,08/2023,7.2855,53.7614,https://www.onetonline.org/link/details/43-4171.00
+Response distribution (%),Customer Service Representatives,Frequency of Decision Making,Never,26.35,27,08/2022,9.7526,54.2331,https://www.onetonline.org/link/details/43-4051.00
+Response distribution (%),Customer Service Representatives,Frequency of Decision Making,Once a year or more but not every month,0.0,27,08/2022,,,https://www.onetonline.org/link/details/43-4051.00
+Response distribution (%),Customer Service Representatives,Frequency of Decision Making,Once a month or more but not every week,0.0,27,08/2022,,,https://www.onetonline.org/link/details/43-4051.00
+Response distribution (%),Customer Service Representatives,Frequency of Decision Making,Once a week or more but not every day,5.34,27,08/2022,1.1100,22.1124,https://www.onetonline.org/link/details/43-4051.00
+Response distribution (%),Customer Service Representatives,Frequency of Decision Making,Every day,68.3,27,08/2022,44.1712,85.4413,https://www.onetonline.org/link/details/43-4051.00
+Published study,"Qualtrics XM Institute, Global Contact Center Trends 2025",Resolved on first contact,,62%,,Q3 2024 consumer survey,,,https://www.qualtrics.com/m/www.xminstitute.com/wp-content/uploads/2024/11/Contact-Center-Trends-v3.pdf
+Published study,"Qualtrics XM Institute, Global Contact Center Trends 2025",Satisfied with wait time,,55%,,Q3 2024 consumer survey,,,https://www.qualtrics.com/m/www.xminstitute.com/wp-content/uploads/2024/11/Contact-Center-Trends-v3.pdf
+Published study,"Qualtrics XM Institute, Global Contact Center Trends 2025",Satisfied overall,,63%,,Q3 2024 consumer survey,,,https://www.qualtrics.com/m/www.xminstitute.com/wp-content/uploads/2024/11/Contact-Center-Trends-v3.pdf
+Published study,"Qualtrics XM Institute, Global Contact Center Trends 2025",Consumers surveyed,,"23,730",,Q3 2024 consumer survey,,,https://www.qualtrics.com/m/www.xminstitute.com/wp-content/uploads/2024/11/Contact-Center-Trends-v3.pdf
+Importance (1 to 5),Customer Service Representatives,"Confer with customers by telephone or in person to provide information about products or services, take or enter orders, cancel accounts, or obtain details of complaints.",Incumbent,4.67,70,08/2022,,,https://www.onetonline.org/link/details/43-4051.00
+Importance (1 to 5),Customer Service Representatives,"Keep records of customer interactions or transactions, recording details of inquiries, complaints, or comments, as well as actions taken.",Incumbent,4.53,61,08/2022,,,https://www.onetonline.org/link/details/43-4051.00
+Importance (1 to 5),Customer Service Representatives,Check to ensure that appropriate changes were made to resolve customers' problems.,Incumbent,4.39,65,08/2022,,,https://www.onetonline.org/link/details/43-4051.00
+Importance (1 to 5),Customer Service Representatives,Contact customers to respond to inquiries or to notify them of claim investigation results or any planned adjustments.,Incumbent,4.22,53,08/2022,,,https://www.onetonline.org/link/details/43-4051.00
+BLS,Customer Service Representatives,Employment,,"2,666,000",,2025,,,https://www.onetonline.org/link/summary/43-4051.00
+BLS,Customer Service Representatives,Annual openings,,"289,500",,2025-35,,,https://www.onetonline.org/link/summary/43-4051.00
+BLS,Customer Service Representatives,Annual median,,"$44,770",,2025,,,https://www.onetonline.org/link/summary/43-4051.00
+Annual pay,Customer Service Representatives,Georgia,25th,"$34,460",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=GA
+Annual pay,Customer Service Representatives,Georgia,Median,"$39,630",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=GA
+Annual pay,Customer Service Representatives,Georgia,75th,"$48,120",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=GA
+Annual pay,Customer Service Representatives,North Carolina,25th,"$34,960",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=NC
+Annual pay,Customer Service Representatives,North Carolina,Median,"$40,240",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=NC
+Annual pay,Customer Service Representatives,North Carolina,75th,"$48,590",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=NC
+Annual pay,Customer Service Representatives,Texas,25th,"$35,420",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=TX
+Annual pay,Customer Service Representatives,Texas,Median,"$40,420",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=TX
+Annual pay,Customer Service Representatives,Texas,75th,"$48,300",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=TX
+Annual pay,Customer Service Representatives,Florida,25th,"$36,400",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=FL
+Annual pay,Customer Service Representatives,Florida,Median,"$40,440",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=FL
+Annual pay,Customer Service Representatives,Florida,75th,"$47,860",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=FL
+Annual pay,Customer Service Representatives,Pennsylvania,25th,"$36,760",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=PA
+Annual pay,Customer Service Representatives,Pennsylvania,Median,"$44,630",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=PA
+Annual pay,Customer Service Representatives,Pennsylvania,75th,"$51,750",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=PA
+Annual pay,Customer Service Representatives,Ohio,25th,"$37,440",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=OH
+Annual pay,Customer Service Representatives,Ohio,Median,"$45,610",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=OH
+Annual pay,Customer Service Representatives,Ohio,75th,"$52,510",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=OH
+Annual pay,Customer Service Representatives,Arizona,25th,"$37,880",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=AZ
+Annual pay,Customer Service Representatives,Arizona,Median,"$45,690",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=AZ
+Annual pay,Customer Service Representatives,Arizona,75th,"$51,610",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=AZ
+Annual pay,Customer Service Representatives,Illinois,25th,"$37,680",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=IL
+Annual pay,Customer Service Representatives,Illinois,Median,"$46,130",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=IL
+Annual pay,Customer Service Representatives,Illinois,75th,"$58,050",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=IL
+Annual pay,Customer Service Representatives,Colorado,25th,"$40,380",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=CO
+Annual pay,Customer Service Representatives,Colorado,Median,"$47,540",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=CO
+Annual pay,Customer Service Representatives,Colorado,75th,"$57,420",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=CO
+Annual pay,Customer Service Representatives,New York,25th,"$40,360",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=NY
+Annual pay,Customer Service Representatives,New York,Median,"$48,000",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=NY
+Annual pay,Customer Service Representatives,New York,75th,"$60,280",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=NY
+Annual pay,Customer Service Representatives,California,25th,"$44,200",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=CA
+Annual pay,Customer Service Representatives,California,Median,"$49,560",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=CA
+Annual pay,Customer Service Representatives,California,75th,"$61,510",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=CA
+Annual pay,Customer Service Representatives,Washington,25th,"$44,780",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=WA
+Annual pay,Customer Service Representatives,Washington,Median,"$50,330",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=WA
+Annual pay,Customer Service Representatives,Washington,75th,"$61,330",,2025,,,https://www.onetonline.org/link/localwages/43-4051.00?st=WA
