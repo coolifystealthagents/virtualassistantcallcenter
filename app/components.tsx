@@ -113,7 +113,7 @@ export function Footer({ hidePricing = false }: { hidePricing?: boolean } = {}) 
     <footer data-site-footer="true" className="vx-footer">
       <div className="vx-footer-grid vx-container">
         <div className="vx-footer-brand">
-          <a href="/" aria-label="Virtual Assistant Call Center home"><LogoMark /></a>
+          <a href="/"><LogoMark /></a>
           <p>
             Philippines-based call support for teams that need every caller to reach a clear next
             step. Scripts, access, records, and escalation rules stay under your control.
