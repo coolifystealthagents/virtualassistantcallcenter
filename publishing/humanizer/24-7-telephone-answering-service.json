@@ -1,0 +1,28 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/24-7-telephone-answering-service-before.md",
+  "before_sha256": "a297c1ef53da620cfc1cd5e7e90cb53b39773d89e67e192d0a5430c8955a4078",
+  "audit_path": "publishing/humanizer/24-7-telephone-answering-service-audit.md",
+  "final_sha256": "27015e98d3403c608a6a91b71f3d07539e1e5d6a90f4275f8e9c4499cf9de284",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Why 24/7 telephone answering services matter",
+    "How 24/7 telephone answering services operate",
+    "Benefits of round-the-clock support",
+    "Examples of 24/7 answering service providers",
+    "How to choose a 24/7 answering service",
+    "Frequently asked questions",
+    "What features should I look for in a 24/7 telephone answering service?",
+    "How much does a 24/7 telephone answering service cost?",
+    "Does a 24/7 telephone answering service work on holidays?",
+    "Can a 24/7 service schedule visits or pass urgent calls?"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
