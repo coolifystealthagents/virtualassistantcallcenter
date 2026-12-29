@@ -4,7 +4,7 @@
   "before_path": "publishing/humanizer/24-7-telephone-answering-service-before.md",
   "before_sha256": "a297c1ef53da620cfc1cd5e7e90cb53b39773d89e67e192d0a5430c8955a4078",
   "audit_path": "publishing/humanizer/24-7-telephone-answering-service-audit.md",
-  "final_sha256": "27015e98d3403c608a6a91b71f3d07539e1e5d6a90f4275f8e9c4499cf9de284",
+  "final_sha256": "66a507b3625ef2defffb3046d64e4a3cd0e1ae7f490c78d6c78539ac9d284b8e",
   "passes": [
     "humanize",
     "audit",
@@ -24,5 +24,11 @@
   ],
   "unreviewed_sections": [],
   "plain_language_review": true,
-  "facts_preserved": true
+  "facts_preserved": true,
+  "calendar_only": {
+    "previous_sha256": "27015e98d3403c608a6a91b71f3d07539e1e5d6a90f4275f8e9c4499cf9de284",
+    "day": "2026-12-29",
+    "parent": "43f75d61c9ca67005afc2444ee33827ca077a1c7",
+    "prose_identical": true
+  }
 }
