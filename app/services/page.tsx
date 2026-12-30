@@ -40,8 +40,8 @@ export default function Services() {
       <ServiceOverview extra={<section className="vx-section vx-section--white">
           <div className="vx-contact-team-grid vx-container">
             <figure>
-              <img src="/stealth-agents-team.jpg" alt="Stealth Agents team at the Bacolod office" width="953" height="540" loading="lazy" />
-              <figcaption><img src="/stealth-agents-logo-black.png" alt="Stealth Agents" width="149" height="50" /><span>Official team · Bacolod</span></figcaption>
+              <img src="/section-images/M-PEOPLE-009.webp" alt="Assistant meeting with colleagues" width="953" height="540" loading="lazy" />
+              <figcaption><img src="/stealth-agents-logo-black.png" alt="Stealth Agents" width="149" height="50" /><span>Team collaboration</span></figcaption>
             </figure>
             <div>
               <p className="vx-eyebrow">Delivery environment</p>

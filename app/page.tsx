@@ -252,13 +252,13 @@ export default function Home() {
           <div className="vx-team vx-container">
             <figure className="vx-team-photo" data-vx-tilt data-tilt-strength="3">
               <img
-                src="/stealth-agents-team.jpg"
-                alt="Stealth Agents team outside the Bacolod City Government Center"
+                src="/section-images/M-PEOPLE-008.webp"
+                alt="Assistant meeting with colleagues"
                 width="953"
                 height="540"
                 loading="lazy"
               />
-              <figcaption><span>Official team · Bacolod City, Philippines</span><b>StealthAgents</b></figcaption>
+              <figcaption><span>Team collaboration · Illustrative image</span><b>StealthAgents</b></figcaption>
             </figure>
             <div className="vx-team-copy" data-reveal>
               <span className="vx-team-badge"><i aria-hidden="true" /> The people behind the line</span>
