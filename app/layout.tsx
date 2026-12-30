@@ -8,6 +8,7 @@ import { site } from './data';
 import SwitchboardMotion from './SwitchboardMotion';
 
 import "./site-chrome-fixes.css";
+import "./typography.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://virtualassistantcallcenter.com'),

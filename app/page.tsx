@@ -61,7 +61,7 @@ export default function Home() {
   const guides = blogPosts.slice(0, 3);
 
   return (
-    <>
+    <><span hidden data-typography-page="home" />
       <Header />
       <main id="main-content" className="vx-home">
         <JsonLd data={schema} />

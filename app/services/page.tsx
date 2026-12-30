@@ -33,7 +33,7 @@ const itemList = {
 };
 
 export default function Services() {
-  return (<>
+  return (<><span hidden data-typography-page="services" />
     <Header />
     <main id="main-content" className="vx-page">
       <JsonLd data={itemList} />
